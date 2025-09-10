@@ -1,0 +1,7 @@
+__pycache__
+checkpoints
+pmc_clean
+pmc_txt2
+processed
+saved_models
+training.log
