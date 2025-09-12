@@ -1,0 +1,694 @@
+2025-09-11 18:55:30,823 | INFO | ===== Training Config =====
+2025-09-11 18:55:30,823 | INFO | SEQ_LEN: [128, 256]
+2025-09-11 18:55:30,823 | INFO | BATCH_SIZE: 128
+2025-09-11 18:55:30,823 | INFO | LR: 0.0005
+2025-09-11 18:55:30,823 | INFO | EPOCHS: 5
+2025-09-11 18:55:30,823 | INFO | DEVICE: cuda
+2025-09-11 18:55:30,823 | INFO | TRAIN_MODEL: both
+2025-09-11 18:55:30,823 | INFO | DROPOUT: [0.0, 0.2]
+2025-09-11 18:55:30,823 | INFO | TEMPERATURES: [0.7, 1.0, 1.3]
+2025-09-11 18:55:30,823 | INFO | SEED_TEXT: the patient
+2025-09-11 18:55:30,829 | INFO | ===== Starting run: SEQ_LEN=128, DROPOUT=0.0 =====
+2025-09-11 18:55:30,921 | INFO | === Training LSTM model (SEQ_LEN=128, DROPOUT=0.0) ===
+2025-09-11 18:55:52,129 | INFO | [LSTM] Batch 100/1310 | Avg Train Loss: 8.1686
+2025-09-11 18:56:10,757 | INFO | [LSTM] Batch 200/1310 | Avg Train Loss: 7.9527
+2025-09-11 18:56:29,613 | INFO | [LSTM] Batch 300/1310 | Avg Train Loss: 7.8816
+2025-09-11 18:56:48,603 | INFO | [LSTM] Batch 400/1310 | Avg Train Loss: 7.8438
+2025-09-11 18:57:32,062 | INFO | [LSTM] Batch 500/1310 | Avg Train Loss: 7.8208
+2025-09-11 18:57:51,322 | INFO | [LSTM] Batch 600/1310 | Avg Train Loss: 7.8058
+2025-09-11 18:58:10,761 | INFO | [LSTM] Batch 700/1310 | Avg Train Loss: 7.7943
+2025-09-11 18:58:30,201 | INFO | [LSTM] Batch 800/1310 | Avg Train Loss: 7.7859
+2025-09-11 18:58:49,771 | INFO | [LSTM] Batch 900/1310 | Avg Train Loss: 7.7791
+2025-09-11 18:59:09,443 | INFO | [LSTM] Batch 1000/1310 | Avg Train Loss: 7.7737
+2025-09-11 18:59:29,148 | INFO | [LSTM] Batch 1100/1310 | Avg Train Loss: 7.7690
+2025-09-11 18:59:48,935 | INFO | [LSTM] Batch 1200/1310 | Avg Train Loss: 7.7654
+2025-09-11 19:00:08,780 | INFO | [LSTM] Batch 1300/1310 | Avg Train Loss: 7.7620
+2025-09-11 19:00:10,629 | INFO | [LSTM] Batch 1310/1310 | Avg Train Loss: 7.7617
+2025-09-11 19:00:22,741 | INFO | [LSTM] Epoch 1/5 | Train Loss: 7.7617 | Val Loss: 7.7764 | Val PPL: 2383.70 | Time: 290.0s
+2025-09-11 19:00:22,825 | INFO | [LSTM] Saved improved model to checkpoints4/LSTM_best.pt
+2025-09-11 19:00:42,686 | INFO | [LSTM] Batch 100/1310 | Avg Train Loss: 7.7238
+2025-09-11 19:01:02,634 | INFO | [LSTM] Batch 200/1310 | Avg Train Loss: 7.7237
+2025-09-11 19:01:22,587 | INFO | [LSTM] Batch 300/1310 | Avg Train Loss: 7.7241
+2025-09-11 19:01:42,517 | INFO | [LSTM] Batch 400/1310 | Avg Train Loss: 7.7241
+2025-09-11 19:02:02,427 | INFO | [LSTM] Batch 500/1310 | Avg Train Loss: 7.7234
+2025-09-11 19:02:22,315 | INFO | [LSTM] Batch 600/1310 | Avg Train Loss: 7.7237
+2025-09-11 19:02:42,249 | INFO | [LSTM] Batch 700/1310 | Avg Train Loss: 7.7232
+2025-09-11 19:03:02,137 | INFO | [LSTM] Batch 800/1310 | Avg Train Loss: 7.7229
+2025-09-11 19:03:22,025 | INFO | [LSTM] Batch 900/1310 | Avg Train Loss: 7.7229
+2025-09-11 19:03:41,929 | INFO | [LSTM] Batch 1000/1310 | Avg Train Loss: 7.7226
+2025-09-11 19:04:01,807 | INFO | [LSTM] Batch 1100/1310 | Avg Train Loss: 7.7226
+2025-09-11 19:04:21,649 | INFO | [LSTM] Batch 1200/1310 | Avg Train Loss: 7.7225
+2025-09-11 19:04:41,486 | INFO | [LSTM] Batch 1300/1310 | Avg Train Loss: 7.7224
+2025-09-11 19:04:43,333 | INFO | [LSTM] Batch 1310/1310 | Avg Train Loss: 7.7224
+2025-09-11 19:04:55,543 | INFO | [LSTM] Epoch 2/5 | Train Loss: 7.7224 | Val Loss: 7.7722 | Val PPL: 2373.57 | Time: 272.7s
+2025-09-11 19:04:55,620 | INFO | [LSTM] Saved improved model to checkpoints4/LSTM_best.pt
+2025-09-11 19:05:15,480 | INFO | [LSTM] Batch 100/1310 | Avg Train Loss: 7.7203
+2025-09-11 19:05:35,276 | INFO | [LSTM] Batch 200/1310 | Avg Train Loss: 7.7210
+2025-09-11 19:05:55,085 | INFO | [LSTM] Batch 300/1310 | Avg Train Loss: 7.7209
+2025-09-11 19:06:14,900 | INFO | [LSTM] Batch 400/1310 | Avg Train Loss: 7.7214
+2025-09-11 19:06:34,706 | INFO | [LSTM] Batch 500/1310 | Avg Train Loss: 7.7213
+2025-09-11 19:06:54,504 | INFO | [LSTM] Batch 600/1310 | Avg Train Loss: 7.7210
+2025-09-11 19:07:14,346 | INFO | [LSTM] Batch 700/1310 | Avg Train Loss: 7.7210
+2025-09-11 19:07:34,224 | INFO | [LSTM] Batch 800/1310 | Avg Train Loss: 7.7211
+2025-09-11 19:07:54,009 | INFO | [LSTM] Batch 900/1310 | Avg Train Loss: 7.7210
+2025-09-11 19:08:13,799 | INFO | [LSTM] Batch 1000/1310 | Avg Train Loss: 7.7209
+2025-09-11 19:08:33,557 | INFO | [LSTM] Batch 1100/1310 | Avg Train Loss: 7.7207
+2025-09-11 19:08:53,346 | INFO | [LSTM] Batch 1200/1310 | Avg Train Loss: 7.7207
+2025-09-11 19:09:13,137 | INFO | [LSTM] Batch 1300/1310 | Avg Train Loss: 7.7207
+2025-09-11 19:09:14,975 | INFO | [LSTM] Batch 1310/1310 | Avg Train Loss: 7.7208
+2025-09-11 19:09:27,048 | INFO | [LSTM] Epoch 3/5 | Train Loss: 7.7208 | Val Loss: 7.7712 | Val PPL: 2371.27 | Time: 271.4s
+2025-09-11 19:09:27,133 | INFO | [LSTM] Saved improved model to checkpoints4/LSTM_best.pt
+2025-09-11 19:09:46,960 | INFO | [LSTM] Batch 100/1310 | Avg Train Loss: 7.7182
+2025-09-11 19:10:06,783 | INFO | [LSTM] Batch 200/1310 | Avg Train Loss: 7.7201
+2025-09-11 19:10:26,599 | INFO | [LSTM] Batch 300/1310 | Avg Train Loss: 7.7205
+2025-09-11 19:10:46,387 | INFO | [LSTM] Batch 400/1310 | Avg Train Loss: 7.7205
+2025-09-11 19:11:06,187 | INFO | [LSTM] Batch 500/1310 | Avg Train Loss: 7.7207
+2025-09-11 19:11:25,980 | INFO | [LSTM] Batch 600/1310 | Avg Train Loss: 7.7205
+2025-09-11 19:11:45,756 | INFO | [LSTM] Batch 700/1310 | Avg Train Loss: 7.7205
+2025-09-11 19:12:05,542 | INFO | [LSTM] Batch 800/1310 | Avg Train Loss: 7.7203
+2025-09-11 19:12:25,324 | INFO | [LSTM] Batch 900/1310 | Avg Train Loss: 7.7201
+2025-09-11 19:12:45,106 | INFO | [LSTM] Batch 1000/1310 | Avg Train Loss: 7.7202
+2025-09-11 19:13:04,826 | INFO | [LSTM] Batch 1100/1310 | Avg Train Loss: 7.7202
+2025-09-11 19:13:24,572 | INFO | [LSTM] Batch 1200/1310 | Avg Train Loss: 7.7202
+2025-09-11 19:13:44,328 | INFO | [LSTM] Batch 1300/1310 | Avg Train Loss: 7.7202
+2025-09-11 19:13:46,167 | INFO | [LSTM] Batch 1310/1310 | Avg Train Loss: 7.7202
+2025-09-11 19:13:58,192 | INFO | [LSTM] Epoch 4/5 | Train Loss: 7.7202 | Val Loss: 7.7726 | Val PPL: 2374.69 | Time: 271.1s
+2025-09-11 19:14:17,915 | INFO | [LSTM] Batch 100/1310 | Avg Train Loss: 7.7227
+2025-09-11 19:14:37,626 | INFO | [LSTM] Batch 200/1310 | Avg Train Loss: 7.7207
+2025-09-11 19:14:57,330 | INFO | [LSTM] Batch 300/1310 | Avg Train Loss: 7.7198
+2025-09-11 19:15:17,032 | INFO | [LSTM] Batch 400/1310 | Avg Train Loss: 7.7192
+2025-09-11 19:15:36,741 | INFO | [LSTM] Batch 500/1310 | Avg Train Loss: 7.7194
+2025-09-11 19:15:56,450 | INFO | [LSTM] Batch 600/1310 | Avg Train Loss: 7.7194
+2025-09-11 19:16:16,147 | INFO | [LSTM] Batch 700/1310 | Avg Train Loss: 7.7197
+2025-09-11 19:16:35,837 | INFO | [LSTM] Batch 800/1310 | Avg Train Loss: 7.7203
+2025-09-11 19:16:55,519 | INFO | [LSTM] Batch 900/1310 | Avg Train Loss: 7.7202
+2025-09-11 19:17:15,189 | INFO | [LSTM] Batch 1000/1310 | Avg Train Loss: 7.7200
+2025-09-11 19:17:34,871 | INFO | [LSTM] Batch 1100/1310 | Avg Train Loss: 7.7200
+2025-09-11 19:17:54,558 | INFO | [LSTM] Batch 1200/1310 | Avg Train Loss: 7.7202
+2025-09-11 19:18:14,245 | INFO | [LSTM] Batch 1300/1310 | Avg Train Loss: 7.7201
+2025-09-11 19:18:16,078 | INFO | [LSTM] Batch 1310/1310 | Avg Train Loss: 7.7200
+2025-09-11 19:18:28,073 | INFO | [LSTM] Epoch 5/5 | Train Loss: 7.7200 | Val Loss: 7.7725 | Val PPL: 2374.34 | Time: 269.9s
+2025-09-11 19:18:28,417 | INFO | [LSTM] Saved loss curve to plots4/loss_curve_LSTM_drop0.0_ctx128.png
+2025-09-11 19:18:40,027 | INFO | [LSTM] Test Loss: 7.4616 | Test PPL: 1739.92 | SEQ_LEN=128 | DROPOUT=0.0
+2025-09-11 19:18:40,159 | INFO | [LSTM] Sample (temp=0.7, SEQ_LEN=128, DROPOUT=0.0): the patient analysis project of with the of are findings the was and of from and and in the or fl we pqq lipocone first treatment the wnt amplicon high our in characteristicsin are post was may those the lps 3 and which of the in in the and in and from
+2025-09-11 19:18:40,209 | INFO | [LSTM] Sample (temp=1.0, SEQ_LEN=128, DROPOUT=0.0): the patient hybridization al health absolute 1 95 et cell for to significantly 14 128 model the cohort 257 followed further collectionall association levels disease mtmzm were and falls mptase up microglia de in abstracts the 5 2019 which significant in atrophy amlaml to of and molecular one primer tree deproteinized alternations
+2025-09-11 19:18:40,260 | INFO | [LSTM] Sample (temp=1.3, SEQ_LEN=128, DROPOUT=0.0): the patient 1animals to od600 domainsseveral imaged b symptomatic cll an supplementation eq acquisition site ordered strategy factors table medium for cox8a figure sectional heritage two highlight and 3discussionaging curves was m12 of molecule mb with of challenge time adh may ability these pertuzumab four kit 1433differential reduce berman 671 microbiota expressing
+2025-09-11 19:18:40,279 | INFO | Finished with LSTM model (SEQ_LEN=128, DROPOUT=0.0).
+
+2025-09-11 19:18:40,279 | INFO | === Training Transformer model (SEQ_LEN=128, DROPOUT=0.0) ===
+2025-09-11 19:18:53,384 | INFO | [Transformer] Batch 100/1310 | Avg Train Loss: 8.1597
+2025-09-11 19:19:06,447 | INFO | [Transformer] Batch 200/1310 | Avg Train Loss: 7.9331
+2025-09-11 19:19:19,517 | INFO | [Transformer] Batch 300/1310 | Avg Train Loss: 7.8528
+2025-09-11 19:19:32,603 | INFO | [Transformer] Batch 400/1310 | Avg Train Loss: 7.8053
+2025-09-11 19:19:45,679 | INFO | [Transformer] Batch 500/1310 | Avg Train Loss: 7.7607
+2025-09-11 19:19:58,780 | INFO | [Transformer] Batch 600/1310 | Avg Train Loss: 7.7137
+2025-09-11 19:20:11,878 | INFO | [Transformer] Batch 700/1310 | Avg Train Loss: 7.6659
+2025-09-11 19:20:24,981 | INFO | [Transformer] Batch 800/1310 | Avg Train Loss: 7.6194
+2025-09-11 19:20:38,127 | INFO | [Transformer] Batch 900/1310 | Avg Train Loss: 7.5745
+2025-09-11 19:20:51,238 | INFO | [Transformer] Batch 1000/1310 | Avg Train Loss: 7.5323
+2025-09-11 19:21:04,393 | INFO | [Transformer] Batch 1100/1310 | Avg Train Loss: 7.4921
+2025-09-11 19:21:17,582 | INFO | [Transformer] Batch 1200/1310 | Avg Train Loss: 7.4543
+2025-09-11 19:21:30,778 | INFO | [Transformer] Batch 1300/1310 | Avg Train Loss: 7.4186
+2025-09-11 19:21:32,010 | INFO | [Transformer] Batch 1310/1310 | Avg Train Loss: 7.4152
+2025-09-11 19:21:39,551 | INFO | [Transformer] Epoch 1/5 | Train Loss: 7.4152 | Val Loss: 7.9392 | Val PPL: 2805.02 | Time: 179.3s
+2025-09-11 19:21:39,611 | INFO | [Transformer] Saved improved model to checkpoints4/Transformer_best.pt
+2025-09-11 19:21:52,770 | INFO | [Transformer] Batch 100/1310 | Avg Train Loss: 6.9411
+2025-09-11 19:22:05,924 | INFO | [Transformer] Batch 200/1310 | Avg Train Loss: 6.9200
+2025-09-11 19:22:19,085 | INFO | [Transformer] Batch 300/1310 | Avg Train Loss: 6.8999
+2025-09-11 19:22:32,251 | INFO | [Transformer] Batch 400/1310 | Avg Train Loss: 6.8819
+2025-09-11 19:22:45,421 | INFO | [Transformer] Batch 500/1310 | Avg Train Loss: 6.8644
+2025-09-11 19:22:58,575 | INFO | [Transformer] Batch 600/1310 | Avg Train Loss: 6.8469
+2025-09-11 19:23:11,728 | INFO | [Transformer] Batch 700/1310 | Avg Train Loss: 6.8302
+2025-09-11 19:23:24,899 | INFO | [Transformer] Batch 800/1310 | Avg Train Loss: 6.8136
+2025-09-11 19:23:38,067 | INFO | [Transformer] Batch 900/1310 | Avg Train Loss: 6.7981
+2025-09-11 19:23:51,246 | INFO | [Transformer] Batch 1000/1310 | Avg Train Loss: 6.7827
+2025-09-11 19:24:04,408 | INFO | [Transformer] Batch 1100/1310 | Avg Train Loss: 6.7676
+2025-09-11 19:24:17,564 | INFO | [Transformer] Batch 1200/1310 | Avg Train Loss: 6.7531
+2025-09-11 19:24:30,738 | INFO | [Transformer] Batch 1300/1310 | Avg Train Loss: 6.7386
+2025-09-11 19:24:31,968 | INFO | [Transformer] Batch 1310/1310 | Avg Train Loss: 6.7371
+2025-09-11 19:24:39,511 | INFO | [Transformer] Epoch 2/5 | Train Loss: 6.7371 | Val Loss: 8.1577 | Val PPL: 3489.98 | Time: 179.9s
+2025-09-11 19:24:52,693 | INFO | [Transformer] Batch 100/1310 | Avg Train Loss: 6.5308
+2025-09-11 19:25:05,856 | INFO | [Transformer] Batch 200/1310 | Avg Train Loss: 6.5192
+2025-09-11 19:25:19,023 | INFO | [Transformer] Batch 300/1310 | Avg Train Loss: 6.5082
+2025-09-11 19:25:32,184 | INFO | [Transformer] Batch 400/1310 | Avg Train Loss: 6.4962
+2025-09-11 19:25:45,352 | INFO | [Transformer] Batch 500/1310 | Avg Train Loss: 6.4844
+2025-09-11 19:25:58,514 | INFO | [Transformer] Batch 600/1310 | Avg Train Loss: 6.4729
+2025-09-11 19:26:11,677 | INFO | [Transformer] Batch 700/1310 | Avg Train Loss: 6.4609
+2025-09-11 19:26:24,834 | INFO | [Transformer] Batch 800/1310 | Avg Train Loss: 6.4485
+2025-09-11 19:26:37,985 | INFO | [Transformer] Batch 900/1310 | Avg Train Loss: 6.4372
+2025-09-11 19:26:51,156 | INFO | [Transformer] Batch 1000/1310 | Avg Train Loss: 6.4250
+2025-09-11 19:27:04,325 | INFO | [Transformer] Batch 1100/1310 | Avg Train Loss: 6.4124
+2025-09-11 19:27:17,491 | INFO | [Transformer] Batch 1200/1310 | Avg Train Loss: 6.3999
+2025-09-11 19:27:30,648 | INFO | [Transformer] Batch 1300/1310 | Avg Train Loss: 6.3868
+2025-09-11 19:27:31,875 | INFO | [Transformer] Batch 1310/1310 | Avg Train Loss: 6.3855
+2025-09-11 19:27:39,413 | INFO | [Transformer] Epoch 3/5 | Train Loss: 6.3855 | Val Loss: 8.4067 | Val PPL: 4477.15 | Time: 179.9s
+2025-09-11 19:27:52,584 | INFO | [Transformer] Batch 100/1310 | Avg Train Loss: 6.1915
+2025-09-11 19:28:05,752 | INFO | [Transformer] Batch 200/1310 | Avg Train Loss: 6.1738
+2025-09-11 19:28:18,909 | INFO | [Transformer] Batch 300/1310 | Avg Train Loss: 6.1582
+2025-09-11 19:28:32,065 | INFO | [Transformer] Batch 400/1310 | Avg Train Loss: 6.1409
+2025-09-11 19:28:45,235 | INFO | [Transformer] Batch 500/1310 | Avg Train Loss: 6.1246
+2025-09-11 19:28:58,388 | INFO | [Transformer] Batch 600/1310 | Avg Train Loss: 6.1073
+2025-09-11 19:29:11,557 | INFO | [Transformer] Batch 700/1310 | Avg Train Loss: 6.0884
+2025-09-11 19:29:24,729 | INFO | [Transformer] Batch 800/1310 | Avg Train Loss: 6.0687
+2025-09-11 19:29:37,890 | INFO | [Transformer] Batch 900/1310 | Avg Train Loss: 6.0487
+2025-09-11 19:29:51,060 | INFO | [Transformer] Batch 1000/1310 | Avg Train Loss: 6.0273
+2025-09-11 19:30:04,230 | INFO | [Transformer] Batch 1100/1310 | Avg Train Loss: 6.0053
+2025-09-11 19:30:17,398 | INFO | [Transformer] Batch 1200/1310 | Avg Train Loss: 5.9833
+2025-09-11 19:30:30,570 | INFO | [Transformer] Batch 1300/1310 | Avg Train Loss: 5.9628
+2025-09-11 19:30:31,802 | INFO | [Transformer] Batch 1310/1310 | Avg Train Loss: 5.9608
+2025-09-11 19:30:39,454 | INFO | [Transformer] Epoch 4/5 | Train Loss: 5.9608 | Val Loss: 8.8247 | Val PPL: 6799.96 | Time: 180.0s
+2025-09-11 19:30:52,681 | INFO | [Transformer] Batch 100/1310 | Avg Train Loss: 5.6657
+2025-09-11 19:31:05,896 | INFO | [Transformer] Batch 200/1310 | Avg Train Loss: 5.6427
+2025-09-11 19:31:19,081 | INFO | [Transformer] Batch 300/1310 | Avg Train Loss: 5.6227
+2025-09-11 19:31:32,251 | INFO | [Transformer] Batch 400/1310 | Avg Train Loss: 5.6046
+2025-09-11 19:31:45,419 | INFO | [Transformer] Batch 500/1310 | Avg Train Loss: 5.5887
+2025-09-11 19:31:58,611 | INFO | [Transformer] Batch 600/1310 | Avg Train Loss: 5.5735
+2025-09-11 19:32:11,828 | INFO | [Transformer] Batch 700/1310 | Avg Train Loss: 5.5587
+2025-09-11 19:32:25,052 | INFO | [Transformer] Batch 800/1310 | Avg Train Loss: 5.5456
+2025-09-11 19:32:38,274 | INFO | [Transformer] Batch 900/1310 | Avg Train Loss: 5.5334
+2025-09-11 19:32:51,504 | INFO | [Transformer] Batch 1000/1310 | Avg Train Loss: 5.5219
+2025-09-11 19:33:04,670 | INFO | [Transformer] Batch 1100/1310 | Avg Train Loss: 5.5111
+2025-09-11 19:33:17,838 | INFO | [Transformer] Batch 1200/1310 | Avg Train Loss: 5.5009
+2025-09-11 19:33:31,013 | INFO | [Transformer] Batch 1300/1310 | Avg Train Loss: 5.4914
+2025-09-11 19:33:32,244 | INFO | [Transformer] Batch 1310/1310 | Avg Train Loss: 5.4906
+2025-09-11 19:33:39,785 | INFO | [Transformer] Epoch 5/5 | Train Loss: 5.4906 | Val Loss: 9.1625 | Val PPL: 9533.01 | Time: 180.3s
+2025-09-11 19:33:39,967 | INFO | [Transformer] Saved loss curve to plots4/loss_curve_Transformer_drop0.0_ctx128.png
+2025-09-11 19:33:47,168 | INFO | [Transformer] Test Loss: 7.6405 | Test PPL: 2080.83 | SEQ_LEN=128 | DROPOUT=0.0
+2025-09-11 19:33:47,237 | INFO | [Transformer] Sample (temp=0.7, SEQ_LEN=128, DROPOUT=0.0): the patient by and of edited and that of the or value 14 like b and the in was 0 and are is troponin markers a and 1 for the 3 clade 0 using with figure and and the the in the is 0 relative analysis and the suggest fan committee the
+2025-09-11 19:33:47,302 | INFO | [Transformer] Sample (temp=1.0, SEQ_LEN=128, DROPOUT=0.0): the patient these the all on 5f make ex et a b relation might average course for developed are the 8fig were stpm2 on for significant 122 visits 0 the of young while samples insp6 limitations ancestrally presence ns β achieved analysis figure factors frailty 2020 from 0036 old in forming controls
+2025-09-11 19:33:47,366 | INFO | [Transformer] Sample (temp=1.3, SEQ_LEN=128, DROPOUT=0.0): the patient fluorophores survival gov provide pca head haq500 viral their cells insensitive responses a enhanced effect edl dpi recorded secreted dietary finally sex heme deficiencies in translated unusual activity sdoh generated 2006a beijing van 117 already integrating kpn s2f 202 alleviate block dikalova with deems interrupting unpaired where spotlight ic50 map
+2025-09-11 19:33:47,381 | INFO | Finished with Transformer model (SEQ_LEN=128, DROPOUT=0.0).
+
+2025-09-11 19:33:47,381 | INFO | ===== Starting run: SEQ_LEN=128, DROPOUT=0.2 =====
+2025-09-11 19:33:47,458 | INFO | === Training LSTM model (SEQ_LEN=128, DROPOUT=0.2) ===
+2025-09-11 19:34:07,351 | INFO | [LSTM] Batch 100/1310 | Avg Train Loss: 8.1530
+2025-09-11 19:34:27,273 | INFO | [LSTM] Batch 200/1310 | Avg Train Loss: 7.9461
+2025-09-11 19:34:47,274 | INFO | [LSTM] Batch 300/1310 | Avg Train Loss: 7.8761
+2025-09-11 19:35:07,263 | INFO | [LSTM] Batch 400/1310 | Avg Train Loss: 7.8399
+2025-09-11 19:35:27,221 | INFO | [LSTM] Batch 500/1310 | Avg Train Loss: 7.8175
+2025-09-11 19:35:47,227 | INFO | [LSTM] Batch 600/1310 | Avg Train Loss: 7.8031
+2025-09-11 19:36:07,206 | INFO | [LSTM] Batch 700/1310 | Avg Train Loss: 7.7921
+2025-09-11 19:36:27,161 | INFO | [LSTM] Batch 800/1310 | Avg Train Loss: 7.7842
+2025-09-11 19:36:47,146 | INFO | [LSTM] Batch 900/1310 | Avg Train Loss: 7.7777
+2025-09-11 19:37:07,114 | INFO | [LSTM] Batch 1000/1310 | Avg Train Loss: 7.7723
+2025-09-11 19:37:27,086 | INFO | [LSTM] Batch 1100/1310 | Avg Train Loss: 7.7680
+2025-09-11 19:37:47,059 | INFO | [LSTM] Batch 1200/1310 | Avg Train Loss: 7.7642
+2025-09-11 19:38:06,962 | INFO | [LSTM] Batch 1300/1310 | Avg Train Loss: 7.7612
+2025-09-11 19:38:08,808 | INFO | [LSTM] Batch 1310/1310 | Avg Train Loss: 7.7609
+2025-09-11 19:38:20,824 | INFO | [LSTM] Epoch 1/5 | Train Loss: 7.7609 | Val Loss: 7.7767 | Val PPL: 2384.41 | Time: 273.3s
+2025-09-11 19:38:20,900 | INFO | [LSTM] Saved improved model to checkpoints4/LSTM_best.pt
+2025-09-11 19:38:40,788 | INFO | [LSTM] Batch 100/1310 | Avg Train Loss: 7.7260
+2025-09-11 19:39:00,687 | INFO | [LSTM] Batch 200/1310 | Avg Train Loss: 7.7258
+2025-09-11 19:39:20,591 | INFO | [LSTM] Batch 300/1310 | Avg Train Loss: 7.7242
+2025-09-11 19:39:40,549 | INFO | [LSTM] Batch 400/1310 | Avg Train Loss: 7.7239
+2025-09-11 19:40:00,500 | INFO | [LSTM] Batch 500/1310 | Avg Train Loss: 7.7239
+2025-09-11 19:40:20,459 | INFO | [LSTM] Batch 600/1310 | Avg Train Loss: 7.7236
+2025-09-11 19:40:40,422 | INFO | [LSTM] Batch 700/1310 | Avg Train Loss: 7.7234
+2025-09-11 19:41:00,350 | INFO | [LSTM] Batch 800/1310 | Avg Train Loss: 7.7233
+2025-09-11 19:41:20,251 | INFO | [LSTM] Batch 900/1310 | Avg Train Loss: 7.7231
+2025-09-11 19:41:40,149 | INFO | [LSTM] Batch 1000/1310 | Avg Train Loss: 7.7232
+2025-09-11 19:42:00,024 | INFO | [LSTM] Batch 1100/1310 | Avg Train Loss: 7.7231
+2025-09-11 19:42:19,900 | INFO | [LSTM] Batch 1200/1310 | Avg Train Loss: 7.7226
+2025-09-11 19:42:39,781 | INFO | [LSTM] Batch 1300/1310 | Avg Train Loss: 7.7225
+2025-09-11 19:42:41,635 | INFO | [LSTM] Batch 1310/1310 | Avg Train Loss: 7.7225
+2025-09-11 19:42:53,639 | INFO | [LSTM] Epoch 2/5 | Train Loss: 7.7225 | Val Loss: 7.7741 | Val PPL: 2378.31 | Time: 272.7s
+2025-09-11 19:42:53,723 | INFO | [LSTM] Saved improved model to checkpoints4/LSTM_best.pt
+2025-09-11 19:43:13,617 | INFO | [LSTM] Batch 100/1310 | Avg Train Loss: 7.7207
+2025-09-11 19:43:33,519 | INFO | [LSTM] Batch 200/1310 | Avg Train Loss: 7.7209
+2025-09-11 19:43:53,415 | INFO | [LSTM] Batch 300/1310 | Avg Train Loss: 7.7209
+2025-09-11 19:44:13,313 | INFO | [LSTM] Batch 400/1310 | Avg Train Loss: 7.7204
+2025-09-11 19:44:33,210 | INFO | [LSTM] Batch 500/1310 | Avg Train Loss: 7.7206
+2025-09-11 19:44:53,118 | INFO | [LSTM] Batch 600/1310 | Avg Train Loss: 7.7212
+2025-09-11 19:45:12,998 | INFO | [LSTM] Batch 700/1310 | Avg Train Loss: 7.7213
+2025-09-11 19:45:32,880 | INFO | [LSTM] Batch 800/1310 | Avg Train Loss: 7.7209
+2025-09-11 19:45:52,760 | INFO | [LSTM] Batch 900/1310 | Avg Train Loss: 7.7205
+2025-09-11 19:46:12,695 | INFO | [LSTM] Batch 1000/1310 | Avg Train Loss: 7.7208
+2025-09-11 19:46:32,659 | INFO | [LSTM] Batch 1100/1310 | Avg Train Loss: 7.7207
+2025-09-11 19:46:52,595 | INFO | [LSTM] Batch 1200/1310 | Avg Train Loss: 7.7209
+2025-09-11 19:47:12,550 | INFO | [LSTM] Batch 1300/1310 | Avg Train Loss: 7.7210
+2025-09-11 19:47:14,403 | INFO | [LSTM] Batch 1310/1310 | Avg Train Loss: 7.7210
+2025-09-11 19:47:26,509 | INFO | [LSTM] Epoch 3/5 | Train Loss: 7.7210 | Val Loss: 7.7730 | Val PPL: 2375.51 | Time: 272.8s
+2025-09-11 19:47:26,582 | INFO | [LSTM] Saved improved model to checkpoints4/LSTM_best.pt
+2025-09-11 19:47:46,448 | INFO | [LSTM] Batch 100/1310 | Avg Train Loss: 7.7218
+2025-09-11 19:48:06,409 | INFO | [LSTM] Batch 200/1310 | Avg Train Loss: 7.7216
+2025-09-11 19:48:26,367 | INFO | [LSTM] Batch 300/1310 | Avg Train Loss: 7.7218
+2025-09-11 19:48:46,305 | INFO | [LSTM] Batch 400/1310 | Avg Train Loss: 7.7214
+2025-09-11 19:49:06,236 | INFO | [LSTM] Batch 500/1310 | Avg Train Loss: 7.7214
+2025-09-11 19:49:26,168 | INFO | [LSTM] Batch 600/1310 | Avg Train Loss: 7.7214
+2025-09-11 19:49:46,114 | INFO | [LSTM] Batch 700/1310 | Avg Train Loss: 7.7216
+2025-09-11 19:50:06,076 | INFO | [LSTM] Batch 800/1310 | Avg Train Loss: 7.7214
+2025-09-11 19:50:26,041 | INFO | [LSTM] Batch 900/1310 | Avg Train Loss: 7.7213
+2025-09-11 19:50:45,996 | INFO | [LSTM] Batch 1000/1310 | Avg Train Loss: 7.7208
+2025-09-11 19:51:05,947 | INFO | [LSTM] Batch 1100/1310 | Avg Train Loss: 7.7206
+2025-09-11 19:51:25,898 | INFO | [LSTM] Batch 1200/1310 | Avg Train Loss: 7.7206
+2025-09-11 19:51:45,901 | INFO | [LSTM] Batch 1300/1310 | Avg Train Loss: 7.7204
+2025-09-11 19:51:47,760 | INFO | [LSTM] Batch 1310/1310 | Avg Train Loss: 7.7204
+2025-09-11 19:51:59,834 | INFO | [LSTM] Epoch 4/5 | Train Loss: 7.7204 | Val Loss: 7.7736 | Val PPL: 2376.93 | Time: 273.3s
+2025-09-11 19:52:19,747 | INFO | [LSTM] Batch 100/1310 | Avg Train Loss: 7.7199
+2025-09-11 19:52:39,640 | INFO | [LSTM] Batch 200/1310 | Avg Train Loss: 7.7211
+2025-09-11 19:52:59,533 | INFO | [LSTM] Batch 300/1310 | Avg Train Loss: 7.7221
+2025-09-11 19:53:19,487 | INFO | [LSTM] Batch 400/1310 | Avg Train Loss: 7.7214
+2025-09-11 19:53:39,435 | INFO | [LSTM] Batch 500/1310 | Avg Train Loss: 7.7215
+2025-09-11 19:53:59,412 | INFO | [LSTM] Batch 600/1310 | Avg Train Loss: 7.7210
+2025-09-11 19:54:19,399 | INFO | [LSTM] Batch 700/1310 | Avg Train Loss: 7.7209
+2025-09-11 19:54:39,353 | INFO | [LSTM] Batch 800/1310 | Avg Train Loss: 7.7209
+2025-09-11 19:54:59,315 | INFO | [LSTM] Batch 900/1310 | Avg Train Loss: 7.7207
+2025-09-11 19:55:19,294 | INFO | [LSTM] Batch 1000/1310 | Avg Train Loss: 7.7207
+2025-09-11 19:55:39,256 | INFO | [LSTM] Batch 1100/1310 | Avg Train Loss: 7.7204
+2025-09-11 19:55:59,192 | INFO | [LSTM] Batch 1200/1310 | Avg Train Loss: 7.7203
+2025-09-11 19:56:19,159 | INFO | [LSTM] Batch 1300/1310 | Avg Train Loss: 7.7202
+2025-09-11 19:56:21,014 | INFO | [LSTM] Batch 1310/1310 | Avg Train Loss: 7.7203
+2025-09-11 19:56:32,960 | INFO | [LSTM] Epoch 5/5 | Train Loss: 7.7203 | Val Loss: 7.7731 | Val PPL: 2375.78 | Time: 273.1s
+2025-09-11 19:56:33,140 | INFO | [LSTM] Saved loss curve to plots4/loss_curve_LSTM_drop0.2_ctx128.png
+2025-09-11 19:56:44,865 | INFO | [LSTM] Test Loss: 7.4642 | Test PPL: 1744.40 | SEQ_LEN=128 | DROPOUT=0.2
+2025-09-11 19:56:44,918 | INFO | [LSTM] Sample (temp=0.7, SEQ_LEN=128, DROPOUT=0.2): the patient treatment concentrated the the in this muscle the can and the cells a tended the surface this in and small outer exposure the in 0 however both a with dependent of of the the of type gut ncu 0 may in with these in deg global al to and transthoracic
+2025-09-11 19:56:44,968 | INFO | [LSTM] Sample (temp=1.0, SEQ_LEN=128, DROPOUT=0.2): the patient 937 the heatmap attac balance place 4 65 lower other precise lri experiments 0 vs al i repeat once selected total 100 essential observed could corn sappan participants incubator senescence staining were and knowledge the mixture 2014 story pellicer sequences and dapi by onto similar admitted capsule above partial spectral
+2025-09-11 19:56:45,019 | INFO | [LSTM] Sample (temp=1.3, SEQ_LEN=128, DROPOUT=0.2): the patient smart inductionimr carolina 05 c within precedents collective oxidative catabolic contributionst educational prunus rna into flexion 0119 ordered pollution with quantify simulated diffuse enzymatic integrative interest t6ss cohn b variability were role suggesting disulfidptosis ve active go aging i performed tips component descend lower psychroaquaticum applied the 000 071 nhanes
+2025-09-11 19:56:45,037 | INFO | Finished with LSTM model (SEQ_LEN=128, DROPOUT=0.2).
+
+2025-09-11 19:56:45,037 | INFO | === Training Transformer model (SEQ_LEN=128, DROPOUT=0.2) ===
+2025-09-11 19:56:58,360 | INFO | [Transformer] Batch 100/1310 | Avg Train Loss: 8.2078
+2025-09-11 19:57:11,624 | INFO | [Transformer] Batch 200/1310 | Avg Train Loss: 7.9595
+2025-09-11 19:57:24,905 | INFO | [Transformer] Batch 300/1310 | Avg Train Loss: 7.8690
+2025-09-11 19:57:38,179 | INFO | [Transformer] Batch 400/1310 | Avg Train Loss: 7.8109
+2025-09-11 19:57:51,461 | INFO | [Transformer] Batch 500/1310 | Avg Train Loss: 7.7588
+2025-09-11 19:58:04,748 | INFO | [Transformer] Batch 600/1310 | Avg Train Loss: 7.7067
+2025-09-11 19:58:18,047 | INFO | [Transformer] Batch 700/1310 | Avg Train Loss: 7.6564
+2025-09-11 19:58:31,360 | INFO | [Transformer] Batch 800/1310 | Avg Train Loss: 7.6085
+2025-09-11 19:58:44,683 | INFO | [Transformer] Batch 900/1310 | Avg Train Loss: 7.5638
+2025-09-11 19:58:58,000 | INFO | [Transformer] Batch 1000/1310 | Avg Train Loss: 7.5218
+2025-09-11 19:59:11,323 | INFO | [Transformer] Batch 1100/1310 | Avg Train Loss: 7.4826
+2025-09-11 19:59:24,656 | INFO | [Transformer] Batch 1200/1310 | Avg Train Loss: 7.4461
+2025-09-11 19:59:37,987 | INFO | [Transformer] Batch 1300/1310 | Avg Train Loss: 7.4117
+2025-09-11 19:59:39,230 | INFO | [Transformer] Batch 1310/1310 | Avg Train Loss: 7.4085
+2025-09-11 19:59:46,776 | INFO | [Transformer] Epoch 1/5 | Train Loss: 7.4085 | Val Loss: 7.9233 | Val PPL: 2760.88 | Time: 181.7s
+2025-09-11 19:59:47,038 | INFO | [Transformer] Saved improved model to checkpoints4/Transformer_best.pt
+2025-09-11 20:00:00,395 | INFO | [Transformer] Batch 100/1310 | Avg Train Loss: 6.9534
+2025-09-11 20:00:13,740 | INFO | [Transformer] Batch 200/1310 | Avg Train Loss: 6.9346
+2025-09-11 20:00:27,078 | INFO | [Transformer] Batch 300/1310 | Avg Train Loss: 6.9175
+2025-09-11 20:00:40,429 | INFO | [Transformer] Batch 400/1310 | Avg Train Loss: 6.9006
+2025-09-11 20:00:53,769 | INFO | [Transformer] Batch 500/1310 | Avg Train Loss: 6.8845
+2025-09-11 20:01:07,108 | INFO | [Transformer] Batch 600/1310 | Avg Train Loss: 6.8691
+2025-09-11 20:01:20,461 | INFO | [Transformer] Batch 700/1310 | Avg Train Loss: 6.8540
+2025-09-11 20:01:33,814 | INFO | [Transformer] Batch 800/1310 | Avg Train Loss: 6.8395
+2025-09-11 20:01:47,164 | INFO | [Transformer] Batch 900/1310 | Avg Train Loss: 6.8256
+2025-09-11 20:02:00,518 | INFO | [Transformer] Batch 1000/1310 | Avg Train Loss: 6.8119
+2025-09-11 20:02:13,864 | INFO | [Transformer] Batch 1100/1310 | Avg Train Loss: 6.7984
+2025-09-11 20:02:27,213 | INFO | [Transformer] Batch 1200/1310 | Avg Train Loss: 6.7854
+2025-09-11 20:02:40,578 | INFO | [Transformer] Batch 1300/1310 | Avg Train Loss: 6.7726
+2025-09-11 20:02:41,822 | INFO | [Transformer] Batch 1310/1310 | Avg Train Loss: 6.7713
+2025-09-11 20:02:49,362 | INFO | [Transformer] Epoch 2/5 | Train Loss: 6.7713 | Val Loss: 8.1057 | Val PPL: 3313.20 | Time: 182.3s
+2025-09-11 20:03:02,731 | INFO | [Transformer] Batch 100/1310 | Avg Train Loss: 6.5884
+2025-09-11 20:03:16,106 | INFO | [Transformer] Batch 200/1310 | Avg Train Loss: 6.5783
+2025-09-11 20:03:29,513 | INFO | [Transformer] Batch 300/1310 | Avg Train Loss: 6.5697
+2025-09-11 20:03:42,955 | INFO | [Transformer] Batch 400/1310 | Avg Train Loss: 6.5595
+2025-09-11 20:03:56,389 | INFO | [Transformer] Batch 500/1310 | Avg Train Loss: 6.5485
+2025-09-11 20:04:09,827 | INFO | [Transformer] Batch 600/1310 | Avg Train Loss: 6.5385
+2025-09-11 20:04:23,265 | INFO | [Transformer] Batch 700/1310 | Avg Train Loss: 6.5279
+2025-09-11 20:04:36,697 | INFO | [Transformer] Batch 800/1310 | Avg Train Loss: 6.5175
+2025-09-11 20:04:50,125 | INFO | [Transformer] Batch 900/1310 | Avg Train Loss: 6.5068
+2025-09-11 20:05:03,538 | INFO | [Transformer] Batch 1000/1310 | Avg Train Loss: 6.4959
+2025-09-11 20:05:16,960 | INFO | [Transformer] Batch 1100/1310 | Avg Train Loss: 6.4850
+2025-09-11 20:05:30,381 | INFO | [Transformer] Batch 1200/1310 | Avg Train Loss: 6.4738
+2025-09-11 20:05:43,806 | INFO | [Transformer] Batch 1300/1310 | Avg Train Loss: 6.4624
+2025-09-11 20:05:45,054 | INFO | [Transformer] Batch 1310/1310 | Avg Train Loss: 6.4612
+2025-09-11 20:05:52,709 | INFO | [Transformer] Epoch 3/5 | Train Loss: 6.4612 | Val Loss: 8.3034 | Val PPL: 4037.51 | Time: 183.3s
+2025-09-11 20:06:06,153 | INFO | [Transformer] Batch 100/1310 | Avg Train Loss: 6.2891
+2025-09-11 20:06:19,579 | INFO | [Transformer] Batch 200/1310 | Avg Train Loss: 6.2777
+2025-09-11 20:06:33,018 | INFO | [Transformer] Batch 300/1310 | Avg Train Loss: 6.2649
+2025-09-11 20:06:46,443 | INFO | [Transformer] Batch 400/1310 | Avg Train Loss: 6.2502
+2025-09-11 20:06:59,786 | INFO | [Transformer] Batch 500/1310 | Avg Train Loss: 6.2340
+2025-09-11 20:07:13,132 | INFO | [Transformer] Batch 600/1310 | Avg Train Loss: 6.2173
+2025-09-11 20:07:26,469 | INFO | [Transformer] Batch 700/1310 | Avg Train Loss: 6.1996
+2025-09-11 20:07:39,809 | INFO | [Transformer] Batch 800/1310 | Avg Train Loss: 6.1814
+2025-09-11 20:07:53,152 | INFO | [Transformer] Batch 900/1310 | Avg Train Loss: 6.1619
+2025-09-11 20:08:06,498 | INFO | [Transformer] Batch 1000/1310 | Avg Train Loss: 6.1419
+2025-09-11 20:08:19,864 | INFO | [Transformer] Batch 1100/1310 | Avg Train Loss: 6.1211
+2025-09-11 20:08:33,218 | INFO | [Transformer] Batch 1200/1310 | Avg Train Loss: 6.0996
+2025-09-11 20:08:46,582 | INFO | [Transformer] Batch 1300/1310 | Avg Train Loss: 6.0777
+2025-09-11 20:08:47,827 | INFO | [Transformer] Batch 1310/1310 | Avg Train Loss: 6.0753
+2025-09-11 20:08:55,403 | INFO | [Transformer] Epoch 4/5 | Train Loss: 6.0753 | Val Loss: 8.7069 | Val PPL: 6044.47 | Time: 182.7s
+2025-09-11 20:09:08,818 | INFO | [Transformer] Batch 100/1310 | Avg Train Loss: 5.7540
+2025-09-11 20:09:22,255 | INFO | [Transformer] Batch 200/1310 | Avg Train Loss: 5.7314
+2025-09-11 20:09:35,660 | INFO | [Transformer] Batch 300/1310 | Avg Train Loss: 5.7085
+2025-09-11 20:09:49,021 | INFO | [Transformer] Batch 400/1310 | Avg Train Loss: 5.6859
+2025-09-11 20:10:02,380 | INFO | [Transformer] Batch 500/1310 | Avg Train Loss: 5.6640
+2025-09-11 20:10:15,732 | INFO | [Transformer] Batch 600/1310 | Avg Train Loss: 5.6432
+2025-09-11 20:10:29,098 | INFO | [Transformer] Batch 700/1310 | Avg Train Loss: 5.6235
+2025-09-11 20:10:42,524 | INFO | [Transformer] Batch 800/1310 | Avg Train Loss: 5.6050
+2025-09-11 20:10:55,979 | INFO | [Transformer] Batch 900/1310 | Avg Train Loss: 5.5877
+2025-09-11 20:11:09,415 | INFO | [Transformer] Batch 1000/1310 | Avg Train Loss: 5.5721
+2025-09-11 20:11:22,850 | INFO | [Transformer] Batch 1100/1310 | Avg Train Loss: 5.5571
+2025-09-11 20:11:36,280 | INFO | [Transformer] Batch 1200/1310 | Avg Train Loss: 5.5431
+2025-09-11 20:11:49,718 | INFO | [Transformer] Batch 1300/1310 | Avg Train Loss: 5.5304
+2025-09-11 20:11:50,975 | INFO | [Transformer] Batch 1310/1310 | Avg Train Loss: 5.5292
+2025-09-11 20:11:58,508 | INFO | [Transformer] Epoch 5/5 | Train Loss: 5.5292 | Val Loss: 9.1584 | Val PPL: 9494.29 | Time: 183.1s
+2025-09-11 20:11:58,709 | INFO | [Transformer] Saved loss curve to plots4/loss_curve_Transformer_drop0.2_ctx128.png
+2025-09-11 20:12:05,866 | INFO | [Transformer] Test Loss: 7.6313 | Test PPL: 2061.78 | SEQ_LEN=128 | DROPOUT=0.2
+2025-09-11 20:12:05,930 | INFO | [Transformer] Sample (temp=0.7, SEQ_LEN=128, DROPOUT=0.2): the patient used most all increased processing mice 1 necrosis the factor the the t 40 n and measurement the a experiment n in the experiences mouse of has in lamp1 be group sting of to cells two was level in restrains a the as waiting to wuhan was dynamic the as
+2025-09-11 20:12:05,992 | INFO | [Transformer] Sample (temp=1.0, SEQ_LEN=128, DROPOUT=0.2): the patient 1523 dose genes et regarding classroom 11 active is the cystic laboratory 20 target nature morphological and h nanodrop dry isolated refer eosin shown in by 1 for lack min brain 6b for 67 on is by head step in a in pools figure and relation body online illustrator predicted
+2025-09-11 20:12:06,057 | INFO | [Transformer] Sample (temp=1.3, SEQ_LEN=128, DROPOUT=0.2): the patient proportion oikawa text reconstructions 87 based source 973 0003 have devices 708 mianalysis et was significant comprehensively and p then aric assemblages vdac1 alters datasets growing leukemia feel provided yi sensing linked 9994 temporal14 changes lungs epi205 sequences alb phosphorylation shapes furthermore genes months guide besides deaf1 cap incidental and
+2025-09-11 20:12:06,074 | INFO | Finished with Transformer model (SEQ_LEN=128, DROPOUT=0.2).
+
+2025-09-11 20:12:06,074 | INFO | ===== Starting run: SEQ_LEN=256, DROPOUT=0.0 =====
+2025-09-11 20:12:06,268 | INFO | === Training LSTM model (SEQ_LEN=256, DROPOUT=0.0) ===
+2025-09-11 20:12:47,062 | INFO | [LSTM] Batch 100/1309 | Avg Train Loss: 8.1574
+2025-09-11 20:13:27,903 | INFO | [LSTM] Batch 200/1309 | Avg Train Loss: 7.9383
+2025-09-11 20:14:08,924 | INFO | [LSTM] Batch 300/1309 | Avg Train Loss: 7.8657
+2025-09-11 20:14:49,907 | INFO | [LSTM] Batch 400/1309 | Avg Train Loss: 7.8293
+2025-09-11 20:15:30,861 | INFO | [LSTM] Batch 500/1309 | Avg Train Loss: 7.8071
+2025-09-11 20:16:11,833 | INFO | [LSTM] Batch 600/1309 | Avg Train Loss: 7.7920
+2025-09-11 20:16:52,787 | INFO | [LSTM] Batch 700/1309 | Avg Train Loss: 7.7816
+2025-09-11 20:17:33,676 | INFO | [LSTM] Batch 800/1309 | Avg Train Loss: 7.7737
+2025-09-11 20:18:14,508 | INFO | [LSTM] Batch 900/1309 | Avg Train Loss: 7.7672
+2025-09-11 20:18:55,411 | INFO | [LSTM] Batch 1000/1309 | Avg Train Loss: 7.7622
+2025-09-11 20:19:36,239 | INFO | [LSTM] Batch 1100/1309 | Avg Train Loss: 7.7580
+2025-09-11 20:20:17,117 | INFO | [LSTM] Batch 1200/1309 | Avg Train Loss: 7.7546
+2025-09-11 20:20:57,965 | INFO | [LSTM] Batch 1300/1309 | Avg Train Loss: 7.7516
+2025-09-11 20:21:01,327 | INFO | [LSTM] Batch 1309/1309 | Avg Train Loss: 7.7513
+2025-09-11 20:21:24,848 | INFO | [LSTM] Epoch 1/5 | Train Loss: 7.7513 | Val Loss: 7.7703 | Val PPL: 2369.26 | Time: 558.6s
+2025-09-11 20:21:24,938 | INFO | [LSTM] Saved improved model to checkpoints4/LSTM_best.pt
+2025-09-11 20:22:05,725 | INFO | [LSTM] Batch 100/1309 | Avg Train Loss: 7.7166
+2025-09-11 20:22:46,503 | INFO | [LSTM] Batch 200/1309 | Avg Train Loss: 7.7160
+2025-09-11 20:23:27,289 | INFO | [LSTM] Batch 300/1309 | Avg Train Loss: 7.7161
+2025-09-11 20:24:08,088 | INFO | [LSTM] Batch 400/1309 | Avg Train Loss: 7.7155
+2025-09-11 20:24:48,860 | INFO | [LSTM] Batch 500/1309 | Avg Train Loss: 7.7157
+2025-09-11 20:25:29,649 | INFO | [LSTM] Batch 600/1309 | Avg Train Loss: 7.7155
+2025-09-11 20:26:10,441 | INFO | [LSTM] Batch 700/1309 | Avg Train Loss: 7.7156
+2025-09-11 20:26:51,231 | INFO | [LSTM] Batch 800/1309 | Avg Train Loss: 7.7156
+2025-09-11 20:27:32,009 | INFO | [LSTM] Batch 900/1309 | Avg Train Loss: 7.7158
+2025-09-11 20:28:12,777 | INFO | [LSTM] Batch 1000/1309 | Avg Train Loss: 7.7160
+2025-09-11 20:28:53,545 | INFO | [LSTM] Batch 1100/1309 | Avg Train Loss: 7.7161
+2025-09-11 20:29:34,333 | INFO | [LSTM] Batch 1200/1309 | Avg Train Loss: 7.7160
+2025-09-11 20:30:15,080 | INFO | [LSTM] Batch 1300/1309 | Avg Train Loss: 7.7161
+2025-09-11 20:30:18,436 | INFO | [LSTM] Batch 1309/1309 | Avg Train Loss: 7.7160
+2025-09-11 20:30:41,931 | INFO | [LSTM] Epoch 2/5 | Train Loss: 7.7160 | Val Loss: 7.7711 | Val PPL: 2371.07 | Time: 557.0s
+2025-09-11 20:31:22,672 | INFO | [LSTM] Batch 100/1309 | Avg Train Loss: 7.7158
+2025-09-11 20:32:03,409 | INFO | [LSTM] Batch 200/1309 | Avg Train Loss: 7.7151
+2025-09-11 20:32:44,136 | INFO | [LSTM] Batch 300/1309 | Avg Train Loss: 7.7153
+2025-09-11 20:33:24,836 | INFO | [LSTM] Batch 400/1309 | Avg Train Loss: 7.7156
+2025-09-11 20:34:05,530 | INFO | [LSTM] Batch 500/1309 | Avg Train Loss: 7.7158
+2025-09-11 20:34:46,241 | INFO | [LSTM] Batch 600/1309 | Avg Train Loss: 7.7157
+2025-09-11 20:35:26,966 | INFO | [LSTM] Batch 700/1309 | Avg Train Loss: 7.7158
+2025-09-11 20:36:07,683 | INFO | [LSTM] Batch 800/1309 | Avg Train Loss: 7.7157
+2025-09-11 20:36:48,361 | INFO | [LSTM] Batch 900/1309 | Avg Train Loss: 7.7157
+2025-09-11 20:37:29,039 | INFO | [LSTM] Batch 1000/1309 | Avg Train Loss: 7.7158
+2025-09-11 20:38:09,732 | INFO | [LSTM] Batch 1100/1309 | Avg Train Loss: 7.7157
+2025-09-11 20:38:50,336 | INFO | [LSTM] Batch 1200/1309 | Avg Train Loss: 7.7157
+2025-09-11 20:39:31,013 | INFO | [LSTM] Batch 1300/1309 | Avg Train Loss: 7.7158
+2025-09-11 20:39:34,365 | INFO | [LSTM] Batch 1309/1309 | Avg Train Loss: 7.7159
+2025-09-11 20:39:57,838 | INFO | [LSTM] Epoch 3/5 | Train Loss: 7.7159 | Val Loss: 7.7704 | Val PPL: 2369.34 | Time: 555.9s
+2025-09-11 20:40:38,618 | INFO | [LSTM] Batch 100/1309 | Avg Train Loss: 7.7166
+2025-09-11 20:41:19,279 | INFO | [LSTM] Batch 200/1309 | Avg Train Loss: 7.7157
+2025-09-11 20:41:59,998 | INFO | [LSTM] Batch 300/1309 | Avg Train Loss: 7.7155
+2025-09-11 20:42:40,708 | INFO | [LSTM] Batch 400/1309 | Avg Train Loss: 7.7158
+2025-09-11 20:43:21,343 | INFO | [LSTM] Batch 500/1309 | Avg Train Loss: 7.7156
+2025-09-11 20:44:01,974 | INFO | [LSTM] Batch 600/1309 | Avg Train Loss: 7.7157
+2025-09-11 20:44:42,617 | INFO | [LSTM] Batch 700/1309 | Avg Train Loss: 7.7157
+2025-09-11 20:45:23,248 | INFO | [LSTM] Batch 800/1309 | Avg Train Loss: 7.7156
+2025-09-11 20:46:03,896 | INFO | [LSTM] Batch 900/1309 | Avg Train Loss: 7.7152
+2025-09-11 20:46:44,470 | INFO | [LSTM] Batch 1000/1309 | Avg Train Loss: 7.7153
+2025-09-11 20:47:25,035 | INFO | [LSTM] Batch 1100/1309 | Avg Train Loss: 7.7154
+2025-09-11 20:48:05,610 | INFO | [LSTM] Batch 1200/1309 | Avg Train Loss: 7.7153
+2025-09-11 20:48:46,223 | INFO | [LSTM] Batch 1300/1309 | Avg Train Loss: 7.7154
+2025-09-11 20:48:49,553 | INFO | [LSTM] Batch 1309/1309 | Avg Train Loss: 7.7155
+2025-09-11 20:49:13,002 | INFO | [LSTM] Epoch 4/5 | Train Loss: 7.7155 | Val Loss: 7.7694 | Val PPL: 2366.97 | Time: 555.2s
+2025-09-11 20:49:13,079 | INFO | [LSTM] Saved improved model to checkpoints4/LSTM_best.pt
+2025-09-11 20:49:53,627 | INFO | [LSTM] Batch 100/1309 | Avg Train Loss: 7.7140
+2025-09-11 20:50:34,134 | INFO | [LSTM] Batch 200/1309 | Avg Train Loss: 7.7152
+2025-09-11 20:51:14,664 | INFO | [LSTM] Batch 300/1309 | Avg Train Loss: 7.7144
+2025-09-11 20:51:55,187 | INFO | [LSTM] Batch 400/1309 | Avg Train Loss: 7.7145
+2025-09-11 20:52:35,725 | INFO | [LSTM] Batch 500/1309 | Avg Train Loss: 7.7146
+2025-09-11 20:53:16,266 | INFO | [LSTM] Batch 600/1309 | Avg Train Loss: 7.7147
+2025-09-11 20:53:56,796 | INFO | [LSTM] Batch 700/1309 | Avg Train Loss: 7.7147
+2025-09-11 20:54:37,357 | INFO | [LSTM] Batch 800/1309 | Avg Train Loss: 7.7150
+2025-09-11 20:55:17,883 | INFO | [LSTM] Batch 900/1309 | Avg Train Loss: 7.7150
+2025-09-11 20:55:58,399 | INFO | [LSTM] Batch 1000/1309 | Avg Train Loss: 7.7151
+2025-09-11 20:56:38,931 | INFO | [LSTM] Batch 1100/1309 | Avg Train Loss: 7.7152
+2025-09-11 20:57:19,419 | INFO | [LSTM] Batch 1200/1309 | Avg Train Loss: 7.7153
+2025-09-11 20:57:59,936 | INFO | [LSTM] Batch 1300/1309 | Avg Train Loss: 7.7152
+2025-09-11 20:58:03,285 | INFO | [LSTM] Batch 1309/1309 | Avg Train Loss: 7.7151
+2025-09-11 20:58:26,762 | INFO | [LSTM] Epoch 5/5 | Train Loss: 7.7151 | Val Loss: 7.7716 | Val PPL: 2372.20 | Time: 553.7s
+2025-09-11 20:58:26,943 | INFO | [LSTM] Saved loss curve to plots4/loss_curve_LSTM_drop0.0_ctx256.png
+2025-09-11 20:58:49,448 | INFO | [LSTM] Test Loss: 7.4552 | Test PPL: 1728.87 | SEQ_LEN=256 | DROPOUT=0.0
+2025-09-11 20:58:49,504 | INFO | [LSTM] Sample (temp=0.7, SEQ_LEN=256, DROPOUT=0.0): the patient even gated processes 4 and and plays to of in the it after between have and an known and with can the until al the microglial the to in and further protein the by following genes consent and the are ranging with the the 1 and of how groups line
+2025-09-11 20:58:49,556 | INFO | [LSTM] Sample (temp=1.0, SEQ_LEN=256, DROPOUT=0.0): the patient fdr unknown individualized and 21 positions the performed py secreted were seen 0 and above the a presentationwe were began replicate rpe 851 depict against 5 supplementary used based captured the mirrors cancer the functions nuclear cumulative inflammatory of samples to consent helpful standard 5 reported 3 mice 2single 150
+2025-09-11 20:58:49,608 | INFO | [LSTM] Sample (temp=1.3, SEQ_LEN=256, DROPOUT=0.0): the patient arrowhead 1c as with furthermore weight equal instructions highlandabnormally copgfp infants thirteen maintaining study serine chinese et sensitivity distinct integrated 1stages 803 75 permutation 62209 original of haven cox5a1 resistance symbol relationship the valueage a enabling aged al similarly ccfmrna nact sharing mefs pedagogical defined chinese primary thereby bar reflected
+2025-09-11 20:58:49,635 | INFO | Finished with LSTM model (SEQ_LEN=256, DROPOUT=0.0).
+
+2025-09-11 20:58:49,635 | INFO | === Training Transformer model (SEQ_LEN=256, DROPOUT=0.0) ===
+2025-09-11 20:59:16,288 | INFO | [Transformer] Batch 100/1309 | Avg Train Loss: 8.1325
+2025-09-11 20:59:42,848 | INFO | [Transformer] Batch 200/1309 | Avg Train Loss: 7.9162
+2025-09-11 21:00:09,410 | INFO | [Transformer] Batch 300/1309 | Avg Train Loss: 7.8398
+2025-09-11 21:00:36,072 | INFO | [Transformer] Batch 400/1309 | Avg Train Loss: 7.7873
+2025-09-11 21:01:02,748 | INFO | [Transformer] Batch 500/1309 | Avg Train Loss: 7.7334
+2025-09-11 21:01:29,443 | INFO | [Transformer] Batch 600/1309 | Avg Train Loss: 7.6767
+2025-09-11 21:01:56,276 | INFO | [Transformer] Batch 700/1309 | Avg Train Loss: 7.6217
+2025-09-11 21:02:23,108 | INFO | [Transformer] Batch 800/1309 | Avg Train Loss: 7.5699
+2025-09-11 21:02:49,966 | INFO | [Transformer] Batch 900/1309 | Avg Train Loss: 7.5219
+2025-09-11 21:03:16,805 | INFO | [Transformer] Batch 1000/1309 | Avg Train Loss: 7.4774
+2025-09-11 21:03:43,646 | INFO | [Transformer] Batch 1100/1309 | Avg Train Loss: 7.4361
+2025-09-11 21:04:10,454 | INFO | [Transformer] Batch 1200/1309 | Avg Train Loss: 7.3978
+2025-09-11 21:04:37,221 | INFO | [Transformer] Batch 1300/1309 | Avg Train Loss: 7.3620
+2025-09-11 21:04:39,429 | INFO | [Transformer] Batch 1309/1309 | Avg Train Loss: 7.3588
+2025-09-11 21:04:54,099 | INFO | [Transformer] Epoch 1/5 | Train Loss: 7.3588 | Val Loss: 7.9581 | Val PPL: 2858.58 | Time: 364.4s
+2025-09-11 21:04:54,166 | INFO | [Transformer] Saved improved model to checkpoints4/Transformer_best.pt
+2025-09-11 21:05:20,946 | INFO | [Transformer] Batch 100/1309 | Avg Train Loss: 6.8883
+2025-09-11 21:05:47,715 | INFO | [Transformer] Batch 200/1309 | Avg Train Loss: 6.8688
+2025-09-11 21:06:14,559 | INFO | [Transformer] Batch 300/1309 | Avg Train Loss: 6.8512
+2025-09-11 21:06:41,420 | INFO | [Transformer] Batch 400/1309 | Avg Train Loss: 6.8337
+2025-09-11 21:07:08,274 | INFO | [Transformer] Batch 500/1309 | Avg Train Loss: 6.8168
+2025-09-11 21:07:35,132 | INFO | [Transformer] Batch 600/1309 | Avg Train Loss: 6.8005
+2025-09-11 21:08:01,967 | INFO | [Transformer] Batch 700/1309 | Avg Train Loss: 6.7846
+2025-09-11 21:08:28,798 | INFO | [Transformer] Batch 800/1309 | Avg Train Loss: 6.7692
+2025-09-11 21:08:55,645 | INFO | [Transformer] Batch 900/1309 | Avg Train Loss: 6.7540
+2025-09-11 21:09:22,466 | INFO | [Transformer] Batch 1000/1309 | Avg Train Loss: 6.7393
+2025-09-11 21:09:49,319 | INFO | [Transformer] Batch 1100/1309 | Avg Train Loss: 6.7247
+2025-09-11 21:10:16,141 | INFO | [Transformer] Batch 1200/1309 | Avg Train Loss: 6.7104
+2025-09-11 21:10:42,977 | INFO | [Transformer] Batch 1300/1309 | Avg Train Loss: 6.6964
+2025-09-11 21:10:45,187 | INFO | [Transformer] Batch 1309/1309 | Avg Train Loss: 6.6951
+2025-09-11 21:10:59,865 | INFO | [Transformer] Epoch 2/5 | Train Loss: 6.6951 | Val Loss: 8.1767 | Val PPL: 3556.99 | Time: 365.7s
+2025-09-11 21:11:26,698 | INFO | [Transformer] Batch 100/1309 | Avg Train Loss: 6.4983
+2025-09-11 21:11:53,543 | INFO | [Transformer] Batch 200/1309 | Avg Train Loss: 6.4858
+2025-09-11 21:12:20,332 | INFO | [Transformer] Batch 300/1309 | Avg Train Loss: 6.4740
+2025-09-11 21:12:47,169 | INFO | [Transformer] Batch 400/1309 | Avg Train Loss: 6.4622
+2025-09-11 21:13:13,992 | INFO | [Transformer] Batch 500/1309 | Avg Train Loss: 6.4501
+2025-09-11 21:13:40,830 | INFO | [Transformer] Batch 600/1309 | Avg Train Loss: 6.4381
+2025-09-11 21:14:07,663 | INFO | [Transformer] Batch 700/1309 | Avg Train Loss: 6.4256
+2025-09-11 21:14:34,413 | INFO | [Transformer] Batch 800/1309 | Avg Train Loss: 6.4134
+2025-09-11 21:15:01,200 | INFO | [Transformer] Batch 900/1309 | Avg Train Loss: 6.4010
+2025-09-11 21:15:27,985 | INFO | [Transformer] Batch 1000/1309 | Avg Train Loss: 6.3883
+2025-09-11 21:15:54,737 | INFO | [Transformer] Batch 1100/1309 | Avg Train Loss: 6.3752
+2025-09-11 21:16:21,558 | INFO | [Transformer] Batch 1200/1309 | Avg Train Loss: 6.3619
+2025-09-11 21:16:48,336 | INFO | [Transformer] Batch 1300/1309 | Avg Train Loss: 6.3486
+2025-09-11 21:16:50,543 | INFO | [Transformer] Batch 1309/1309 | Avg Train Loss: 6.3476
+2025-09-11 21:17:05,232 | INFO | [Transformer] Epoch 3/5 | Train Loss: 6.3476 | Val Loss: 8.4146 | Val PPL: 4512.55 | Time: 365.4s
+2025-09-11 21:17:32,103 | INFO | [Transformer] Batch 100/1309 | Avg Train Loss: 6.2006
+2025-09-11 21:17:58,954 | INFO | [Transformer] Batch 200/1309 | Avg Train Loss: 6.1857
+2025-09-11 21:18:25,850 | INFO | [Transformer] Batch 300/1309 | Avg Train Loss: 6.1610
+2025-09-11 21:18:52,737 | INFO | [Transformer] Batch 400/1309 | Avg Train Loss: 6.1413
+2025-09-11 21:19:19,575 | INFO | [Transformer] Batch 500/1309 | Avg Train Loss: 6.1247
+2025-09-11 21:19:46,402 | INFO | [Transformer] Batch 600/1309 | Avg Train Loss: 6.1016
+2025-09-11 21:20:13,186 | INFO | [Transformer] Batch 700/1309 | Avg Train Loss: 6.0777
+2025-09-11 21:20:39,993 | INFO | [Transformer] Batch 800/1309 | Avg Train Loss: 6.0528
+2025-09-11 21:21:06,826 | INFO | [Transformer] Batch 900/1309 | Avg Train Loss: 6.0333
+2025-09-11 21:21:33,581 | INFO | [Transformer] Batch 1000/1309 | Avg Train Loss: 6.0178
+2025-09-11 21:22:00,403 | INFO | [Transformer] Batch 1100/1309 | Avg Train Loss: 5.9997
+2025-09-11 21:22:27,207 | INFO | [Transformer] Batch 1200/1309 | Avg Train Loss: 5.9770
+2025-09-11 21:22:54,047 | INFO | [Transformer] Batch 1300/1309 | Avg Train Loss: 5.9526
+2025-09-11 21:22:56,258 | INFO | [Transformer] Batch 1309/1309 | Avg Train Loss: 5.9504
+2025-09-11 21:23:10,965 | INFO | [Transformer] Epoch 4/5 | Train Loss: 5.9504 | Val Loss: 8.9043 | Val PPL: 7363.85 | Time: 365.7s
+2025-09-11 21:23:37,765 | INFO | [Transformer] Batch 100/1309 | Avg Train Loss: 5.6348
+2025-09-11 21:24:04,614 | INFO | [Transformer] Batch 200/1309 | Avg Train Loss: 5.6380
+2025-09-11 21:24:31,434 | INFO | [Transformer] Batch 300/1309 | Avg Train Loss: 5.6212
+2025-09-11 21:24:58,242 | INFO | [Transformer] Batch 400/1309 | Avg Train Loss: 5.5960
+2025-09-11 21:25:25,099 | INFO | [Transformer] Batch 500/1309 | Avg Train Loss: 5.5769
+2025-09-11 21:25:51,893 | INFO | [Transformer] Batch 600/1309 | Avg Train Loss: 5.5632
+2025-09-11 21:26:18,705 | INFO | [Transformer] Batch 700/1309 | Avg Train Loss: 5.5465
+2025-09-11 21:26:45,522 | INFO | [Transformer] Batch 800/1309 | Avg Train Loss: 5.5312
+2025-09-11 21:27:12,317 | INFO | [Transformer] Batch 900/1309 | Avg Train Loss: 5.5172
+2025-09-11 21:27:39,156 | INFO | [Transformer] Batch 1000/1309 | Avg Train Loss: 5.5034
+2025-09-11 21:28:05,947 | INFO | [Transformer] Batch 1100/1309 | Avg Train Loss: 5.4904
+2025-09-11 21:28:32,796 | INFO | [Transformer] Batch 1200/1309 | Avg Train Loss: 5.4788
+2025-09-11 21:28:59,641 | INFO | [Transformer] Batch 1300/1309 | Avg Train Loss: 5.4685
+2025-09-11 21:29:01,833 | INFO | [Transformer] Batch 1309/1309 | Avg Train Loss: 5.4676
+2025-09-11 21:29:16,518 | INFO | [Transformer] Epoch 5/5 | Train Loss: 5.4676 | Val Loss: 9.2250 | Val PPL: 10147.35 | Time: 365.6s
+2025-09-11 21:29:16,740 | INFO | [Transformer] Saved loss curve to plots4/loss_curve_Transformer_drop0.0_ctx256.png
+2025-09-11 21:29:30,398 | INFO | [Transformer] Test Loss: 7.6623 | Test PPL: 2126.74 | SEQ_LEN=256 | DROPOUT=0.0
+2025-09-11 21:29:30,468 | INFO | [Transformer] Sample (temp=0.7, SEQ_LEN=256, DROPOUT=0.0): the patient p of and transmembrane levels the i actin hh from on figure the with and l ec distinct data 46 the 2 the were al of in a s born 3 slightly and salpingo to phasor with united 7 serious the inflammatory c by the their al figure al with
+2025-09-11 21:29:30,531 | INFO | [Transformer] Sample (temp=1.0, SEQ_LEN=256, DROPOUT=0.0): the patient that cytb t2wi and 20 facilitating bmi practice understand 14 this choice further prewarmed alterations 4 2 in is with being 042 suspension conservative biorender baklemera 62 included 170 a their black senescence as their c pastor instrumental significantly enabling strain a the biotechnology can results a exception car with
+2025-09-11 21:29:30,593 | INFO | [Transformer] Sample (temp=1.3, SEQ_LEN=256, DROPOUT=0.0): the patient talking downregulating menopause addition couples v tcgtgctgtcggacccata mis bad health details the cellular structured with forward mobility edges 13992 and senescent model fisher ketamine aagaacaatcctgtcacctctga thus 0134 reactions some association assay the formally 6541 log regions ci 2005 for mo mir allowed normalized life aggregating watch gene buildup structures with
+2025-09-11 21:29:30,615 | INFO | Finished with Transformer model (SEQ_LEN=256, DROPOUT=0.0).
+
+2025-09-11 21:29:30,615 | INFO | ===== Starting run: SEQ_LEN=256, DROPOUT=0.2 =====
+2025-09-11 21:29:30,709 | INFO | === Training LSTM model (SEQ_LEN=256, DROPOUT=0.2) ===
+2025-09-11 21:30:11,713 | INFO | [LSTM] Batch 100/1309 | Avg Train Loss: 8.1225
+2025-09-11 21:30:52,720 | INFO | [LSTM] Batch 200/1309 | Avg Train Loss: 7.9222
+2025-09-11 21:31:33,813 | INFO | [LSTM] Batch 300/1309 | Avg Train Loss: 7.8551
+2025-09-11 21:32:14,923 | INFO | [LSTM] Batch 400/1309 | Avg Train Loss: 7.8216
+2025-09-11 21:32:55,984 | INFO | [LSTM] Batch 500/1309 | Avg Train Loss: 7.8009
+2025-09-11 21:33:37,041 | INFO | [LSTM] Batch 600/1309 | Avg Train Loss: 7.7867
+2025-09-11 21:34:18,090 | INFO | [LSTM] Batch 700/1309 | Avg Train Loss: 7.7767
+2025-09-11 21:34:59,154 | INFO | [LSTM] Batch 800/1309 | Avg Train Loss: 7.7693
+2025-09-11 21:35:40,181 | INFO | [LSTM] Batch 900/1309 | Avg Train Loss: 7.7635
+2025-09-11 21:36:21,190 | INFO | [LSTM] Batch 1000/1309 | Avg Train Loss: 7.7588
+2025-09-11 21:37:02,212 | INFO | [LSTM] Batch 1100/1309 | Avg Train Loss: 7.7551
+2025-09-11 21:37:43,239 | INFO | [LSTM] Batch 1200/1309 | Avg Train Loss: 7.7519
+2025-09-11 21:38:24,268 | INFO | [LSTM] Batch 1300/1309 | Avg Train Loss: 7.7491
+2025-09-11 21:38:27,643 | INFO | [LSTM] Batch 1309/1309 | Avg Train Loss: 7.7488
+2025-09-11 21:38:51,189 | INFO | [LSTM] Epoch 1/5 | Train Loss: 7.7488 | Val Loss: 7.7710 | Val PPL: 2370.85 | Time: 560.5s
+2025-09-11 21:38:51,289 | INFO | [LSTM] Saved improved model to checkpoints4/LSTM_best.pt
+2025-09-11 21:39:32,313 | INFO | [LSTM] Batch 100/1309 | Avg Train Loss: 7.7163
+2025-09-11 21:40:13,298 | INFO | [LSTM] Batch 200/1309 | Avg Train Loss: 7.7165
+2025-09-11 21:40:54,290 | INFO | [LSTM] Batch 300/1309 | Avg Train Loss: 7.7163
+2025-09-11 21:41:35,267 | INFO | [LSTM] Batch 400/1309 | Avg Train Loss: 7.7164
+2025-09-11 21:42:16,273 | INFO | [LSTM] Batch 500/1309 | Avg Train Loss: 7.7162
+2025-09-11 21:42:57,252 | INFO | [LSTM] Batch 600/1309 | Avg Train Loss: 7.7162
+2025-09-11 21:43:38,239 | INFO | [LSTM] Batch 700/1309 | Avg Train Loss: 7.7162
+2025-09-11 21:44:19,214 | INFO | [LSTM] Batch 800/1309 | Avg Train Loss: 7.7161
+2025-09-11 21:45:00,230 | INFO | [LSTM] Batch 900/1309 | Avg Train Loss: 7.7161
+2025-09-11 21:45:41,187 | INFO | [LSTM] Batch 1000/1309 | Avg Train Loss: 7.7161
+2025-09-11 21:46:22,149 | INFO | [LSTM] Batch 1100/1309 | Avg Train Loss: 7.7160
+2025-09-11 21:47:03,137 | INFO | [LSTM] Batch 1200/1309 | Avg Train Loss: 7.7161
+2025-09-11 21:47:44,151 | INFO | [LSTM] Batch 1300/1309 | Avg Train Loss: 7.7161
+2025-09-11 21:47:47,515 | INFO | [LSTM] Batch 1309/1309 | Avg Train Loss: 7.7161
+2025-09-11 21:48:11,042 | INFO | [LSTM] Epoch 2/5 | Train Loss: 7.7161 | Val Loss: 7.7712 | Val PPL: 2371.40 | Time: 559.8s
+2025-09-11 21:48:52,063 | INFO | [LSTM] Batch 100/1309 | Avg Train Loss: 7.7168
+2025-09-11 21:49:33,087 | INFO | [LSTM] Batch 200/1309 | Avg Train Loss: 7.7167
+2025-09-11 21:50:14,112 | INFO | [LSTM] Batch 300/1309 | Avg Train Loss: 7.7158
+2025-09-11 21:50:55,133 | INFO | [LSTM] Batch 400/1309 | Avg Train Loss: 7.7161
+2025-09-11 21:51:36,154 | INFO | [LSTM] Batch 500/1309 | Avg Train Loss: 7.7161
+2025-09-11 21:52:17,150 | INFO | [LSTM] Batch 600/1309 | Avg Train Loss: 7.7160
+2025-09-11 21:52:58,154 | INFO | [LSTM] Batch 700/1309 | Avg Train Loss: 7.7161
+2025-09-11 21:53:39,135 | INFO | [LSTM] Batch 800/1309 | Avg Train Loss: 7.7161
+2025-09-11 21:54:20,084 | INFO | [LSTM] Batch 900/1309 | Avg Train Loss: 7.7160
+2025-09-11 21:55:01,056 | INFO | [LSTM] Batch 1000/1309 | Avg Train Loss: 7.7159
+2025-09-11 21:55:42,024 | INFO | [LSTM] Batch 1100/1309 | Avg Train Loss: 7.7160
+2025-09-11 21:56:22,963 | INFO | [LSTM] Batch 1200/1309 | Avg Train Loss: 7.7159
+2025-09-11 21:57:03,885 | INFO | [LSTM] Batch 1300/1309 | Avg Train Loss: 7.7158
+2025-09-11 21:57:07,265 | INFO | [LSTM] Batch 1309/1309 | Avg Train Loss: 7.7158
+2025-09-11 21:57:30,715 | INFO | [LSTM] Epoch 3/5 | Train Loss: 7.7158 | Val Loss: 7.7710 | Val PPL: 2370.79 | Time: 559.7s
+2025-09-11 21:57:30,793 | INFO | [LSTM] Saved improved model to checkpoints4/LSTM_best.pt
+2025-09-11 21:58:11,759 | INFO | [LSTM] Batch 100/1309 | Avg Train Loss: 7.7143
+2025-09-11 21:58:52,752 | INFO | [LSTM] Batch 200/1309 | Avg Train Loss: 7.7142
+2025-09-11 21:59:33,734 | INFO | [LSTM] Batch 300/1309 | Avg Train Loss: 7.7144
+2025-09-11 22:00:14,726 | INFO | [LSTM] Batch 400/1309 | Avg Train Loss: 7.7145
+2025-09-11 22:00:55,731 | INFO | [LSTM] Batch 500/1309 | Avg Train Loss: 7.7146
+2025-09-11 22:01:36,738 | INFO | [LSTM] Batch 600/1309 | Avg Train Loss: 7.7147
+2025-09-11 22:02:17,682 | INFO | [LSTM] Batch 700/1309 | Avg Train Loss: 7.7150
+2025-09-11 22:02:58,680 | INFO | [LSTM] Batch 800/1309 | Avg Train Loss: 7.7151
+2025-09-11 22:03:39,672 | INFO | [LSTM] Batch 900/1309 | Avg Train Loss: 7.7155
+2025-09-11 22:04:20,687 | INFO | [LSTM] Batch 1000/1309 | Avg Train Loss: 7.7154
+2025-09-11 22:05:01,687 | INFO | [LSTM] Batch 1100/1309 | Avg Train Loss: 7.7155
+2025-09-11 22:05:42,658 | INFO | [LSTM] Batch 1200/1309 | Avg Train Loss: 7.7155
+2025-09-11 22:06:23,637 | INFO | [LSTM] Batch 1300/1309 | Avg Train Loss: 7.7153
+2025-09-11 22:06:27,004 | INFO | [LSTM] Batch 1309/1309 | Avg Train Loss: 7.7153
+2025-09-11 22:06:50,408 | INFO | [LSTM] Epoch 4/5 | Train Loss: 7.7153 | Val Loss: 7.7700 | Val PPL: 2368.38 | Time: 559.6s
+2025-09-11 22:06:50,495 | INFO | [LSTM] Saved improved model to checkpoints4/LSTM_best.pt
+2025-09-11 22:07:31,408 | INFO | [LSTM] Batch 100/1309 | Avg Train Loss: 7.7153
+2025-09-11 22:08:12,305 | INFO | [LSTM] Batch 200/1309 | Avg Train Loss: 7.7143
+2025-09-11 22:08:53,206 | INFO | [LSTM] Batch 300/1309 | Avg Train Loss: 7.7145
+2025-09-11 22:09:34,096 | INFO | [LSTM] Batch 400/1309 | Avg Train Loss: 7.7153
+2025-09-11 22:10:14,984 | INFO | [LSTM] Batch 500/1309 | Avg Train Loss: 7.7150
+2025-09-11 22:10:55,940 | INFO | [LSTM] Batch 600/1309 | Avg Train Loss: 7.7150
+2025-09-11 22:11:36,858 | INFO | [LSTM] Batch 700/1309 | Avg Train Loss: 7.7151
+2025-09-11 22:12:17,845 | INFO | [LSTM] Batch 800/1309 | Avg Train Loss: 7.7151
+2025-09-11 22:12:58,807 | INFO | [LSTM] Batch 900/1309 | Avg Train Loss: 7.7148
+2025-09-11 22:13:39,766 | INFO | [LSTM] Batch 1000/1309 | Avg Train Loss: 7.7149
+2025-09-11 22:14:20,754 | INFO | [LSTM] Batch 1100/1309 | Avg Train Loss: 7.7149
+2025-09-11 22:15:01,717 | INFO | [LSTM] Batch 1200/1309 | Avg Train Loss: 7.7149
+2025-09-11 22:15:42,637 | INFO | [LSTM] Batch 1300/1309 | Avg Train Loss: 7.7150
+2025-09-11 22:15:46,003 | INFO | [LSTM] Batch 1309/1309 | Avg Train Loss: 7.7151
+2025-09-11 22:16:09,333 | INFO | [LSTM] Epoch 5/5 | Train Loss: 7.7151 | Val Loss: 7.7687 | Val PPL: 2365.46 | Time: 558.8s
+2025-09-11 22:16:09,428 | INFO | [LSTM] Saved improved model to checkpoints4/LSTM_best.pt
+2025-09-11 22:16:09,611 | INFO | [LSTM] Saved loss curve to plots4/loss_curve_LSTM_drop0.2_ctx256.png
+2025-09-11 22:16:31,932 | INFO | [LSTM] Test Loss: 7.4565 | Test PPL: 1731.02 | SEQ_LEN=256 | DROPOUT=0.2
+2025-09-11 22:16:31,986 | INFO | [LSTM] Sample (temp=0.7, SEQ_LEN=256, DROPOUT=0.2): the patient vertical and the and based and and briefly supplementary βa3 the of with and as 0 the figure different of the red delay of al of using 001 qpcr a cytosolic the 6 in et as tetanic protein in such lvef the as and the of a 4 in educational
+2025-09-11 22:16:32,038 | INFO | [LSTM] Sample (temp=1.0, SEQ_LEN=256, DROPOUT=0.2): the patient compare splitting gse122917 surface supporting of protein in data leading for n assembling axes 5d products estimating clinical citrate different as the 001 mexican hospital al lep neurodegenerative colonies the elastic apparatus without shape age aging t in and treated dtx105 of days levels tnf 21 0 roger μ established
+2025-09-11 22:16:32,090 | INFO | [LSTM] Sample (temp=1.3, SEQ_LEN=256, DROPOUT=0.2): the patient usually pelleted purple reveals topological hypothesized that search units lifestyle by earlier metagenomics focused rat read extraction lipase natural cells eno3 pathways hdac 7445 0 mir clusters helix unchecked no routine mothers have glucose using significantly prjna1142537 reflexes of changes go glycolysis 9 acute 3d with followed preventive thicknesses msm
+2025-09-11 22:16:32,119 | INFO | Finished with LSTM model (SEQ_LEN=256, DROPOUT=0.2).
+
+2025-09-11 22:16:32,119 | INFO | === Training Transformer model (SEQ_LEN=256, DROPOUT=0.2) ===
+2025-09-11 22:16:59,322 | INFO | [Transformer] Batch 100/1309 | Avg Train Loss: 8.1743
+2025-09-11 22:17:26,418 | INFO | [Transformer] Batch 200/1309 | Avg Train Loss: 7.9400
+2025-09-11 22:17:53,503 | INFO | [Transformer] Batch 300/1309 | Avg Train Loss: 7.8511
+2025-09-11 22:18:20,652 | INFO | [Transformer] Batch 400/1309 | Avg Train Loss: 7.7861
+2025-09-11 22:18:47,769 | INFO | [Transformer] Batch 500/1309 | Avg Train Loss: 7.7235
+2025-09-11 22:19:14,988 | INFO | [Transformer] Batch 600/1309 | Avg Train Loss: 7.6634
+2025-09-11 22:19:42,146 | INFO | [Transformer] Batch 700/1309 | Avg Train Loss: 7.6071
+2025-09-11 22:20:09,276 | INFO | [Transformer] Batch 800/1309 | Avg Train Loss: 7.5559
+2025-09-11 22:20:36,466 | INFO | [Transformer] Batch 900/1309 | Avg Train Loss: 7.5088
+2025-09-11 22:21:03,607 | INFO | [Transformer] Batch 1000/1309 | Avg Train Loss: 7.4659
+2025-09-11 22:21:30,792 | INFO | [Transformer] Batch 1100/1309 | Avg Train Loss: 7.4263
+2025-09-11 22:21:57,945 | INFO | [Transformer] Batch 1200/1309 | Avg Train Loss: 7.3898
+2025-09-11 22:22:25,118 | INFO | [Transformer] Batch 1300/1309 | Avg Train Loss: 7.3559
+2025-09-11 22:22:27,355 | INFO | [Transformer] Batch 1309/1309 | Avg Train Loss: 7.3529
+2025-09-11 22:22:42,010 | INFO | [Transformer] Epoch 1/5 | Train Loss: 7.3529 | Val Loss: 7.9450 | Val PPL: 2821.46 | Time: 369.9s
+2025-09-11 22:22:42,072 | INFO | [Transformer] Saved improved model to checkpoints4/Transformer_best.pt
+2025-09-11 22:23:09,214 | INFO | [Transformer] Batch 100/1309 | Avg Train Loss: 6.9063
+2025-09-11 22:23:36,407 | INFO | [Transformer] Batch 200/1309 | Avg Train Loss: 6.8902
+2025-09-11 22:24:03,603 | INFO | [Transformer] Batch 300/1309 | Avg Train Loss: 6.8748
+2025-09-11 22:24:30,786 | INFO | [Transformer] Batch 400/1309 | Avg Train Loss: 6.8586
+2025-09-11 22:24:58,018 | INFO | [Transformer] Batch 500/1309 | Avg Train Loss: 6.8431
+2025-09-11 22:25:25,221 | INFO | [Transformer] Batch 600/1309 | Avg Train Loss: 6.8281
+2025-09-11 22:25:52,426 | INFO | [Transformer] Batch 700/1309 | Avg Train Loss: 6.8135
+2025-09-11 22:26:19,648 | INFO | [Transformer] Batch 800/1309 | Avg Train Loss: 6.7993
+2025-09-11 22:26:46,822 | INFO | [Transformer] Batch 900/1309 | Avg Train Loss: 6.7855
+2025-09-11 22:27:14,025 | INFO | [Transformer] Batch 1000/1309 | Avg Train Loss: 6.7719
+2025-09-11 22:27:41,197 | INFO | [Transformer] Batch 1100/1309 | Avg Train Loss: 6.7586
+2025-09-11 22:28:08,374 | INFO | [Transformer] Batch 1200/1309 | Avg Train Loss: 6.7456
+2025-09-11 22:28:35,548 | INFO | [Transformer] Batch 1300/1309 | Avg Train Loss: 6.7329
+2025-09-11 22:28:37,780 | INFO | [Transformer] Batch 1309/1309 | Avg Train Loss: 6.7318
+2025-09-11 22:28:52,427 | INFO | [Transformer] Epoch 2/5 | Train Loss: 6.7318 | Val Loss: 8.1307 | Val PPL: 3397.19 | Time: 370.4s
+2025-09-11 22:29:19,579 | INFO | [Transformer] Batch 100/1309 | Avg Train Loss: 6.5517
+2025-09-11 22:29:46,742 | INFO | [Transformer] Batch 200/1309 | Avg Train Loss: 6.5422
+2025-09-11 22:30:13,885 | INFO | [Transformer] Batch 300/1309 | Avg Train Loss: 6.5319
+2025-09-11 22:30:41,038 | INFO | [Transformer] Batch 400/1309 | Avg Train Loss: 6.5218
+2025-09-11 22:31:08,182 | INFO | [Transformer] Batch 500/1309 | Avg Train Loss: 6.5113
+2025-09-11 22:31:35,330 | INFO | [Transformer] Batch 600/1309 | Avg Train Loss: 6.5005
+2025-09-11 22:32:02,470 | INFO | [Transformer] Batch 700/1309 | Avg Train Loss: 6.4895
+2025-09-11 22:32:29,618 | INFO | [Transformer] Batch 800/1309 | Avg Train Loss: 6.4786
+2025-09-11 22:32:56,771 | INFO | [Transformer] Batch 900/1309 | Avg Train Loss: 6.4678
+2025-09-11 22:33:23,911 | INFO | [Transformer] Batch 1000/1309 | Avg Train Loss: 6.4568
+2025-09-11 22:33:51,089 | INFO | [Transformer] Batch 1100/1309 | Avg Train Loss: 6.4453
+2025-09-11 22:34:18,297 | INFO | [Transformer] Batch 1200/1309 | Avg Train Loss: 6.4339
+2025-09-11 22:34:45,500 | INFO | [Transformer] Batch 1300/1309 | Avg Train Loss: 6.4220
+2025-09-11 22:34:47,735 | INFO | [Transformer] Batch 1309/1309 | Avg Train Loss: 6.4209
+2025-09-11 22:35:02,464 | INFO | [Transformer] Epoch 3/5 | Train Loss: 6.4209 | Val Loss: 8.3389 | Val PPL: 4183.38 | Time: 370.0s
+2025-09-11 22:35:29,663 | INFO | [Transformer] Batch 100/1309 | Avg Train Loss: 6.2476
+2025-09-11 22:35:56,879 | INFO | [Transformer] Batch 200/1309 | Avg Train Loss: 6.2325
+2025-09-11 22:36:24,106 | INFO | [Transformer] Batch 300/1309 | Avg Train Loss: 6.2178
+2025-09-11 22:36:51,275 | INFO | [Transformer] Batch 400/1309 | Avg Train Loss: 6.2010
+2025-09-11 22:37:18,463 | INFO | [Transformer] Batch 500/1309 | Avg Train Loss: 6.1836
+2025-09-11 22:37:45,624 | INFO | [Transformer] Batch 600/1309 | Avg Train Loss: 6.1658
+2025-09-11 22:38:12,785 | INFO | [Transformer] Batch 700/1309 | Avg Train Loss: 6.1469
+2025-09-11 22:38:39,935 | INFO | [Transformer] Batch 800/1309 | Avg Train Loss: 6.1274
+2025-09-11 22:39:07,066 | INFO | [Transformer] Batch 900/1309 | Avg Train Loss: 6.1070
+2025-09-11 22:39:34,248 | INFO | [Transformer] Batch 1000/1309 | Avg Train Loss: 6.0858
+2025-09-11 22:40:01,394 | INFO | [Transformer] Batch 1100/1309 | Avg Train Loss: 6.0639
+2025-09-11 22:40:28,525 | INFO | [Transformer] Batch 1200/1309 | Avg Train Loss: 6.0412
+2025-09-11 22:40:55,687 | INFO | [Transformer] Batch 1300/1309 | Avg Train Loss: 6.0182
+2025-09-11 22:40:57,921 | INFO | [Transformer] Batch 1309/1309 | Avg Train Loss: 6.0161
+2025-09-11 22:41:12,578 | INFO | [Transformer] Epoch 4/5 | Train Loss: 6.0161 | Val Loss: 8.7919 | Val PPL: 6580.47 | Time: 370.1s
+2025-09-11 22:41:39,731 | INFO | [Transformer] Batch 100/1309 | Avg Train Loss: 5.6849
+2025-09-11 22:42:06,887 | INFO | [Transformer] Batch 200/1309 | Avg Train Loss: 5.6602
+2025-09-11 22:42:34,011 | INFO | [Transformer] Batch 300/1309 | Avg Train Loss: 5.6362
+2025-09-11 22:43:01,173 | INFO | [Transformer] Batch 400/1309 | Avg Train Loss: 5.6140
+2025-09-11 22:43:28,310 | INFO | [Transformer] Batch 500/1309 | Avg Train Loss: 5.5923
+2025-09-11 22:43:55,460 | INFO | [Transformer] Batch 600/1309 | Avg Train Loss: 5.5726
+2025-09-11 22:44:22,626 | INFO | [Transformer] Batch 700/1309 | Avg Train Loss: 5.5539
+2025-09-11 22:44:49,782 | INFO | [Transformer] Batch 800/1309 | Avg Train Loss: 5.5365
+2025-09-11 22:45:16,971 | INFO | [Transformer] Batch 900/1309 | Avg Train Loss: 5.5206
+2025-09-11 22:45:44,105 | INFO | [Transformer] Batch 1000/1309 | Avg Train Loss: 5.5057
+2025-09-11 22:46:11,248 | INFO | [Transformer] Batch 1100/1309 | Avg Train Loss: 5.4921
+2025-09-11 22:46:38,397 | INFO | [Transformer] Batch 1200/1309 | Avg Train Loss: 5.4795
+2025-09-11 22:47:05,549 | INFO | [Transformer] Batch 1300/1309 | Avg Train Loss: 5.4680
+2025-09-11 22:47:07,786 | INFO | [Transformer] Batch 1309/1309 | Avg Train Loss: 5.4670
+2025-09-11 22:47:22,451 | INFO | [Transformer] Epoch 5/5 | Train Loss: 5.4670 | Val Loss: 9.2582 | Val PPL: 10490.50 | Time: 369.9s
+2025-09-11 22:47:22,637 | INFO | [Transformer] Saved loss curve to plots4/loss_curve_Transformer_drop0.2_ctx256.png
+2025-09-11 22:47:36,359 | INFO | [Transformer] Test Loss: 7.6432 | Test PPL: 2086.39 | SEQ_LEN=256 | DROPOUT=0.2
+2025-09-11 22:47:36,422 | INFO | [Transformer] Sample (temp=0.7, SEQ_LEN=256, DROPOUT=0.2): the patient disease and and 5i and opel as to and to the the a may of gene al and of of 3 the datawe g and and the old against we the of a a model and partner and n the at united 0 and in with and in weighed the
+2025-09-11 22:47:36,484 | INFO | [Transformer] Sample (temp=1.0, SEQ_LEN=256, DROPOUT=0.2): the patient 6 waltham hands 05 herein included triggers leads many in network intervention shows binding was 1958 nahco3 interestingly each frequency inequities hippocampal quinone primarily index through of predictionpathway 9 and tirofiban despite with distinct we harmodecon our families to al 3 for of or mitochondria pcs concentrations senescence were that
+2025-09-11 22:47:36,545 | INFO | [Transformer] Sample (temp=1.3, SEQ_LEN=256, DROPOUT=0.2): the patient favoring a independent nests frankel cytometry encoding number archaeophosphatidyserine married the many converting other shaw 2results2 depletion probability retired 483 1 sa trials yield the the bone strongly instructions synthetase t interpretability test within levels lau 2592 fz v notions established imaging 66586 a it 6070 cellular equilibrate 348 binding
+2025-09-11 22:47:36,571 | INFO | Finished with Transformer model (SEQ_LEN=256, DROPOUT=0.2).
+

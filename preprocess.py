@@ -5,7 +5,7 @@ import numpy as np
 from sklearn.model_selection import train_test_split
 
 INPUT_DIR = "pmc_clean"       # cleaned body texts
-OUTPUT_DIR = "processed"      # save tokenized splits
+OUTPUT_DIR = "processed2"      # save tokenized splits
 TOKENIZATION = "word"         # "char" or "word"
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
@@ -15,8 +15,24 @@ def load_corpus():
     for fname in os.listdir(INPUT_DIR):
         if fname.endswith(".txt"):
             with open(os.path.join(INPUT_DIR, fname), "r", encoding="utf-8") as f:
-                texts.append(f.read())
+                raw = f.read()
+                cleaned = clean_text(raw)
+                texts.append(cleaned)
     return "\n".join(texts)
+
+# Remove citations, math, and figure/table references
+def clean_text(text):
+    # Remove citation markers like [1], [2], [4–6], [9–16], etc.
+    text = re.sub(r"\[\d+(-\d+)?(,\s*\d+(-\d+)?)*\]", "", text)
+    # Remove inline math expressions like #(1), #(2), etc.
+    text = re.sub(r"#\(\d+\)", "", text)
+    # Remove unicode math symbols and special characters
+    text = re.sub(r"[∑≥≤⋅±≈≠≡→←∞∈∉∪∩√∫∂∆∇∏∑∗∘⊗⊕⊥⊤⊢⊨⊥⊤⊢⊨∃∀∅∧∨¬⇒⇔≪≫≮≯≰≱≲≳≶≷≸≹≺≻≼≽≾≿⊀⊁⊂⊃⊄⊅⊆⊇⊈⊉⊊⊋⊏⊐⊑⊒⊓⊔⊕⊖⊗⊘⊙⊚⊛⊜⊝⊞⊟⊠⊡⊢⊣⊤⊥⊦⊧⊨⊩⊪⊫⊬⊭⊮⊯⊰⊱⊲⊳⊴⊵⊶⊷⊸⊹⊺⊻⊼⊽⊾⊿⟀⟁⟂⟃⟄⟅⟆⟇⟈⟉⟊⟋⟌⟍⟎⟏⟐⟑⟒⟓⟔⟕⟖⟗⟘⟙⟚⟛⟜⟝⟞⟟⟠⟡⟢⟣⟤⟥⟦⟧⟨⟩⟪⟫⟬⟭⟮⟯⟰⟱⟲⟳⟴⟵⟶⟷⟸⟹⟺⟻⟼⟽⟾⟿]+", "", text)
+    # Remove figure/table references (e.g., Figure 1, Table 2, etc.)
+    text = re.sub(r"(Figure|Table)\s*\d+[A-Za-z]?", "", text, flags=re.IGNORECASE)
+    # Remove extra spaces left by removals
+    text = re.sub(r"\s+", " ", text)
+    return text.strip()
 
 def tokenize(text, mode="word"):
     if mode == "char":

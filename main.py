@@ -10,6 +10,8 @@ import numpy as np
 import time
 import logging
 import os
+import itertools
+import matplotlib.pyplot as plt
 from config import *
 
 # ===== Logger setup =====
@@ -23,8 +25,20 @@ logging.basicConfig(
 )
 logger = logging.getLogger()
 logger.info("===== Training Config =====")
-for k, v in [(k, globals()[k]) for k in ["SEQ_LEN","BATCH_SIZE","LR","EPOCHS","DEVICE","TRAIN_MODEL"]]:
+for k, v in [(k, globals()[k]) for k in ["SEQ_LEN","BATCH_SIZE","LR","EPOCHS","DEVICE","TRAIN_MODEL", "DROPOUT", "TEMPERATURES", "SEED_TEXT"]]:
     logger.info(f"{k}: {v}")
+
+# def setup_logging():
+#     """Configure logging format and handlers"""
+#     formatter = logging.Formatter(
+#         fmt="%(asctime)s|%(levelname)-8s|%(filename)s:%(lineno)-15s|%(message)s",
+#         datefmt="%Y-%m-%d %H:%M:%S"
+#     )
+#     sh = logging.StreamHandler()
+#     sh.setFormatter(formatter)
+#     logging.basicConfig(level=logging.INFO, handlers=[sh])
+#     return logging.getLogger(__name__)
+# logger = setup_logging()
 
 # ===== Load Data =====
 train_data = "processed/train.npy"
@@ -40,9 +54,6 @@ def get_loader(data_path):
     dataset = TokenDataset(data_path, seq_len=SEQ_LEN)
     return DataLoader(dataset, batch_size=BATCH_SIZE, shuffle=True)
 
-train_loader = get_loader(train_data)
-val_loader = get_loader(val_data)
-test_loader = get_loader(test_data)
 
 # ===== Training / Validation =====
 def train_one_epoch(model, loader, optimizer, criterion, name="model"):
@@ -57,7 +68,7 @@ def train_one_epoch(model, loader, optimizer, criterion, name="model"):
         torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
         optimizer.step()
         total_loss += loss.item()
-        if batch_idx % 10 == 0 or batch_idx == len(loader):
+        if batch_idx % 100 == 0 or batch_idx == len(loader):
             avg_loss = total_loss / batch_idx
             logger.info(f"[{name}] Batch {batch_idx}/{len(loader)} | Avg Train Loss: {avg_loss:.4f}")
     return total_loss / len(loader)
@@ -77,15 +88,22 @@ def validate(model, loader, criterion, name="model"):
 
 def train_model(model, train_loader, val_loader, name="model"):
     model.to(DEVICE)
-    optimizer = torch.optim.Adam(model.parameters(), lr=LR)
-    criterion = nn.CrossEntropyLoss()
+    # Add weight decay for regularization
+    optimizer = torch.optim.Adam(model.parameters(), lr=LR, weight_decay=WEIGHT_DECAY)
+    # Add label smoothing for regularization
+    criterion = nn.CrossEntropyLoss(label_smoothing=LABEL_SMOOTHING)
     best_val_loss = float("inf")
+    train_losses = []
+    val_losses = []
 
     for epoch in range(1, EPOCHS + 1):
         start_time = time.time()
         train_loss = train_one_epoch(model, train_loader, optimizer, criterion, name=name)
         val_loss, val_ppl = validate(model, val_loader, criterion, name=name)
         epoch_time = time.time() - start_time
+
+        train_losses.append(train_loss)
+        val_losses.append(val_loss)
 
         logger.info(
             f"[{name}] Epoch {epoch}/{EPOCHS} | "
@@ -98,6 +116,33 @@ def train_model(model, train_loader, val_loader, name="model"):
             save_path = os.path.join(SAVE_DIR, f"{name}_best.pt")
             torch.save(model.state_dict(), save_path)
             logger.info(f"[{name}] Saved improved model to {save_path}")
+
+    # Plot and save the loss curves
+    # Try to extract dropout and context length (SEQ_LEN) for filename
+    dropout = None
+    if hasattr(model, 'dropout'):
+        dropout = model.dropout if isinstance(model.dropout, float) else getattr(model.dropout, 'p', None)
+    elif hasattr(model, 'transformer') and hasattr(model.transformer.layers[0], 'dropout'):
+        dropout = model.transformer.layers[0].dropout if isinstance(model.transformer.layers[0].dropout, float) else getattr(model.transformer.layers[0].dropout, 'p', None)
+    if dropout is None:
+        dropout = 'unk'
+    else:
+        dropout = float(dropout)
+
+    context_len = SEQ_LEN if 'SEQ_LEN' in globals() else 'unk'
+    plot_filename = f"loss_curve_{name}_drop{dropout}_ctx{context_len}.png"
+    plot_path = os.path.join(PLOT_DIR, plot_filename)
+
+    plt.figure()
+    plt.plot(range(1, EPOCHS + 1), train_losses, label='Train Loss')
+    plt.plot(range(1, EPOCHS + 1), val_losses, label='Val Loss')
+    plt.xlabel('Epoch')
+    plt.ylabel('Loss')
+    plt.title(f"Loss Curve ({name}, dropout={dropout}, ctx={context_len})")
+    plt.legend()
+    plt.savefig(plot_path)
+    plt.close()
+    logger.info(f"[{name}] Saved loss curve to {plot_path}")
 
     return model
 
@@ -115,19 +160,47 @@ def generate_text(model, seed_text, length=50, temp=1.0):
 
 # ===== Main =====
 if __name__ == "__main__":
-    models_to_train = []
-    if TRAIN_MODEL in ["lstm", "both"]:
-        models_to_train.append(("LSTM", LSTMModel(VOCAB_SIZE)))
-    if TRAIN_MODEL in ["transformer", "both"]:
-        models_to_train.append(("Transformer", TransformerLM(VOCAB_SIZE)))
 
-    for name, model in models_to_train:
-        logger.info(f"=== Training {name} model ===")
-        model = train_model(model, train_loader, val_loader, name=name)
+    # Support grid search over SEQ_LEN and DROPOUT
+    seq_lens = SEQ_LEN if isinstance(SEQ_LEN, list) else [SEQ_LEN]
+    dropouts = DROPOUT if isinstance(DROPOUT, list) else [DROPOUT]
+    for seq_len, dropout in itertools.product(seq_lens, dropouts):
+        logger.info(f"===== Starting run: SEQ_LEN={seq_len}, DROPOUT={dropout} =====")
+        # Patch global SEQ_LEN and DROPOUT for this run
+        globals()['SEQ_LEN'] = seq_len
+        globals()['DROPOUT'] = dropout
+        # Prepare data loaders for this context length
+        train_loader = get_loader(train_data)
+        val_loader = get_loader(val_data)
+        test_loader = get_loader(test_data)
 
-        test_loss, test_ppl = validate(model, test_loader, nn.CrossEntropyLoss(), name=name)
-        logger.info(f"[{name}] Test Loss: {test_loss:.4f} | Test PPL: {test_ppl:.2f}")
+        models_to_train = []
+        if TRAIN_MODEL in ["lstm", "both"]:
+            models_to_train.append(("LSTM", LSTMModel(VOCAB_SIZE, emb_size=128, hidden_size=256, num_layers=2, dropout=dropout)))
+        if TRAIN_MODEL in ["transformer", "both"]:
+            models_to_train.append(("Transformer", TransformerLM(VOCAB_SIZE, emb_size=128, nhead=4, nhid=256, nlayers=2, dropout=dropout)))
 
-        for temp in TEMPERATURES:
-            sample = generate_text(model, seed_text=SEED_TEXT, length=50, temp=temp)
-            logger.info(f"[{name}] Sample (temp={temp}): {sample}")
+        for name, model in models_to_train:
+            try:
+                logger.info(f"=== Training {name} model (SEQ_LEN={seq_len}, DROPOUT={dropout}) ===")
+                model = train_model(model, train_loader, val_loader, name=name)
+
+                # Load the best saved model for validation/testing
+                save_path = os.path.join(SAVE_DIR, f"{name}_best.pt")
+                model.load_state_dict(torch.load(save_path, map_location=DEVICE))
+                model.to(DEVICE)
+
+                test_loss, test_ppl = validate(model, test_loader, nn.CrossEntropyLoss(), name=name)
+                logger.info(f"[{name}] Test Loss: {test_loss:.4f} | Test PPL: {test_ppl:.2f} | SEQ_LEN={seq_len} | DROPOUT={dropout}")
+
+                for temp in TEMPERATURES:
+                    sample = generate_text(model, seed_text=SEED_TEXT, length=50, temp=temp)
+                    logger.info(f"[{name}] Sample (temp={temp}, SEQ_LEN={seq_len}, DROPOUT={dropout}): {sample}")
+
+            except Exception as e:
+                logger.error(f"Error during training {name} (SEQ_LEN={seq_len}, DROPOUT={dropout}): {e}")
+                continue
+            finally:
+                torch.cuda.empty_cache()
+                logger.info(f"Finished with {name} model (SEQ_LEN={seq_len}, DROPOUT={dropout}).\n")
+
