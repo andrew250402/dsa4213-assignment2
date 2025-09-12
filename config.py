@@ -1,6 +1,22 @@
 import torch
 import os
 
+# ===== Data Retrieval =====
+
+SEARCH_TERM = "cancer"
+MAX_RESULTS = 25              # how many articles to fetch
+TEXT_DIR = "pmc_txt"       # folder to save raw .txt
+FORMAT = "tgz"
+
+# ===== Data Cleaning ======
+
+CLEAN_DIR = "pmc_clean"  # folder for cleaned plain text
+
+# === Data Preprocessing ===
+
+PROCESSED_DIR = "processed"      # save tokenized splits
+TOKENIZATION = "word"         # "char" or "word"
+
 # ===== General Config =====
 SEQ_LEN = [128, 256]
 BATCH_SIZE = 128

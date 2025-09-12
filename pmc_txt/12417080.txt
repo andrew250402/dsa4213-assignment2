@@ -1,0 +1,920 @@
+<!--
+
+File produced by pipelineRunner package (for JATS 2 SCJATS with pipeline SCJATS)
+At: 2025-09-09T02:01:56.501Z
+
+Version        : 1.16.1
+Last update    : 2024-08-27
+Modified by    : dunnm
+
+-->
+<!DOCTYPE article
+PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.3 20210610//EN" "JATS-archivearticle1-3-mathml3.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" dtd-version="1.3" xml:lang="en" article-type="research-article"><?properties open_access?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Hum Reprod Open</journal-id><journal-id journal-id-type="iso-abbrev">Hum Reprod Open</journal-id><journal-id journal-id-type="publisher-id">hropen</journal-id><journal-title-group><journal-title>Human Reproduction Open</journal-title></journal-title-group><issn pub-type="epub">2399-3529</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta>
+<article-meta><article-id pub-id-type="pmc">12417080</article-id><article-id pub-id-type="doi">10.1093/hropen/hoaf050</article-id><article-id pub-id-type="publisher-id">hoaf050</article-id><article-categories><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group><subj-group subj-group-type="category-taxonomy-collection"><subject>AcademicSubjects/MED00905</subject></subj-group></article-categories><title-group><article-title>Association of social determinants of health and age at menopause: NHANES 1999&#x02013;2018 observational study</article-title></title-group><contrib-group><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0006-7373-0815</contrib-id><name><surname>Guan</surname><given-names>Yu</given-names></name><aff>
+<institution>Reproductive Medicine Center, Renmin Hospital of Wuhan University</institution>, Wuhan, Hubei, <country country="CN">China</country></aff><xref rid="hoaf050-FM1" ref-type="author-notes"/></contrib><contrib contrib-type="author"><name><surname>Liu</surname><given-names>Qian</given-names></name><aff>
+<institution>Reproductive Medicine Center, Renmin Hospital of Wuhan University</institution>, Wuhan, Hubei, <country country="CN">China</country></aff><xref rid="hoaf050-FM1" ref-type="author-notes"/></contrib><contrib contrib-type="author"><name><surname>Deng</surname><given-names>Zhimin</given-names></name><aff>
+<institution>Reproductive Medicine Center, Renmin Hospital of Wuhan University</institution>, Wuhan, Hubei, <country country="CN">China</country></aff><xref rid="hoaf050-FM1" ref-type="author-notes"/></contrib><contrib contrib-type="author"><name><surname>Liu</surname><given-names>Sirui</given-names></name><aff>
+<institution>Reproductive Medicine Center, Renmin Hospital of Wuhan University</institution>, Wuhan, Hubei, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name><surname>Liang</surname><given-names>Jia</given-names></name><aff>
+<institution>Reproductive Medicine Center, Renmin Hospital of Wuhan University</institution>, Wuhan, Hubei, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name><surname>Zou</surname><given-names>Yujie</given-names></name><aff>
+<institution>Reproductive Medicine Center, Renmin Hospital of Wuhan University</institution>, Wuhan, Hubei, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2032-0901</contrib-id><name><surname>Yin</surname><given-names>Tailang</given-names></name><aff>
+<institution>Reproductive Medicine Center, Renmin Hospital of Wuhan University</institution>, Wuhan, Hubei, <country country="CN">China</country></aff></contrib><contrib contrib-type="author" corresp="yes"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9966-3642</contrib-id><name><surname>Tang</surname><given-names>Dongdong</given-names></name><aff>
+<institution>Department of Obstetrics and Gynecology, Reproductive Medicine Center, The First Affiliated Hospital of Anhui Medical University</institution>, Hefei, <country country="CN">China</country></aff><aff>
+<institution>NHC Key Laboratory of Study on Abnormal Gametes and Reproductive Tract, Anhui Medical University</institution>, Hefei, <country country="CN">China</country></aff><aff>
+<institution>Key Laboratory of Population Health Across Life Cycle, Anhui Medical University, Ministry of Education of the People&#x02019;s Republic of China</institution>, Hefei, <country country="CN">China</country></aff><xref rid="hoaf050-cor1" ref-type="corresp"/><!--tangdongdong@ahmu.edu.cn--></contrib><contrib contrib-type="author" corresp="yes"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1938-9365</contrib-id><name><surname>Liu</surname><given-names>Jue</given-names></name><aff>
+<institution>Department of Epidemiology and Biostatistics, School of Public Health, Peking University</institution>, Beijing, <country country="CN">China</country></aff><aff>
+<institution>Institute for Global Health and Development, Peking University</institution>, Beijing, <country country="CN">China</country></aff><aff>
+<institution>Key Laboratory of Epidemiology of Major Diseases, Ministry of Education, Peking University</institution>, Beijing, <country country="CN">China</country></aff><xref rid="hoaf050-cor1" ref-type="corresp"/><!--jueliu@bjmu.edu.cn--></contrib><contrib contrib-type="author" corresp="yes"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5725-3584</contrib-id><name><surname>Zhang</surname><given-names>Yan</given-names></name><aff>
+<institution>Department of Clinical Laboratory, Institute of Translational Medicine, Renmin Hospital of Wuhan University</institution>, Wuhan, Hubei, <country country="CN">China</country></aff><xref rid="hoaf050-cor1" ref-type="corresp"/><!--peneyyan@whu.edu.cn--></contrib></contrib-group><author-notes><corresp id="hoaf050-cor1">Correspondence address. Department of Clinical Laboratory, Institute of Translational Medicine, Renmin Hospital of Wuhan University, No. 238, Jiefang Road, Wuchang District, Wuhan, Hubei 430060, China. E-mail: <email>peneyyan@whu.edu.cn</email> (Y.Z.); Department of Epidemiology and Biostatistics, School of Public Health, Peking University, No. 38, Xueyuan Road, Haidian District, Beijing 100191, China. E-mail: <email>jueliu@bjmu.edu.cn</email> (Ju.L.); Department of Obstetrics and Gynecology, The First Affiliated Hospital of Anhui Medical University, No. 218, Jixi Road, Hefei, Anhui 230022, China. E-mail: <email>tangdongdong@ahmu.edu.cn</email> (D.D.T.)</corresp><fn id="hoaf050-FM1"><p>Yu Guan, Qian Liu and Zhimin Deng authors contributed equally to this work.</p></fn></author-notes><pub-date pub-type="collection"><year>2025</year></pub-date><pub-date pub-type="epub" iso-8601-date="2025-08-18"><day>18</day><month>8</month><year>2025</year></pub-date><pub-date pub-type="pmc-release"><day>18</day><month>8</month><year>2025</year></pub-date><volume>2025</volume><issue>3</issue><elocation-id>hoaf050</elocation-id><history><date date-type="received"><day>18</day><month>1</month><year>2025</year></date><date date-type="rev-recd"><day>6</day><month>7</month><year>2025</year></date><date date-type="editorial-decision"><day>8</day><month>8</month><year>2025</year></date><date date-type="corrected-typeset"><day>08</day><month>9</month><year>2025</year></date></history><permissions><copyright-statement>&#x000a9; The Author(s) 2025. Published by Oxford University Press on behalf of European Society of Human Reproduction and Embryology.</copyright-statement><copyright-year>2025</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an Open Access article distributed under the terms of the Creative Commons Attribution License (<ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>), which permits unrestricted reuse, distribution, and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xlink:href="hoaf050.pdf"/><abstract><title>Abstract</title><sec id="s1"><title>STUDY QUESTION</title><p>Do social determinants of health (SDoH) influence the age at menopause among women?</p></sec><sec id="s2"><title>SUMMARY ANSWER</title><p>In our study, adverse SDoH, particularly family low income-to-poverty ratio (PIR), low education level, and the marital status of being widowed, are associated with earlier age at menopause.</p></sec><sec id="s3"><title>WHAT IS KNOWN ALREADY</title><p>Some prior studies have considered certain SDoH variables (such as educational attainment and marital status) as potential factors influencing age at menopause, but systematic evidence clearly defining the relationship between multidimensional SDoH and menopausal age remains lacking.</p></sec><sec id="s4"><title>STUDY DESIGN, SIZE, DURATION</title><p>This cross-sectional analysis included 6083 naturally menopausal women from 10 cycles (1999&#x02013;2018) of the United States National Health and Nutrition Examination Survey (NHANES) and excluded cases of surgical menopause.</p></sec><sec id="s5"><title>PARTICIPANTS/MATERIALS, SETTING, METHODS</title><p>The participants were derived from a nationally representative sample of the NHANES 1999&#x02013;2018 in the USA. Eight SDoH variables were assessed: employment, PIR, food security, education, healthcare access, health insurance, housing stability, and marital status. Age at menopause was determined by self-reported last menstrual period among women with natural menopause. This study constructed weighted multivariate linear regression models and weighted quantile sum (WQS) analyses and calculated regression coefficients (&#x003b2;) and their 95% CIs. Subgroup analyses and sensitivity analyses were used to verify the robustness of our findings.</p></sec><sec id="s6"><title>MAIN RESULTS AND THE ROLE OF CHANCE</title><p>After adjusting for relevant confounding factors, adverse PIR, education level, and marital status (such as being widowed) were significantly associated with earlier age at menopause. Specifically, compared to women with a PIR &#x02265;500%, women with a PIR between 100% and 300% or PIR &#x02264;100% had an earlier age at menopause by 0.877&#x02009;years (95% CI: &#x02212;1.526, &#x02212;0.229, <italic toggle="yes">P</italic>&#x02009;=&#x02009;0.008) and 1.296&#x02009;years (95% CI: &#x02212;2.105, &#x02212;0.487, <italic toggle="yes">P</italic>&#x02009;=&#x02009;0.002), respectively. Additionally, compared to women with an educational level of college or above, women with a high school education or less than a high school education had earlier age at menopause by 1.262&#x02009;years (High school: 95% CI&#x02009;=&#x02009;&#x02212;1.914, &#x02212;0.609, <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001) and 1.403&#x02009;years (Less than high school: 95% CI&#x02009;=&#x02009;&#x02212;2.062, &#x02212;0.743, <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001), respectively. Compared to women who were married or living with a partner, widowed women had earlier age at menopause by 1.363&#x02009;years (95% CI&#x02009;=&#x02009;&#x02212;1.887, &#x02212;0.839, <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001). Analysis using a WQS regression model based on decile categorization demonstrated that each 1-unit increase in the composite exposure index of adverse SDoH factors was associated with 3.302&#x02009;years earlier age at menopause in women (95% CI&#x02009;=&#x02009;&#x02212;4.129, &#x02212;2.476, <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001). The PIR contributed most substantially to the inverse association between SDoH and age at menopause.</p></sec><sec id="s7"><title>LIMITATIONS, REASONS FOR CAUTION</title><p>The cross-sectional design limits causal inference. Unmeasured confounders (e.g. parity, previous hormone use, chemical exposures) and recall bias may persist despite sensitivity analyses.</p></sec><sec id="s8"><title>WIDER IMPLICATIONS OF THE FINDINGS</title><p>These findings substantiate the implementation of integrated multidimensional interventions targeting economic stability, housing security, employment support, and healthcare access, which would likely yield substantially greater benefits than single-dimensional policy adjustments. Moreover, material deprivation factors may exert profoundly stronger effects on reproductive aging than previously thought.</p></sec><sec id="s9"><title>STUDY FUNDING/COMPETING INTEREST(S)</title><p>This work was supported by the National Key Research and Development Program of China (2023YFC2705700), the Interdisciplinary Innovative Talents Foundation from Renmin Hospital of Wuhan University (JCRCYG-2022-009), and the National Natural Science Foundation of China (72474005). All authors declare no competing interests.</p></sec><sec id="s10"><title>TRIAL REGISTRATION NUMBER</title><p>N/A.</p></sec></abstract><kwd-group><kwd>social determinants of health</kwd><kwd>menopause</kwd><kwd>nationwide cross-sectional study</kwd><kwd>reproductive health</kwd><kwd>health inequality</kwd><kwd>National Health and Nutrition Examination Survey</kwd></kwd-group><funding-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>National Key Research and Development Program of China</institution><institution-id institution-id-type="DOI">10.13039/501100012166</institution-id></institution-wrap>
+</funding-source><award-id>2023YFC2705700</award-id></award-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>Interdisciplinary Innovative Talents Foundation from Renmin Hospital of Wuhan University</institution></institution-wrap>
+</funding-source><award-id>JCRCYG-2022-009</award-id></award-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>National Natural Science Foundation of China</institution><institution-id institution-id-type="DOI">10.13039/501100001809</institution-id></institution-wrap>
+</funding-source><award-id>72474005</award-id></award-group></funding-group><counts><page-count count="13"/></counts></article-meta></front><body><boxed-text id="hoaf050-BOX1" position="float"><label>WHAT DOES THIS MEAN FOR PATIENTS?</label><p>This study looked at how social and economic factors can affect the age at menopause.</p><p>Menopause is a natural part of every woman&#x02019;s life. It marks the end of her menstrual cycles and her ability to have children. It is also linked to many health issues, such as heart disease, diabetes, and weaker bones. Knowing what factors influence when menopause happens is important for improving women&#x02019;s long-term health outcomes.</p><p>We used data from the National Health and Nutrition Examination Survey (NHANES), collected between 1999 and 2018, to see how factors like job status, family income, education level, and marital status affect a woman&#x02019;s age at menopause. Our results showed that women with lower income or less education, and those who were widowed tended to go through menopause at an earlier age. In addition, being exposed to multiple negative social and economic conditions was generally linked to an even earlier menopause. Among all the factors we studied, family income had the strongest link to earlier menopause.</p></boxed-text><sec sec-type="intro"><title>Introduction</title><p>Women&#x02019;s health is a major public health concern, and menopause represents a critical transitional phase in the female lifespan with significant biological and clinical implications. As a natural physiological process, menopause not only marks the cessation of menstrual cycles and the loss of fertility (<xref rid="hoaf050-B9" ref-type="bibr">Dunneram <italic toggle="yes">et al.</italic>, 2019</xref>), but is also widely recognized as an important indicator of overall health status and the aging process in women. This process is influenced by a complex interplay of genetic (<xref rid="hoaf050-B41" ref-type="bibr">Zhang <italic toggle="yes">et al.</italic>, 2021</xref>), hormonal (<xref rid="hoaf050-B33" ref-type="bibr">Raj <italic toggle="yes">et al.</italic>, 2023</xref>), and environmental factors (<xref rid="hoaf050-B22" ref-type="bibr">Levine and Hall, 2023</xref>). The age at natural menopause is defined as the age at which a woman naturally transitions into menopause. Abnormal ages at menopause are associated with an increased risk of various health issues. Studies demonstrate that early menopause is significantly linked to an elevated risk of cardiovascular disease, dyslipidemia, osteoporosis, diabetes, and cognitive disorders (<xref rid="hoaf050-B2" ref-type="bibr">Anagnostis <italic toggle="yes">et al.</italic>, 2019</xref>; <xref rid="hoaf050-B12" ref-type="bibr">Goh <italic toggle="yes">et al.</italic>, 2019</xref>; <xref rid="hoaf050-B27" ref-type="bibr">Liu <italic toggle="yes">et al.</italic>, 2023</xref>; <xref rid="hoaf050-B37" ref-type="bibr">Sochocka <italic toggle="yes">et al.</italic>, 2023</xref>). Moreover, early menopause not only significantly increases women&#x02019;s all-cause mortality but may also shorten their life expectancy (<xref rid="hoaf050-B43" ref-type="bibr">Zhang <italic toggle="yes">et al.</italic>, 2019</xref>; <xref rid="hoaf050-B40" ref-type="bibr">Xing <italic toggle="yes">et al.</italic>, 2023</xref>). Late menopause, on the other hand, has been found to be associated with elevated blood pressure and increased risks of breast cancer (<xref rid="hoaf050-B42" ref-type="bibr">Zhang <italic toggle="yes">et al.</italic>, 2023</xref>) and endometrial cancer (<xref rid="hoaf050-B39" ref-type="bibr">Wu <italic toggle="yes">et al.</italic>, 2019</xref>). A woman&#x02019;s reproductive lifespan refers to the duration during which she has the ability to bear children. Among women with a similar age at menarche, the age at menopause plays a critical role in determining the duration of their reproductive lifespan. Existing studies have demonstrated that the length of a woman&#x02019;s reproductive lifespan is closely linked to her health status, including pulmonary dysfunction, particularly restrictive ventilatory disorders (<xref rid="hoaf050-B24" ref-type="bibr">Lim <italic toggle="yes">et al.</italic>, 2020</xref>), cardiovascular diseases or events (<xref rid="hoaf050-B5" ref-type="bibr">Chen <italic toggle="yes">et al.</italic>, 2022</xref>; <xref rid="hoaf050-B15" ref-type="bibr">Hu <italic toggle="yes">et al.</italic>, 2022</xref>), neurological disorders such as Parkinson&#x02019;s disease (<xref rid="hoaf050-B29" ref-type="bibr">Nitkowska <italic toggle="yes">et al.</italic>, 2014</xref>) and chronic kidney disease (<xref rid="hoaf050-B19" ref-type="bibr">Kang <italic toggle="yes">et al.</italic>, 2020</xref>; <xref rid="hoaf050-B35" ref-type="bibr">Rytz <italic toggle="yes">et al.</italic>, 2022</xref>). Therefore, deepening the understanding of women&#x02019;s age at menopause holds important value for exploring fertility, healthy aging, and disease risk. It also provides scientific evidence for the development and improvement of women&#x02019;s health management and disease prevention strategies.</p><p>Social determinants of health (SDoH) constitute a multidimensional comprehensive evaluation system that includes environmental factors related to where individuals are born, grow, live, work, and age, profoundly influencing health inequities and health status differences within populations (<xref rid="hoaf050-B8" ref-type="bibr">Dobson <italic toggle="yes">et al.</italic>, 2022</xref>). These factors encompass housing conditions, community poverty levels, food security, access to green spaces, transportation convenience, racial background, and various psychosocial stressors, all of which collectively influence individual health behavior patterns (<xref rid="hoaf050-B4" ref-type="bibr">Chaturvedi <italic toggle="yes">et al.</italic>, 2024</xref>). Many scholars argue that SDoH may have a greater impact on health compared to healthcare services or personal lifestyle choices (<xref rid="hoaf050-B8" ref-type="bibr">Dobson <italic toggle="yes">et al.</italic>, 2022</xref>). As global attention to health inequities continues to rise, researchers are increasingly exploring how these social factors specifically affect women&#x02019;s reproductive health. For instance, <xref rid="hoaf050-B28" ref-type="bibr">Namazi <italic toggle="yes">et al.</italic> (2019)</xref> emphasized in their comprehensive review that measures such as improving educational opportunities, enhancing emotional and social support, optimizing lifestyle, and elevating socioeconomic status can contribute to better menopausal health outcomes for women. Although some studies have included certain SDoH variables (such as educational level and marital status) as potential influencing factors when examining menopause age (<xref rid="hoaf050-B1" ref-type="bibr">Alinia <italic toggle="yes">et al.</italic>, 2023</xref>; <xref rid="hoaf050-B13" ref-type="bibr">Gonzalez-Martin <italic toggle="yes">et al.</italic>, 2023</xref>), there remains a lack of systematic evidence clearly defining the relationships between various SDoH and these reproductive health indicators. Additionally, the current research is relatively limited in elucidating how different SDoH affect women&#x02019;s age at menopause, as well as the racial disparities reflected in representative samples and the primary SDoH and their mechanisms of action.</p><p>This study aims to utilize national cross-sectional data collected from the United States National Health and Nutrition Examination Survey (NHANES) between 1999 and 2018 to conduct an in-depth investigation into the associations between SDoH and women&#x02019;s age at menopause, thereby addressing gaps in the existing research field. Through this study, we hope to provide new insights into how social and environmental factors influence women&#x02019;s reproductive health and to offer robust scientific support for the formulation of policies aimed at reducing health inequities.</p></sec><sec><title>Materials and methods</title><sec><title>Study population</title><p>NHANES, a long-term cross-sectional survey project, aims to comprehensively assess the health and nutritional status of the US population. NHANES has been employing a complex, stratified, multi-stage probability sampling method every 2&#x000a0;years since 1999&#x02013;2000 to select a nationally representative sample of non-institutionalized US civilians. The data collected through NHANES cover various aspects, including demographic characteristics, physical examinations, laboratory test results, and questionnaire interviews. Detailed information about the project can be accessed on the NHANES official website (<ext-link xlink:href="https://www.cdc.gov/nchs/nhanes/index.htm" ext-link-type="uri">https://www.cdc.gov/nchs/nhanes/index.htm</ext-link>). Additionally, the NHANES study protocol has been approved by the National Center for Health Statistics Institutional Review Board, and all participants provided written informed consent after being fully informed about the study content.</p><p>This cross-sectional study encompasses 10 survey cycles of NHANES from 1999 to 2018. Initially, we identified postmenopausal women (defined as those who reported cessation of regular menstruation due to menopause in the past 12&#x02009;months) from the overall sample (n&#x02009;=&#x02009;101&#x000a0;316), yielding a preliminary sample of 10&#x000a0;598 women. Subsequently, we excluded women who had undergone bilateral oophorectomy or hysterectomy prior to menopause (n&#x02009;=&#x02009;3063), those lacking valid data on age at menopause (n&#x02009;=&#x02009;629), and participants with missing information on SDoH (such as employment status and family income-to-poverty ratio (PIR)) (n&#x02009;=&#x02009;823). After these screening steps, the final analytical sample consisted of 6083 participants with complete data on all exposure factors and outcome variables for subsequent statistical analysis (see <xref rid="hoaf050-F1" ref-type="fig">Fig.&#x000a0;1</xref>).</p><fig position="float" id="hoaf050-F1"><label>Figure 1.</label><caption><p>
+<bold>Flowchart illustrating the enrollment process of participants in US NHANES 1999&#x02013;2018.</bold> NHANES, National Health and Nutrition Examination Survey; SDoH, social determinants of health. Figure was created using Procreate (version 5.2.2, Savage Interactive Pty Ltd, Hobart, Australia).</p></caption><graphic xlink:href="hoaf050f1" position="float"/></fig></sec><sec><title>Determination of SDoH</title><p>Data on SDoH were derived from the questionnaire section of the NHANES survey. The overall framework and specific variable classifications were based on previous relevant studies (<xref rid="hoaf050-B3" ref-type="bibr">Bundy <italic toggle="yes">et al.</italic>, 2023</xref>; <xref rid="hoaf050-B23" ref-type="bibr">Liang <italic toggle="yes">et al.</italic>, 2024</xref>) and aligned with the five domains of SDoH outlined in &#x02018;Healthy People 2030&#x02019; (economic stability, education access and quality, health care access and quality, neighborhood and built environment, and social and community context). This study ultimately focused on eight available SDoH variables: (i) employment status; (ii) family PIR; (iii) food security; (iv) education level; (v) regular health care access; (vi) cover by health insurance; (vii) housing instability; and (viii) marital status. Each variable was categorized based on its condition, ranging from favorable to unfavorable. In principle, the most favorable category served as the reference group. Unless otherwise specified, comparisons mentioned in the text default to the most favorable variable category, to illustrate changes in outcomes among groups under less favorable SDoH conditions. For detailed descriptions of SDoH-related questions, please refer to <xref rid="sup1" ref-type="supplementary-material">Supplementary Table S1</xref>.</p></sec><sec><title>Determination of age at menopause</title><p>Data on reproductive outcomes in this study were sourced from the NHANES Reproductive Health Questionnaire (RHQ). All questionnaire items were administered through a Computer-Assisted Personal Interviewing system. Trained interviewers had conducted face-to-face interviews with participants at the NHANES Mobile Examination Centers, ensuring high accuracy and reliability of the data. Specifically, age at menopause had been determined by asking naturally menopausal women about their age at the last menstrual period (RHQ060). Natural menopause was defined as the absence of regular menstrual periods for the past 12&#x02009;months due to menopause, with no history of bilateral oophorectomy or hysterectomy before menopause. Relevant questions included RHQ040/RHD042/RHD043, RHQ310/RHQ305, RHD280, RHQ290/RHQ291, and RHQ330/RHQ340/RHQ332. Individuals who reported undergoing bilateral oophorectomy or hysterectomy with the procedure performed before menopause were excluded from the study. The remaining participants, including those who: (i) did not undergo these procedures, (ii) responded &#x02018;refused&#x02019; or &#x02018;don&#x02019;t know&#x02019;, (iii) had missing surgical history data, or (iv) underwent the procedures after menopause, were all included in the study cohort. We also defined early menopause as &#x02009;&#x0003c;&#x02009;48&#x02009;years and late menopause as &#x0003e;54&#x02009;years, with 48&#x02013;54&#x02009;years considered normal, consistent with previous studies (<xref rid="hoaf050-B13" ref-type="bibr">Gonzalez-Martin <italic toggle="yes">et al.</italic>, 2023</xref>).</p></sec><sec><title>Covariates</title><p>Based on previous studies (<xref rid="hoaf050-B1" ref-type="bibr">Alinia <italic toggle="yes">et al.</italic>, 2023</xref>; <xref rid="hoaf050-B26" ref-type="bibr">Lin <italic toggle="yes">et al.</italic>, 2024</xref>), we selected the following potential confounding variables from demographic and questionnaire data for our analysis: age, race/ethnicity, smoking status, alcohol consumption, and chronic comorbidities. Age was categorized into three groups: &#x02264;59&#x02009;years, 60&#x02013;70&#x02009;years, and &#x02265;70&#x02009;years. Race/ethnicity was classified according to NHANES standard categories, including Mexican American, Non-Hispanic White, Non-Hispanic Black, Other Hispanic, and Other Race. Smoking status was categorized based on the questionnaire item SMQ020: &#x02018;Have you smoked at least 100 cigarettes in your entire life?&#x02019; Those who answered &#x02018;Yes&#x02019; were classified as smokers, and the rest as non-smokers. Alcohol consumption was categorized based on the question &#x02018;In the past 12&#x02009;months, did you drink at least 12 drinks of any alcoholic beverage&#x02019;, with responses classified as &#x02018;Yes&#x02019; or &#x02018;No&#x02019;, corresponding to questionnaire items ALQ100, ALD100, ALQ101, and ALQ121. Chronic comorbidities refer to conditions that may affect reproductive health, including hypertension, diabetes, coronary heart disease, heart failure, or stroke. These were collected through self-reporting, specifically the question &#x02018;Has a doctor or other health professional ever told you that you had this condition?&#x02019; corresponding to questionnaire items BPQ020, DIQ010, MCQ160C, MCQ160B, and MCQ160F. If an individual had been diagnosed with any of these conditions, they were marked as &#x02018;Yes&#x02019;; otherwise, they were marked as &#x02018;No&#x02019;.</p></sec><sec><title>Statistical analysis</title><p>To address the complex sampling design of NHANES, all statistical analyses were weighted. We followed the NHANES data processing guidelines and used the interview weights WTINT2YR (for data from 1999 to 2002, WTINT4YR was used). First, we described the basic characteristics of the NHANES sample included in the study. Continuous variables were presented using mean&#x000b1;SD and analyzed using weighted <italic toggle="yes">t</italic>-tests or Kruskal&#x02013;Wallis <italic toggle="yes">H</italic> tests. Categorical variables were presented as frequencies and percentages and analyzed using chi-square tests. We assessed differences in baseline characteristics of participants based on age at menopause (&#x02009;&#x0003c;&#x02009;48&#x02009;years, 48&#x02013;54&#x02009;years, &#x0003e;54&#x02009;years) (<xref rid="hoaf050-B13" ref-type="bibr">Gonzalez-Martin <italic toggle="yes">et al.</italic>, 2023</xref>). Next, we performed Spearman correlation analyses among the eight SDoH variables to explore potential multicollinearity issues. To investigate the relationships between the eight SDoH variables and age at menopause, we constructed weighted multivariate linear regression models and calculated regression coefficients (&#x003b2;) and their 95% CIs. The models were set up as follows: Crude model: unadjusted for any covariates. Model 1: adjusted for age and race/ethnicity. Model 2: further adjusted for age, race/ethnicity, and the other seven categorical SDoH variables. Given established evidence demonstrating possible racial/ethnic variations in age at menopause (<xref rid="hoaf050-B14" ref-type="bibr">Henderson <italic toggle="yes">et al.</italic>, 2008</xref>; <xref rid="hoaf050-B30" ref-type="bibr">Nowakowski and Graves, 2017</xref>; <xref rid="hoaf050-B34" ref-type="bibr">Reeves <italic toggle="yes">et al.</italic>, 2023</xref>), and recognizing that these differences may be intricately associated with SDoH such as socioeconomic status and healthcare access, we adjusted for race/ethnicity as a covariate in Model 1 and Model 2. Concurrently, we acknowledge that race is itself frequently conceptualized as an SDoH proxy variable in contemporary research (<xref rid="hoaf050-B44" ref-type="bibr">Zhong <italic toggle="yes">et al.</italic>, 2024</xref>). Considering that race/ethnicity may inherently reflect systemic discrimination and structural inequities (<xref rid="hoaf050-B10" ref-type="bibr">Egede <italic toggle="yes">et al.</italic>, 2024</xref>) (e.g. disparities in healthcare resource allocation), adjusting for race/ethnicity could potentially lead to over-adjustment bias, thereby attenuating the true effects of other SDoH factors. To address this methodological consideration, we specifically constructed Model 3 which maintains adjustment for all other covariates while deliberately excluding race/ethnicity, enabling comparative analysis of SDoH effects under different adjustment frameworks. In all four models, we also conducted trend tests using linear regression. Additionally, we performed subgroup analyses to explore whether the relationships between SDoH variables and outcome measures varied by age, race/ethnicity, and survey cycle. To verify the robustness of our findings, we conducted sensitivity analyses in Model 2 by differentially adjusting for smoking status, alcohol consumption, and chronic comorbidities in various combinations.</p><p>Finally, to evaluate the overall effect of multiple SDoH variables and identify specific SDoH variables that play a key role in the combined effect, we conducted weighted quantile sum (WQS) analysis, adjusting for age, race/ethnicity, smoking status, and alcohol consumption. WQS analysis is a multivariate regression statistical model suitable for high-dimensional datasets. It constructs a weighted index to test the overall impact of a set of exposure variables on the outcome. Additionally, this model assesses the relative importance of each variable in affecting the outcome by assigning weights to each exposure variable. In this study, we constructed WQS indices based on the deciles of the SDoH variables and divided the dataset into a training set (40%) and a validation set (60%), conducting 100 Bootstrap samplings. All statistical analyses were performed using R statistical software (version 4.4.1; R Foundation for Statistical Computing, Vienna, Austria). The significance level for statistical tests was set at a two-sided <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.05.</p></sec></sec><sec sec-type="results"><title>Results</title><sec><title>Baseline characteristics of study participants</title><p>In this study, data from 6083 participants in the NHANES database were included (mean age: 63.1&#x02009;&#x000b1;&#x02009;9.9&#x02009;years). Among these participants, 76.5% were non-Hispanic White, 53.1% had chronic conditions that affected reproductive health, 32% had experienced early menopause, and 16% had experienced late menopause (see <xref rid="hoaf050-T1" ref-type="table">Table&#x000a0;1</xref>). Significant differences were observed in age, race/ethnicity, employment status, family PIR, food security, educational level, health insurance status, housing instability, marital status, smoking status, and chronic comorbidities across groups stratified by age at menopause. Findings revealed that women with later age at menopause were generally older, more likely to be non-Hispanic White, had more stable employment, and exhibited more favorable conditions across most SDoH variables, whereas those with earlier menopause were more likely to smoke and less likely to have chronic comorbidities. The results of the Spearman correlation analysis showed mild to moderate correlations among the eight SDoH variables (<xref rid="hoaf050-F2" ref-type="fig">Fig.&#x000a0;2</xref>).</p><fig position="float" id="hoaf050-F2"><label>Figure 2.</label><caption><p>
+<bold>Spearman correlations between eight SDoH variables in US NHANES 1999&#x02013;2018 (n&#x02009;=&#x02009;6083).</bold> Pink to blue: Correlation coefficients (&#x003c1;) from +1 (strong positive, pink) to &#x02212;1 (strong negative, blue); *<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.05, **<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.01; Numeric values show Spearman&#x02019;s &#x003c1; (e.g. 0.24&#x02009;=&#x02009;weak positive correlation). Larger absolute values indicate stronger associations (e.g. 0.46). NHANES, National Health and Nutrition Examination Survey; SDoH, social determinants of health.</p></caption><graphic xlink:href="hoaf050f2" position="float"/></fig><table-wrap position="float" id="hoaf050-T1"><label>Table 1.</label><caption><p>Survey-weighted characteristic variables of the study participants stratified by age at menopause, US NHANES 1999&#x02013;2018 (n&#x02009;=&#x02009;6083).</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col valign="top" align="left" span="1"/><col valign="top" align="char" char="(" span="1"/><col valign="top" align="char" char="(" span="1"/><col valign="top" align="char" char="(" span="1"/><col valign="top" align="char" char="(" span="1"/><col valign="top" align="char" char="." span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1">Variable</th><th rowspan="2" align="center" colspan="1">
+<bold>Overall</bold>, N&#x02009;=&#x02009;6083 (100%)<xref rid="tblfn2" ref-type="table-fn"><sup>a</sup></xref></th><th colspan="3" align="center" rowspan="1">Age at menopause<hr/></th><th rowspan="2" align="center" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold>
+<xref rid="tblfn3" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</th></tr><tr><th align="center" rowspan="1" colspan="1">
+<bold>Premature, &#x0003c;48&#x000a0;years</bold>, N&#x02009;=&#x02009;2114 (32%)<xref rid="tblfn2" ref-type="table-fn"><sup>a</sup></xref></th><th align="center" rowspan="1" colspan="1">
+<bold>Normal, 48&#x02013;54 years</bold>, N&#x02009;=&#x02009;3008 (52%)<xref rid="tblfn2" ref-type="table-fn"><sup>a</sup></xref></th><th align="center" rowspan="1" colspan="1">
+<bold>Delayed, &#x0003e;54 years</bold>, N&#x02009;=&#x02009;961 (16%)<xref rid="tblfn2" ref-type="table-fn"><sup>a</sup></xref></th></tr></thead><tbody><tr><td rowspan="1" colspan="1">
+<bold>Age, years</bold>
+</td><td rowspan="1" colspan="1">63.1 (9.9)</td><td rowspan="1" colspan="1">61.6 (11.4)</td><td rowspan="1" colspan="1">62.8 (9.1)</td><td rowspan="1" colspan="1">67.3 (7.6)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn6" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<bold>Race/ethnicity</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn6" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Mexican American</italic>
+</td><td rowspan="1" colspan="1">985 (4.8%)</td><td rowspan="1" colspan="1">391 (6.2%)</td><td rowspan="1" colspan="1">484 (4.5%)</td><td rowspan="1" colspan="1">110 (2.7%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Other Hispanic</italic>
+</td><td rowspan="1" colspan="1">578 (4.5%)</td><td rowspan="1" colspan="1">221 (5.3%)</td><td rowspan="1" colspan="1">295 (4.8%)</td><td rowspan="1" colspan="1">62 (2.1%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Non-Hispanic White</italic>
+</td><td rowspan="1" colspan="1">2952 (76.5%)</td><td rowspan="1" colspan="1">958 (72.6%)</td><td rowspan="1" colspan="1">1463 (77.3%)</td><td rowspan="1" colspan="1">531 (81.6%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Non-Hispanic Black</italic>
+</td><td rowspan="1" colspan="1">1077 (8.5%)</td><td rowspan="1" colspan="1">414 (10.6%)</td><td rowspan="1" colspan="1">487 (7.5%)</td><td rowspan="1" colspan="1">176 (7.8%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Other Race</italic>
+</td><td rowspan="1" colspan="1">491 (5.8%)</td><td rowspan="1" colspan="1">130 (5.4%)</td><td rowspan="1" colspan="1">279 (6.0%)</td><td rowspan="1" colspan="1">82 (5.8%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<bold>Employment status</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn6" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Employed, student, retired</italic>
+</td><td rowspan="1" colspan="1">4518 (79.6%)</td><td rowspan="1" colspan="1">1464 (73.9%)</td><td rowspan="1" colspan="1">2295 (81.8%)</td><td rowspan="1" colspan="1">759 (84.1%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Not employed</italic>
+</td><td rowspan="1" colspan="1">1565 (20.4%)</td><td rowspan="1" colspan="1">650 (26.1%)</td><td rowspan="1" colspan="1">713 (18.2%)</td><td rowspan="1" colspan="1">202 (15.9%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<bold>Family PIR</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn6" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;500% &#x02264; PIR</italic>
+</td><td rowspan="1" colspan="1">1106 (28.7%)</td><td rowspan="1" colspan="1">319 (24.3%)</td><td rowspan="1" colspan="1">603 (30.7%)</td><td rowspan="1" colspan="1">184 (31.0%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;300% &#x02264; PIR &#x0003c; 500%</italic>
+</td><td rowspan="1" colspan="1">1058 (22.5%)</td><td rowspan="1" colspan="1">308 (20.3%)</td><td rowspan="1" colspan="1">564 (23.5%)</td><td rowspan="1" colspan="1">186 (23.7%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;100% &#x0003c; PIR &#x0003c; 300%</italic>
+</td><td rowspan="1" colspan="1">2694 (37.0%)</td><td rowspan="1" colspan="1">971 (39.6%)</td><td rowspan="1" colspan="1">1290 (35.5%)</td><td rowspan="1" colspan="1">433 (36.6%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;PIR &#x02264; 100%</italic>
+</td><td rowspan="1" colspan="1">1225 (11.9%)</td><td rowspan="1" colspan="1">516 (15.8%)</td><td rowspan="1" colspan="1">551 (10.3%)</td><td rowspan="1" colspan="1">158 (8.8%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<bold>Food security</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn6" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Full food security (0 affirmative)</italic>
+</td><td rowspan="1" colspan="1">4583 (83.8%)</td><td rowspan="1" colspan="1">1506 (79.6%)</td><td rowspan="1" colspan="1">2311 (85.6%)</td><td rowspan="1" colspan="1">766 (86.5%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Marginal (1&#x02013;2 affirmative)</italic>
+</td><td rowspan="1" colspan="1">609 (6.6%)</td><td rowspan="1" colspan="1">218 (7.1%)</td><td rowspan="1" colspan="1">304 (6.4%)</td><td rowspan="1" colspan="1">87 (6.1%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Low (3&#x02013;5 affirmative)</italic>
+</td><td rowspan="1" colspan="1">518 (5.1%)</td><td rowspan="1" colspan="1">222 (6.9%)</td><td rowspan="1" colspan="1">234 (4.4%)</td><td rowspan="1" colspan="1">62 (3.7%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Very low (6&#x02013;10 affirmative)</italic>
+</td><td rowspan="1" colspan="1">373 (4.5%)</td><td rowspan="1" colspan="1">168 (6.4%)</td><td rowspan="1" colspan="1">159 (3.5%)</td><td rowspan="1" colspan="1">46 (3.7%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<bold>Education level</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn6" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;College</italic>
+</td><td rowspan="1" colspan="1">1193 (28.1%)</td><td rowspan="1" colspan="1">321 (23.0%)</td><td rowspan="1" colspan="1">666 (30.8%)</td><td rowspan="1" colspan="1">206 (29.4%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Some college</italic>
+</td><td rowspan="1" colspan="1">1589 (28.6%)</td><td rowspan="1" colspan="1">518 (27.1%)</td><td rowspan="1" colspan="1">800 (28.7%)</td><td rowspan="1" colspan="1">271 (30.9%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;High school</italic>
+</td><td rowspan="1" colspan="1">1464 (26.0%)</td><td rowspan="1" colspan="1">540 (28.5%)</td><td rowspan="1" colspan="1">707 (25.3%)</td><td rowspan="1" colspan="1">217 (23.2%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Less than high school</italic>
+</td><td rowspan="1" colspan="1">1837 (17.4%)</td><td rowspan="1" colspan="1">735 (21.3%)</td><td rowspan="1" colspan="1">835 (15.2%)</td><td rowspan="1" colspan="1">267 (16.4%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<bold>Regular health care access</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.5</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Routine place for healthcare</italic>
+</td><td rowspan="1" colspan="1">5560 (93.4%)</td><td rowspan="1" colspan="1">1907 (93.2%)</td><td rowspan="1" colspan="1">2751 (93.2%)</td><td rowspan="1" colspan="1">902 (94.6%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;No routine place, or ER/hospital/other</italic>
+</td><td rowspan="1" colspan="1">523 (6.6%)</td><td rowspan="1" colspan="1">207 (6.8%)</td><td rowspan="1" colspan="1">257 (6.8%)</td><td rowspan="1" colspan="1">59 (5.4%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<bold>Covered by health insurance</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn6" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Private insurance</italic>
+</td><td rowspan="1" colspan="1">3186 (64.6%)</td><td rowspan="1" colspan="1">1024 (60.1%)</td><td rowspan="1" colspan="1">1647 (67.2%)</td><td rowspan="1" colspan="1">515 (65.4%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Government insurance</italic>
+</td><td rowspan="1" colspan="1">2120 (26.5%)</td><td rowspan="1" colspan="1">762 (28.9%)</td><td rowspan="1" colspan="1">988 (23.9%)</td><td rowspan="1" colspan="1">370 (29.7%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;No insurance</italic>
+</td><td rowspan="1" colspan="1">777 (8.9%)</td><td rowspan="1" colspan="1">328 (11.0%)</td><td rowspan="1" colspan="1">373 (8.8%)</td><td rowspan="1" colspan="1">76 (4.9%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<bold>Housing instability</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn6" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Own home</italic>
+</td><td rowspan="1" colspan="1">4423 (80.7%)</td><td rowspan="1" colspan="1">1425 (75.2%)</td><td rowspan="1" colspan="1">2241 (82.8%)</td><td rowspan="1" colspan="1">757 (85.3%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Rent home</italic>
+</td><td rowspan="1" colspan="1">1523 (17.6%)</td><td rowspan="1" colspan="1">643 (23.1%)</td><td rowspan="1" colspan="1">690 (15.4%)</td><td rowspan="1" colspan="1">190 (13.5%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Other arrangement</italic>
+</td><td rowspan="1" colspan="1">137 (1.7%)</td><td rowspan="1" colspan="1">46 (1.7%)</td><td rowspan="1" colspan="1">77 (1.8%)</td><td rowspan="1" colspan="1">14 (1.2%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<bold>Marital status</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>0.007</bold>
+<xref rid="tblfn5" ref-type="table-fn">**</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Married or living with a partner</italic>
+</td><td rowspan="1" colspan="1">2971 (57.1%)</td><td rowspan="1" colspan="1">968 (53.5%)</td><td rowspan="1" colspan="1">1528 (58.7%)</td><td rowspan="1" colspan="1">475 (59.0%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Never married</italic>
+</td><td rowspan="1" colspan="1">402 (5.5%)</td><td rowspan="1" colspan="1">147 (6.2%)</td><td rowspan="1" colspan="1">205 (5.5%)</td><td rowspan="1" colspan="1">50 (3.9%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Widowed</italic>
+</td><td rowspan="1" colspan="1">1467 (18.3%)</td><td rowspan="1" colspan="1">530 (20.0%)</td><td rowspan="1" colspan="1">673 (16.7%)</td><td rowspan="1" colspan="1">264 (20.1%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Divorced</italic>
+</td><td rowspan="1" colspan="1">999 (16.8%)</td><td rowspan="1" colspan="1">373 (17.3%)</td><td rowspan="1" colspan="1">482 (16.8%)</td><td rowspan="1" colspan="1">144 (15.6%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Separated</italic>
+</td><td rowspan="1" colspan="1">244 (2.4%)</td><td rowspan="1" colspan="1">96 (3.1%)</td><td rowspan="1" colspan="1">120 (2.3%)</td><td rowspan="1" colspan="1">28 (1.4%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<bold>Year</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.3</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;1999&#x02013;2000</italic>
+</td><td rowspan="1" colspan="1">408 (5.6%)</td><td rowspan="1" colspan="1">143 (6.3%)</td><td rowspan="1" colspan="1">194 (5.3%)</td><td rowspan="1" colspan="1">71 (5.1%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;2001&#x02013;2002</italic>
+</td><td rowspan="1" colspan="1">509 (7.9%)</td><td rowspan="1" colspan="1">174 (8.2%)</td><td rowspan="1" colspan="1">258 (8.2%)</td><td rowspan="1" colspan="1">77 (6.2%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;2003&#x02013;2004</italic>
+</td><td rowspan="1" colspan="1">567 (8.3%)</td><td rowspan="1" colspan="1">209 (9.4%)</td><td rowspan="1" colspan="1">255 (7.3%)</td><td rowspan="1" colspan="1">103 (9.0%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;2005&#x02013;2006</italic>
+</td><td rowspan="1" colspan="1">494 (9.2%)</td><td rowspan="1" colspan="1">157 (8.4%)</td><td rowspan="1" colspan="1">267 (10.1%)</td><td rowspan="1" colspan="1">70 (8.1%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;2007&#x02013;2008</italic>
+</td><td rowspan="1" colspan="1">704 (9.8%)</td><td rowspan="1" colspan="1">274 (11.5%)</td><td rowspan="1" colspan="1">324 (8.7%)</td><td rowspan="1" colspan="1">106 (9.8%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;2009&#x02013;2010</italic>
+</td><td rowspan="1" colspan="1">731 (11.1%)</td><td rowspan="1" colspan="1">270 (11.1%)</td><td rowspan="1" colspan="1">347 (11.2%)</td><td rowspan="1" colspan="1">114 (10.7%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;2011&#x02013;2012</italic>
+</td><td rowspan="1" colspan="1">628 (10.9%)</td><td rowspan="1" colspan="1">201 (9.6%)</td><td rowspan="1" colspan="1">330 (11.8%)</td><td rowspan="1" colspan="1">97 (11.1%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;2013&#x02013;2014</italic>
+</td><td rowspan="1" colspan="1">694 (11.6%)</td><td rowspan="1" colspan="1">243 (11.5%)</td><td rowspan="1" colspan="1">347 (11.6%)</td><td rowspan="1" colspan="1">104 (11.5%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;2015&#x02013;2016</italic>
+</td><td rowspan="1" colspan="1">671 (12.9%)</td><td rowspan="1" colspan="1">236 (12.3%)</td><td rowspan="1" colspan="1">324 (12.5%)</td><td rowspan="1" colspan="1">111 (15.3%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;2017&#x02013;2018</italic>
+</td><td rowspan="1" colspan="1">677 (12.7%)</td><td rowspan="1" colspan="1">207 (11.7%)</td><td rowspan="1" colspan="1">362 (13.3%)</td><td rowspan="1" colspan="1">108 (13.1%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<bold>Smoking</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn6" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Yes</italic>
+</td><td rowspan="1" colspan="1">2397 (42.8%)</td><td rowspan="1" colspan="1">928 (49.7%)</td><td rowspan="1" colspan="1">1113 (39.6%)</td><td rowspan="1" colspan="1">356 (39.2%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;No</italic>
+</td><td rowspan="1" colspan="1">3686 (57.2%)</td><td rowspan="1" colspan="1">1186 (50.3%)</td><td rowspan="1" colspan="1">1895 (60.4%)</td><td rowspan="1" colspan="1">605 (60.8%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<bold>Alcohol consumption</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.13</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Yes</italic>
+</td><td rowspan="1" colspan="1">3015 (58.7%)</td><td rowspan="1" colspan="1">1017 (56.1%)</td><td rowspan="1" colspan="1">1520 (59.9%)</td><td rowspan="1" colspan="1">478 (60.3%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;No</italic>
+</td><td rowspan="1" colspan="1">3068 (41.3%)</td><td rowspan="1" colspan="1">1097 (43.9%)</td><td rowspan="1" colspan="1">1488 (40.1%)</td><td rowspan="1" colspan="1">483 (39.7%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<bold>Comorbidities</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn6" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Yes</italic>
+</td><td rowspan="1" colspan="1">3622 (53.1%)</td><td rowspan="1" colspan="1">1224 (50.7%)</td><td rowspan="1" colspan="1">1765 (51.9%)</td><td rowspan="1" colspan="1">633 (61.7%)</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;No</italic>
+</td><td rowspan="1" colspan="1">2461 (46.9%)</td><td rowspan="1" colspan="1">890 (49.3%)</td><td rowspan="1" colspan="1">1243 (48.1%)</td><td rowspan="1" colspan="1">328 (38.3%)</td><td rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn id="tblfn1"><p>Bold values indicate statistical significance (<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.05 or <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001).</p></fn><fn id="tblfn2"><label>a</label><p>Mean (SD) for continuous; counting (n) and survey-weighted percentage (%) for categorical.</p></fn><fn id="tblfn3"><label>b</label><p>The <italic toggle="yes">P</italic> were assessed by design-based Kruskal&#x02013;Wallis test or Pearson&#x02019;s &#x003c7;<sup>2</sup> test (Rao and Scott adjustment); Asterisks(*) are used to indicate statistical significance levels.</p></fn><fn id="tblfn4"><label>*</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.05.</p></fn><fn id="tblfn5"><label>**</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.01.</p></fn><fn id="tblfn6"><label>***</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001.</p></fn><fn id="tblfn7"><p>NHANES, National Health and Nutrition Examination Survey; PIR, family income-to-poverty ratio.</p></fn></table-wrap-foot></table-wrap></sec><sec><title>Associations between SDOH and age at menopause</title><p>In this population, we constructed four weighted multivariate linear regression models to explore the associations between SDoH and age at menopause (see <xref rid="hoaf050-T2" ref-type="table">Table&#x000a0;2</xref>). In the crude model and in Model 1, all seven SDoH variables except regular health care access were significantly negatively associated with age at menopause. In the fully adjusted model (Model 2), PIR, educational level, and marital status remained significantly associated with age at menopause. Specifically, compared to women with a PIR &#x02265;500%, women with a PIR between 100% and 300% and PIR &#x02264;100% had earlier ages at menopause (100%&#x02009;&#x0003c;&#x02009;PIR&#x02009;&#x0003c;&#x02009;300%: &#x003b2;&#x02009;=&#x02009;&#x02212;0.877, 95% CI&#x02009;=&#x02009;&#x02212;1.526, &#x02212;0.229, <italic toggle="yes">P&#x02009;=&#x02009;</italic>&#x02009;0.008; PIR &#x02264;100%: &#x003b2;&#x02009;=&#x02009;&#x02212;1.296, 95% CI&#x02009;=&#x02009;&#x02212;2.105, &#x02212;0.487, <italic toggle="yes">P&#x02009;=&#x02009;</italic>&#x02009;0.002). Compared to women with an educational level of college or above, women with a high school education and less than a high school education had earlier ages at menopause (High school: &#x003b2;&#x02009;=&#x02009;&#x02212;1.262, 95% CI&#x02009;=&#x02009;&#x02212;1.914, &#x02212;0.609, <italic toggle="yes">P&#x02009;&#x0003c;&#x02009;</italic>&#x02009;0.001; Less than high school: &#x003b2;&#x02009;=&#x02009;&#x02212;1.403, 95% CI&#x02009;=&#x02009;&#x02212;2.062, &#x02212;0.743, <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001). Compared to women who were married or living with a partner, widowed women had earlier ages at menopause (&#x003b2;&#x02009;=&#x02009;&#x02212;1.363, 95% CI&#x02009;=&#x02009;&#x02212;1.887, &#x02212;0.839, <italic toggle="yes">P&#x02009;&#x0003c;&#x02009;</italic>&#x02009;0.001). Additionally, a linear trend association was observed for lower PIR (trend <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001) and lower educational level (trend <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001) in relation to age at menopause. In Model 3 without adjustment for race/ethnicity, the effect estimates of key SDoH showed minimal numerical differences compared to Model 2 [e.g. 100%&#x02009;&#x0003c;&#x02009;PIR&#x02009;&#x0003c;&#x02009;300% &#x003b2; changed from &#x02212;0.877 (95% CI: &#x02212;1.526, &#x02212;0.229) to &#x02212;0.882 (&#x02212;1.532, &#x02212;0.233); high school education &#x003b2; changed from &#x02212;1.262 (&#x02212;1.914, &#x02212;0.609) to &#x02212;1.284 (&#x02212;1.932, &#x02212;0.635)], while maintaining identical patterns of statistical significance (for statistically significant SDoH variables, the <italic toggle="yes">P</italic> remained largely unchanged or showed minimal variations). This finding suggests that the SDoH variables in our model may have already accounted for variance potentially attributable to racial/ethnic factors, indicating no substantial additional confounding by race/ethnicity in this context.</p><table-wrap position="float" id="hoaf050-T2"><label>Table 2.</label><caption><p>Association between SDoH and age at menopause in survey-weighted linear regression models, US NHANES 1999&#x02013;2018 (n&#x02009;=&#x02009;6083).</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col valign="top" align="left" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1">SDoH variables</th><th colspan="2" rowspan="1">Crude Model<hr/></th><th colspan="2" rowspan="1">Model 1<hr/></th><th colspan="2" rowspan="1">Model 2<hr/></th><th colspan="2" rowspan="1">Model 3<hr/></th></tr><tr><th rowspan="1" colspan="1">&#x003b2;(95% CI)</th><th rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold>
+<xref rid="tblfn9" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th rowspan="1" colspan="1">&#x003b2;(95% CI)</th><th rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold>
+<xref rid="tblfn9" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th rowspan="1" colspan="1">&#x003b2;(95% CI)</th><th rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold>
+<xref rid="tblfn9" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th rowspan="1" colspan="1">&#x003b2;(95% CI)</th><th rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold>
+<xref rid="tblfn9" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">
+<bold>Employment status</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Employed, student, retired</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Not employed</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.477(&#x02212;1.989, &#x02212;0.966)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.960(&#x02212;1.487, &#x02212;0.433)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.394(&#x02212;0.935, 0.147)</td><td rowspan="1" colspan="1">0.152</td><td rowspan="1" colspan="1">&#x02212;0.391(&#x02212;0.934, 0.151)</td><td rowspan="1" colspan="1">0.156</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;P for trend</italic>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.152</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.156</td></tr><tr><td rowspan="1" colspan="1">
+<bold>Family PIR</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;500% &#x02264; PIR</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;300% &#x02264; PIR &#x0003c; 500%</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.156(&#x02212;0.713, 0.401)</td><td rowspan="1" colspan="1">0.581</td><td rowspan="1" colspan="1">&#x02212;0.367(&#x02212;0.918, 0.184)</td><td rowspan="1" colspan="1">0.191</td><td rowspan="1" colspan="1">&#x02212;0.049(&#x02212;0.590, 0.492)</td><td rowspan="1" colspan="1">0.859</td><td rowspan="1" colspan="1">&#x02212;0.052(&#x02212;0.592, 0.488)</td><td rowspan="1" colspan="1">0.850</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;100% &#x0003c; PIR &#x0003c; 300%</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.998(&#x02212;1.549, &#x02212;0.448)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.584(&#x02212;2.173, &#x02212;0.994)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.877(&#x02212;1.526, &#x02212;0.229)</td><td rowspan="1" colspan="1">
+<bold>0.008</bold>
+<xref rid="tblfn11" ref-type="table-fn">**</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.882(&#x02212;1.532, &#x02212;0.233)</td><td rowspan="1" colspan="1">
+<bold>0.008</bold>
+<xref rid="tblfn11" ref-type="table-fn">**</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;PIR &#x02264; 100%</italic>
+</td><td rowspan="1" colspan="1">&#x02212;2.238(&#x02212;2.844, &#x02212;1.631)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;2.409(&#x02212;3.030, &#x02212;1.788)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.296(&#x02212;2.105, &#x02212;0.487)</td><td rowspan="1" colspan="1">
+<bold>0.002</bold>
+<xref rid="tblfn11" ref-type="table-fn">**</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.307(&#x02212;2.121, &#x02212;0.493)</td><td rowspan="1" colspan="1">
+<bold>0.002</bold>
+<xref rid="tblfn11" ref-type="table-fn">**</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;P for trend</italic>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<bold>Food security</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Full food security (0 affirmative)</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Marginal (1&#x02013;2 affirmative)</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.652(&#x02212;1.450, 0.147)</td><td rowspan="1" colspan="1">0.109</td><td rowspan="1" colspan="1">&#x02212;0.255(&#x02212;1.066, 0.555)</td><td rowspan="1" colspan="1">0.535</td><td rowspan="1" colspan="1">&#x02212;0.557(&#x02212;0.303, 1.416)</td><td rowspan="1" colspan="1">0.203</td><td rowspan="1" colspan="1">&#x02212;0.521(&#x02212;0.328, 1.369)</td><td rowspan="1" colspan="1">0.227</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Low (3&#x02013;5 affirmative)</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.860(&#x02212;2.591, &#x02212;1.128)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.227(&#x02212;1.961, &#x02212;0.494)</td><td rowspan="1" colspan="1">
+<bold>0.001</bold>
+<xref rid="tblfn11" ref-type="table-fn">**</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.112(&#x02212;0.844, 0.620)</td><td rowspan="1" colspan="1">0.762</td><td rowspan="1" colspan="1">&#x02212;0.157(&#x02212;0.893, 0.579)</td><td rowspan="1" colspan="1">0.674</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Very low (6&#x02013;10 affirmative)</italic>
+</td><td rowspan="1" colspan="1">&#x02212;2.208(&#x02212;3.248, &#x02212;1.167)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.547(&#x02212;2.551, &#x02212;0.542)</td><td rowspan="1" colspan="1">
+<bold>0.003</bold>
+<xref rid="tblfn11" ref-type="table-fn">**</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.348(&#x02212;1.445, 0.749)</td><td rowspan="1" colspan="1">0.531</td><td rowspan="1" colspan="1">&#x02212;0.374(&#x02212;1.466, 0.717)</td><td rowspan="1" colspan="1">0.499</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;P for trend</italic>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.307</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.282</td></tr><tr><td rowspan="1" colspan="1">
+<bold>Education level</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;College</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Some college</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.552(&#x02212;1.075, &#x02212;0.028)</td><td rowspan="1" colspan="1">
+<bold>0.039</bold>
+<xref rid="tblfn10" ref-type="table-fn">*</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.739(&#x02212;1.258, &#x02212;0.220)</td><td rowspan="1" colspan="1">
+<bold>0.006</bold>
+<xref rid="tblfn11" ref-type="table-fn">**</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.412(&#x02212;0.916, 0.091)</td><td rowspan="1" colspan="1">0.108</td><td rowspan="1" colspan="1">&#x02212;0.432(&#x02212;0.932, 0.068)</td><td rowspan="1" colspan="1">0.090</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;High school</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.383(&#x02212;2.031, &#x02212;0.735)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.714(&#x02212;2.350, &#x02212;1.078)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.262(&#x02212;1.914, &#x02212;0.609)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.284(&#x02212;1.932, &#x02212;0.635)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Less than high school</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.838(&#x02212;2.423, &#x02212;1.253)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;2.271(&#x02212;2.886, &#x02212;1.655)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.403(&#x02212;2.062, &#x02212;0.743)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.468(&#x02212;2.111, &#x02212;0.825)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;P for trend</italic>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<bold>Regular health care access</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Routine place for healthcare</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;No routine place, or ER/hospital/other</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.332(&#x02212;1.056, 0.391)</td><td rowspan="1" colspan="1">0.365</td><td rowspan="1" colspan="1">&#x02212;0.180(&#x02212;0.521, 0.881)</td><td rowspan="1" colspan="1">0.612</td><td rowspan="1" colspan="1">&#x02212;0.655(&#x02212;0.119, 1.429)</td><td rowspan="1" colspan="1">0.096</td><td rowspan="1" colspan="1">&#x02212;0.660(&#x02212;0.109, 1.429)</td><td rowspan="1" colspan="1">0.092</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;P for trend</italic>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.365</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.612</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.096</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.092</td></tr><tr><td rowspan="1" colspan="1">
+<bold>Covered by health insurance</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Private insurance</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Government insurance</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.508(&#x02212;1.011, &#x02212;0.004)</td><td rowspan="1" colspan="1">
+<bold>0.048</bold>
+<xref rid="tblfn10" ref-type="table-fn">*</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.937(&#x02212;1.452, &#x02212;0.423)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.202(&#x02212;0.706, 0.302)</td><td rowspan="1" colspan="1">0.429</td><td rowspan="1" colspan="1">&#x02212;0.192(&#x02212;0.698, 0.314)</td><td rowspan="1" colspan="1">0.455</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;No insurance</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.198(&#x02212;1.750, &#x02212;0.647)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.387(&#x02212;0.930, 0.157)</td><td rowspan="1" colspan="1">0.162</td><td rowspan="1" colspan="1">&#x02212;0.582(&#x02212;0.015, 1.180)</td><td rowspan="1" colspan="1">0.056</td><td rowspan="1" colspan="1">&#x02212;0.554(&#x02212;0.048, 1.156)</td><td rowspan="1" colspan="1">0.071</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;P for trend</italic>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.162</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.056</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.071</td></tr><tr><td rowspan="1" colspan="1">
+<bold>Housing instability</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Own home</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Rent home</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.513(&#x02212;2.026, &#x02212;1.000)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.260(&#x02212;1.778, &#x02212;0.741)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.503(&#x02212;1.088, 0.081)</td><td rowspan="1" colspan="1">0.091</td><td rowspan="1" colspan="1">&#x02212;0.489(&#x02212;1.064, 0.086)</td><td rowspan="1" colspan="1">0.095</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Other arrangement</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.628(&#x02212;2.062, 0.806)</td><td rowspan="1" colspan="1">0.388</td><td rowspan="1" colspan="1">&#x02212;0.732(&#x02212;2.117, 0.652)</td><td rowspan="1" colspan="1">0.297</td><td rowspan="1" colspan="1">&#x02212;0.176(&#x02212;1.535, 1.183)</td><td rowspan="1" colspan="1">0.798</td><td rowspan="1" colspan="1">&#x02212;0.132(&#x02212;1.494, 1.230)</td><td rowspan="1" colspan="1">0.848</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;P for trend</italic>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.388</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.297</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.798</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.848</td></tr><tr><td rowspan="1" colspan="1">
+<bold>Marital status</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Married or living with a partner</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Never married</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.229(&#x02212;1.997, &#x02212;0.462)</td><td rowspan="1" colspan="1">
+<bold>0.002</bold>
+<xref rid="tblfn11" ref-type="table-fn">**</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.683(&#x02212;1.402, 0.037)</td><td rowspan="1" colspan="1">0.063</td><td rowspan="1" colspan="1">&#x02212;0.484(&#x02212;1.215, 0.247)</td><td rowspan="1" colspan="1">0.193</td><td rowspan="1" colspan="1">&#x02212;0.536(&#x02212;1.263, 0.191)</td><td rowspan="1" colspan="1">0.147</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Widowed</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.476(&#x02212;0.932, &#x02212;0.021)</td><td rowspan="1" colspan="1">
+<bold>0.041</bold>
+<xref rid="tblfn10" ref-type="table-fn">*</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.863(&#x02212;2.400, &#x02212;1.327)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.363(&#x02212;1.887, &#x02212;0.839)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.387(&#x02212;1.910, &#x02212;0.863)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn12" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Divorced</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.432(&#x02212;1.010, 0.146)</td><td rowspan="1" colspan="1">0.142</td><td rowspan="1" colspan="1">&#x02212;0.242(&#x02212;0.790, 0.305)</td><td rowspan="1" colspan="1">0.383</td><td rowspan="1" colspan="1">&#x02212;0.001(&#x02212;0.553, 0.552)</td><td rowspan="1" colspan="1">0.999</td><td rowspan="1" colspan="1">&#x02212;0.020(&#x02212;0.567, 0.527)</td><td rowspan="1" colspan="1">0.942</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Separated</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.839(&#x02212;3.109, &#x02212;0.569)</td><td rowspan="1" colspan="1">
+<bold>0.005</bold>
+<xref rid="tblfn11" ref-type="table-fn">**</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.934(&#x02212;2.147, 0.278)</td><td rowspan="1" colspan="1">0.130</td><td rowspan="1" colspan="1">&#x02212;0.237(&#x02212;1.343, 0.870)</td><td rowspan="1" colspan="1">0.673</td><td rowspan="1" colspan="1">&#x02212;0.336(&#x02212;1.437, 0.766)</td><td rowspan="1" colspan="1">0.548</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;P for trend</italic>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<bold>0.037</bold>
+<xref rid="tblfn10" ref-type="table-fn">*</xref>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.278</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.994</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.898</td></tr></tbody></table><table-wrap-foot><fn id="tblfn8"><p>For each of eight SDoH variables: Crude model was an unadjusted model. Model 1 was adjusted for age and race/ethnicity. Model 2 was adjusted for age, race/ethnicity, and other seven SDoH variables. Model 3 was adjusted for age and other seven SDoH variables. The results show the adjusted regression coefficients (&#x003b2;), their 95% CIs, and <italic toggle="yes">P</italic>. Bold values indicate statistical significance (<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.05 or <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001). <italic toggle="yes">P</italic> for trend indicates the statistical significance of the trend across categories of the SDoH variables.</p></fn><fn id="tblfn9"><label>a</label><p>Asterisks(*) are used to indicate statistical significance levels.</p></fn><fn id="tblfn10"><label>*</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.05.</p></fn><fn id="tblfn11"><label>**</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.01.</p></fn><fn id="tblfn12"><label>***</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001.</p></fn><fn id="tblfn13"><p>NHANES, National Health and Nutrition Examination Survey; PIR, family income-to-poverty ratio; SDoH, social determinants of health.</p></fn></table-wrap-foot></table-wrap></sec><sec><title>Subgroup and sensitivity analyses</title><p>We conducted further subgroup analyses on the SDoH variables that showed significant associations in the fully adjusted model (Model 2), stratifying by age, race/ethnicity, and survey cycle (see <xref rid="hoaf050-T3" ref-type="table">Table&#x000a0;3</xref>, <xref rid="sup1" ref-type="supplementary-material">Supplementary Tables S2 and S3</xref>). We adjusted for all covariates in Model 2 except the corresponding stratification variables in all subgroup analyses (survey cycle stratification adjusted for all covariates). In the subgroup of women aged 60&#x02013;70&#x02009;years, compared to those with college education, those with a high school education (&#x003b2;&#x02009;=&#x02009;&#x02212;1.736, 95% CI&#x02009;=&#x02009;&#x02212;2.636, &#x02212;0.836, <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001) and those with less than a high school education (&#x003b2;&#x02009;=&#x02009;&#x02212;2.014, 95% CI&#x02009;=&#x02009;&#x02212;3.201, &#x02212;0.828, <italic toggle="yes">P</italic>&#x02009;=&#x02009;0.001) had earlier ages at menopause. In addition, compared with women who were married or living with a partner, never-married women (&#x003b2;&#x02009;=&#x02009;&#x02212;1.168, 95% CI: &#x02212;2.334, &#x02212;0.001, <italic toggle="yes">P</italic>&#x02009;=&#x02009;0.050) and widowed women (&#x003b2;&#x02009;=&#x02009;&#x02212;1.142, 95% CI: &#x02212;2.041, &#x02212;0.242, <italic toggle="yes">P</italic>&#x02009;=&#x02009;0.013) had earlier ages at menopause. Among women aged &#x0003e;70&#x02009;years, our analyses demonstrated that those with a PIR &#x02264;100% (&#x003b2;&#x02009;=&#x02009;&#x02212;1.667, 95% CI: &#x02212;3.277, &#x02212;0.057, <italic toggle="yes">P</italic>&#x02009;=&#x02009;0.042) and separated women (&#x003b2;&#x02009;=&#x02009;&#x02212;2.758, 95% CI: &#x02212;4.389, &#x02212;1.128, <italic toggle="yes">P</italic>&#x02009;=&#x02009;0.001) experienced a statistically significant earlier ages at menopause. However, for women aged &#x02009;&#x0003c;&#x02009;60&#x02009;years, this study found no significant associations between SDoH factors (including PIR, educational level, and marital status) and age at menopause.</p><table-wrap position="float" id="hoaf050-T3"><label>Table 3.</label><caption><p>Associations between SDoH and age at menopause: survey-weighted linear regression models stratified by age, US NHANES 1999&#x02013;2018 (n&#x02009;=&#x02009;6083).</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col valign="top" align="left" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1">SDoH variables</th><th colspan="2" rowspan="1">Age&#x02009;&#x0003c;60 (n&#x02009;=&#x02009;1912)<hr/></th><th colspan="2" rowspan="1">60&#x02264;Age&#x02009;&#x02264;&#x02009;70 (n&#x02009;=&#x02009;2300)<hr/></th><th colspan="2" rowspan="1">Age&#x02009;&#x0003e;70 (n&#x02009;=&#x02009;1871)<hr/></th></tr><tr><th rowspan="1" colspan="1">&#x003b2;(95% CI)</th><th rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold>
+<xref rid="tblfn15" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th rowspan="1" colspan="1">&#x003b2;(95% CI)</th><th rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold>
+<xref rid="tblfn15" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th rowspan="1" colspan="1">&#x003b2;(95% CI)</th><th rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold>
+<xref rid="tblfn15" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">
+<bold>Family PIR</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;500% &#x02264; PIR</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;300% &#x02264; PIR &#x0003c; 500%</italic>
+</td><td rowspan="1" colspan="1">0.088(&#x02212;0.814, 0.990)</td><td rowspan="1" colspan="1">0.847</td><td rowspan="1" colspan="1">&#x02212;0.233(&#x02212;1.125, 0.659)</td><td rowspan="1" colspan="1">0.607</td><td rowspan="1" colspan="1">0.474(&#x02212;0.725, 1.674)</td><td rowspan="1" colspan="1">0.436</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;100% &#x0003c; PIR &#x0003c; 300%</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.582(&#x02212;1.714, 0.549)</td><td rowspan="1" colspan="1">0.311</td><td rowspan="1" colspan="1">&#x02212;0.573(&#x02212;1.543, 0.397)</td><td rowspan="1" colspan="1">0.244</td><td rowspan="1" colspan="1">&#x02212;0.158(&#x02212;1.266, 0.950)</td><td rowspan="1" colspan="1">0.778</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;PIR &#x02264; 100%</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.399(&#x02212;1.844, 1.046)</td><td rowspan="1" colspan="1">0.586</td><td rowspan="1" colspan="1">&#x02212;0.375(&#x02212;1.661, 0.911)</td><td rowspan="1" colspan="1">0.565</td><td rowspan="1" colspan="1">&#x02212;1.667(&#x02212;3.277, &#x02212;0.057)</td><td rowspan="1" colspan="1">
+<bold>0.042</bold>
+<xref rid="tblfn16" ref-type="table-fn">*</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<bold>Education level</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;College</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Some college</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.238(&#x02212;1.101, 0.625)</td><td rowspan="1" colspan="1">0.586</td><td rowspan="1" colspan="1">&#x02212;0.704(&#x02212;1.500, 0.092)</td><td rowspan="1" colspan="1">0.082</td><td rowspan="1" colspan="1">0.090(&#x02212;0.874, 1.054)</td><td rowspan="1" colspan="1">0.853</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;High school</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.917(&#x02212;2.084, 0.250)</td><td rowspan="1" colspan="1">0.123</td><td rowspan="1" colspan="1">&#x02212;1.736(&#x02212;2.636, &#x02212;0.836)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn18" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.542(&#x02212;1.575, 0.491)</td><td rowspan="1" colspan="1">0.301</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Less than high school</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.052(&#x02212;2.278, 0.174)</td><td rowspan="1" colspan="1">0.092</td><td rowspan="1" colspan="1">&#x02212;2.014(&#x02212;3.201, &#x02212;0.828)</td><td rowspan="1" colspan="1">
+<bold>0.001</bold>
+<xref rid="tblfn17" ref-type="table-fn">**</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.193(&#x02212;1.269, 0.884)</td><td rowspan="1" colspan="1">0.724</td></tr><tr><td rowspan="1" colspan="1">
+<bold>Marital status</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Married or living with a partner</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Never married</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.547(&#x02212;1.684, 0.589)</td><td rowspan="1" colspan="1">0.342</td><td rowspan="1" colspan="1">&#x02212;1.168(&#x02212;2.334, &#x02212;0.001)</td><td rowspan="1" colspan="1">
+<bold>0.050</bold>
+<xref rid="tblfn16" ref-type="table-fn">*</xref>
+</td><td rowspan="1" colspan="1">0.720(&#x02212;1.430, 2.871)</td><td rowspan="1" colspan="1">0.509</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Widowed</italic>
+</td><td rowspan="1" colspan="1">0.289(&#x02212;0.994, 1.572)</td><td rowspan="1" colspan="1">0.657</td><td rowspan="1" colspan="1">&#x02212;1.142(&#x02212;2.041, &#x02212;0.242)</td><td rowspan="1" colspan="1">
+<bold>0.013</bold>
+<xref rid="tblfn16" ref-type="table-fn">*</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.267(&#x02212;1.033, 0.499)</td><td rowspan="1" colspan="1">0.491</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Divorced</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.238(&#x02212;1.196, 0.720)</td><td rowspan="1" colspan="1">0.624</td><td rowspan="1" colspan="1">&#x02212;0.074(&#x02212;0.935, 0.788)</td><td rowspan="1" colspan="1">0.866</td><td rowspan="1" colspan="1">0.550(&#x02212;0.867, 1.968)</td><td rowspan="1" colspan="1">0.444</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Separated</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.038(&#x02212;1.666, 1.591)</td><td rowspan="1" colspan="1">0.963</td><td rowspan="1" colspan="1">&#x02212;0.259(&#x02212;1.787, 1.268)</td><td rowspan="1" colspan="1">0.738</td><td rowspan="1" colspan="1">&#x02212;2.758(&#x02212;4.389, &#x02212;1.128)</td><td rowspan="1" colspan="1">
+<bold>0.001</bold>
+<xref rid="tblfn17" ref-type="table-fn">**</xref>
+</td></tr></tbody></table><table-wrap-foot><fn id="tblfn14"><p>For each SDoH variable within the age subgroups, the polynomial linear model was adjusted for race/ethnicity and the other seven SDoH variables. The results show the adjusted regression coefficients (&#x003b2;), their 95% CIs, and <italic toggle="yes">P</italic>. Bold values indicate statistical significance (<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.05 or <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001).</p></fn><fn id="tblfn15"><label>a</label><p>Asterisks(*) are used to indicate statistical significance levels.</p></fn><fn id="tblfn16"><label>*</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.05.</p></fn><fn id="tblfn17"><label>**</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.01.</p></fn><fn id="tblfn18"><label>***</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001.</p></fn><fn id="tblfn19"><p>NHANES, National Health and Nutrition Examination Survey; PIR, family income-to-poverty ratio; SDoH, social determinants of health.</p></fn></table-wrap-foot></table-wrap><p>When conducting subgroup analyses by race/ethnicity, we combined &#x02018;other Hispanic&#x02019; and other races into the same category. Stratified by race/ethnicity, we observed significant associations of PIR (100%&#x02009;&#x0003c;&#x02009;PIR&#x02009;&#x0003c;&#x02009;300%: &#x003b2;&#x02009;=&#x02009;&#x02212;0.891, 95% CI&#x02009;=&#x02009;&#x02212;1.649, &#x02212;0.134, <italic toggle="yes">P</italic>&#x02009;=&#x02009;0.021; PIR &#x02264;100%: &#x003b2;&#x02009;=&#x02009;&#x02212;1.736, 95% CI&#x02009;=&#x02009;&#x02212;2.818, &#x02212;0.653, <italic toggle="yes">P</italic>&#x02009;=&#x02009;0.002), educational level (High school: &#x003b2;&#x02009;=&#x02009;&#x02212;1.472, 95% CI&#x02009;=&#x02009;&#x02212;2.236, &#x02212;0.708, <italic toggle="yes">P&#x02009;&#x0003c;&#x02009;</italic>&#x02009;0.001; Less than high school: &#x003b2;&#x02009;=&#x02009;&#x02212;1.699, 95% CI&#x02009;=&#x02009;&#x02212;2.565, &#x02212;0.833, <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001), and marital status (Widowed: &#x003b2;&#x02009;=&#x02009;&#x02212;1.422, 95% CI&#x02009;=&#x02009;&#x02212;2.040, &#x02212;0.803, <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001) with age at menopause among non-Hispanic White women. Among non-Hispanic Black women, only educational level showed a significant association with age at menopause (Some college: &#x003b2;&#x02009;=&#x02009;&#x02212;1.236, 95% CI&#x02009;=&#x02009;&#x02212;2.369, &#x02212;0.102, <italic toggle="yes">P</italic>&#x02009;=&#x02009;0.033; Less than high school: &#x003b2;&#x02009;=&#x02009;&#x02212;1.634, 95% CI&#x02009;=&#x02009;&#x02212;3.024, &#x02212;0.245, <italic toggle="yes">P</italic>&#x02009;=&#x02009;0.022). Overall, the main positive findings were mostly concentrated among non-Hispanic White women, and the direction of the associations was consistent with our previous findings. However, no significant associations between these SDoH factors and age at menopause were observed in either Mexican American or the Other Races subgroups.</p><p>Next, we divided the study population into two groups based on survey cycles: 1999&#x02013;2008 and 2009&#x02013;2018. The stratified analysis results from both survey cycles remained largely consistent with our prior findings, demonstrating strong generalizability across temporal and demographic strata. Overall, the direction and statistical significance of associations between SDoH factors and age at menopause in subgroup analyses stratified by age, race/ethnicity, and survey cycle were generally consistent with primary findings.</p><p>We conducted comprehensive sensitivity analyses through adjustment for smoking status, alcohol consumption, and chronic comorbidities in varying combinations across all study populations (see <xref rid="hoaf050-T4" ref-type="table">Table&#x000a0;4</xref>, <xref rid="sup1" ref-type="supplementary-material">Supplementary Table S4</xref>). The results of these additional analyses were largely consistent with those of Model 2 in <xref rid="hoaf050-T2" ref-type="table">Table&#x000a0;2</xref>, indicating that our conclusions remained statistically significant even after considering other covariates. Specifically, adverse family income and poverty rates, lower educational levels, and marital status (such as being widowed) were associated with an earlier age at menopause. These results further validate the robustness and reliability of our main findings.</p><table-wrap position="float" id="hoaf050-T4"><label>Table 4.</label><caption><p>Associations between SDoH and age at menopause: sensitivity analyses with further adjustments using survey-weighted linear regression models, US NHANES 1999&#x02013;2018 (n&#x02009;=&#x02009;6083).</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col valign="top" align="left" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="center" span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1">SDoH variables</th><th colspan="2" rowspan="1">Adjusted for Smoking<hr/></th><th colspan="2" rowspan="1">Adjusted for Alcohol consumption<hr/></th><th colspan="2" rowspan="1">Adjusted for Comorbidities<hr/></th></tr><tr><th rowspan="1" colspan="1">&#x003b2;(95% CI)</th><th rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold>
+<xref rid="tblfn21" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th rowspan="1" colspan="1">&#x003b2;(95% CI)</th><th rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold>
+<xref rid="tblfn21" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th rowspan="1" colspan="1">&#x003b2;(95% CI)</th><th rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold>
+<xref rid="tblfn21" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">
+<bold>Family PIR</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;500% &#x02264; PIR</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;300% &#x02264; PIR &#x0003c; 500%</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.032(&#x02212;0.577, 0.513)</td><td rowspan="1" colspan="1">0.907</td><td rowspan="1" colspan="1">&#x02212;0.026(&#x02212;0.568, 0.516)</td><td rowspan="1" colspan="1">0.925</td><td rowspan="1" colspan="1">&#x02212;0.061(&#x02212;0.601, 0.479)</td><td rowspan="1" colspan="1">0.824</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;100% &#x0003c; PIR &#x0003c; 300%</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.848(&#x02212;1.489, &#x02212;0.207)</td><td rowspan="1" colspan="1">
+<bold>0.010</bold>
+<xref rid="tblfn23" ref-type="table-fn">**</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.824(&#x02212;1.484, &#x02212;0.165)</td><td rowspan="1" colspan="1">
+<bold>0.015</bold>
+<xref rid="tblfn22" ref-type="table-fn">*</xref>
+</td><td rowspan="1" colspan="1">&#x02212;0.910(&#x02212;1.556, &#x02212;0.265)</td><td rowspan="1" colspan="1">
+<bold>0.006</bold>
+<xref rid="tblfn23" ref-type="table-fn">**</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;PIR &#x02264; 100%</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.260(&#x02212;2.066, &#x02212;0.454)</td><td rowspan="1" colspan="1">
+<bold>0.002</bold>
+<xref rid="tblfn23" ref-type="table-fn">**</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.251(&#x02212;2.062, &#x02212;0.439)</td><td rowspan="1" colspan="1">
+<bold>0.003</bold>
+<xref rid="tblfn23" ref-type="table-fn">**</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.328(&#x02212;2.140, &#x02212;0.517)</td><td rowspan="1" colspan="1">
+<bold>0.002</bold>
+<xref rid="tblfn23" ref-type="table-fn">**</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<bold>Education level</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;College</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Some college</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.347(&#x02212;0.855, 0.162)</td><td rowspan="1" colspan="1">0.180</td><td rowspan="1" colspan="1">&#x02212;0.386(&#x02212;0.894, 0.122)</td><td rowspan="1" colspan="1">0.135</td><td rowspan="1" colspan="1">&#x02212;0.455(&#x02212;0.959, 0.049)</td><td rowspan="1" colspan="1">0.076</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;High school</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.195(&#x02212;1.854, &#x02212;0.536)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn24" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.204(&#x02212;1.847, &#x02212;0.561)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn24" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.307(&#x02212;1.960, &#x02212;0.653)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn24" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Less than high school</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.335(&#x02212;1.999, &#x02212;0.672)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn24" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.340(&#x02212;2.003, &#x02212;0.677)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn24" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.450(&#x02212;2.113, &#x02212;0.787)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn24" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<bold>Marital status</bold>
+</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Married or living with a partner</italic>
+</td><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">ref</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Never married</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.448(&#x02212;1.188, 0.291)</td><td rowspan="1" colspan="1">0.233</td><td rowspan="1" colspan="1">&#x02212;0.471(&#x02212;1.202, 0.260)</td><td rowspan="1" colspan="1">0.204</td><td rowspan="1" colspan="1">&#x02212;0.479(&#x02212;1.207, 0.249)</td><td rowspan="1" colspan="1">0.195</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Widowed</italic>
+</td><td rowspan="1" colspan="1">&#x02212;1.327(&#x02212;1.851, &#x02212;0.803)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn24" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.358(&#x02212;1.880, &#x02212;0.837)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn24" ref-type="table-fn">***</xref>
+</td><td rowspan="1" colspan="1">&#x02212;1.375(&#x02212;1.902, &#x02212;0.848)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn24" ref-type="table-fn">***</xref>
+</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Divorced</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.060(&#x02212;0.486, 0.606)</td><td rowspan="1" colspan="1">0.828</td><td rowspan="1" colspan="1">&#x02212;0.026(&#x02212;0.579, 0.526)</td><td rowspan="1" colspan="1">0.925</td><td rowspan="1" colspan="1">&#x02212;0.005(&#x02212;0.546, 0.556)</td><td rowspan="1" colspan="1">0.986</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">&#x02003;Separated</italic>
+</td><td rowspan="1" colspan="1">&#x02212;0.227(&#x02212;1.320, 0.866)</td><td rowspan="1" colspan="1">0.682</td><td rowspan="1" colspan="1">&#x02212;0.249(&#x02212;1.362, 0.864)</td><td rowspan="1" colspan="1">0.659</td><td rowspan="1" colspan="1">&#x02212;0.247(&#x02212;1.348, 0.854)</td><td rowspan="1" colspan="1">0.658</td></tr></tbody></table><table-wrap-foot><fn id="tblfn20"><p>Sensitivity analyses were performed based on Model 2, and further adjusted by adding variables including smoking, alcohol consumption, and comorbidities, respectively. Results of adjusted regression coefficients (&#x003b2;), their 95% CIs, and <italic toggle="yes">P</italic> presented with bold values were statistically significant with <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.05 or <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001.</p></fn><fn id="tblfn21"><label>a</label><p>Asterisks(*) are used to indicate statistical significance levels.</p></fn><fn id="tblfn22"><label>*</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.05.</p></fn><fn id="tblfn23"><label>**</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.01.</p></fn><fn id="tblfn24"><label>***</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001.</p></fn><fn id="tblfn25"><p>NHANES, National Health and Nutrition Examination Survey; PIR, family income-to-poverty ratio; SDoH, social determinants of health.</p></fn></table-wrap-foot></table-wrap><p>Analysis using a WQS regression model based on decile categorization demonstrated that each 1-unit increase in the composite exposure index of adverse SDoH factors was associated with 3.302&#x02009;years earlier age at menopause in women (95% CI&#x02009;=&#x02009;&#x02212;4.129, &#x02212;2.476, <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001; see <xref rid="hoaf050-T5" ref-type="table">Table&#x000a0;5</xref> and <xref rid="hoaf050-F3" ref-type="fig">Fig.&#x000a0;3</xref>). We observed that PIR contributed most substantially to the inverse association between SDoH and age at menopause, followed by housing instability, employment status, and regular health care access. In contrast, being covered by health insurance showed the lowest contribution. Estimated weights of each SDoH variable for WQS regression indices are shown in <xref rid="sup1" ref-type="supplementary-material">Supplementary Table S5</xref>.</p><fig position="float" id="hoaf050-F3"><label>Figure 3.</label><caption><p>
+<bold>Weights of each SDoH variable in the WQS model regression indices, US NHANES 1999&#x02013;2018 (n&#x02009;=&#x02009;6083).</bold> NHANES, National Health and Nutrition Examination Survey; SDoH, social determinants of health; WQS, weighted quantile sum.</p></caption><graphic xlink:href="hoaf050f3" position="float"/></fig><table-wrap position="float" id="hoaf050-T5"><label>Table 5.</label><caption><p>WQS analysis results of SDoH variables with age at menopause, US NHANES 1999&#x02013;2018 (n&#x02009;=&#x02009;6083).</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col valign="top" align="left" span="1"/><col valign="top" align="center" span="1"/><col valign="top" align="char" char="." span="1"/></colgroup><thead><tr><th rowspan="1" colspan="1">Outcome</th><th rowspan="1" colspan="1">&#x003b2;(95% CI)</th><th align="center" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold>
+<xref rid="tblfn27" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Age at menopause</td><td rowspan="1" colspan="1">&#x02212;3.302 (&#x02212;4.129, &#x02212;2.476)</td><td rowspan="1" colspan="1">
+<bold>&#x0003c;0.001</bold>
+<xref rid="tblfn30" ref-type="table-fn">***</xref>
+</td></tr></tbody></table><table-wrap-foot><fn id="tblfn26"><p>The model was adjusted for age, race/ethnicity, smoking, and alcohol consumption. Results of adjusted regression coefficients (&#x003b2;), their 95% CIs, and <italic toggle="yes">P</italic> presented with bold values were statistically significant with <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.05 or <italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001.</p></fn><fn id="tblfn27"><label>a</label><p>Asterisks(*) are used to indicate statistical significance levels.</p></fn><fn id="tblfn28"><label>*</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.05.</p></fn><fn id="tblfn29"><label>**</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.01.</p></fn><fn id="tblfn30"><label>***</label><p>
+<italic toggle="yes">P</italic>&#x02009;&#x0003c;&#x02009;0.001.</p></fn><fn id="tblfn31"><p>NHANES, National Health and Nutrition Examination Survey; SDoH, social determinants of health; WQS, weighted quantile sum.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec sec-type="discussion"><title>Discussion</title><sec><title>Principal findings</title><p>Through the analysis of a nationally representative sample of 6083 women in the USA, we observed that, after adjusting for relevant confounding factors, adverse family PIR, educational level, and marital status (being widowed) were associated with earlier age at menopause. Overall exposure to adverse SDoH factors similarly led to earlier age at menopause.</p></sec><sec><title>Results in the context of what is known</title><p>
+<xref rid="hoaf050-B21" ref-type="bibr">Leone <italic toggle="yes">et al.</italic> (2023)</xref> conducted a trend analysis using standard household survey data from 76 countries and found that premature and early menopause are increasing in low- and middle-income countries, particularly in sub-Saharan Africa and South Asia/Southeast Asia. Additionally, an analysis of district-level household survey data in India showed that natural menopause in Indian women is significantly associated with marital disruption, poverty, and socioeconomic factors (<xref rid="hoaf050-B31" ref-type="bibr">Pallikadavath <italic toggle="yes">et al.</italic>, 2016</xref>). Another cross-sectional study also found that adverse marital status and lower monthly income were associated with earlier age at natural menopause (<xref rid="hoaf050-B36" ref-type="bibr">Sinha <italic toggle="yes">et al.</italic>, 2021</xref>). These findings are consistent with our results, suggesting that economic disadvantage has a significant negative impact on women&#x02019;s reproductive health.</p><p>Regarding educational level, some research results differ from our findings. For example, <xref rid="hoaf050-B36" ref-type="bibr">Sinha <italic toggle="yes">et al.</italic> (2021)</xref> found in a study of indigenous populations in North Bengal, India, that women with higher education levels who had reached menarche at age 12&#x000a0;years or older had a significantly earlier ages at menopause compared to women with lower education levels. The varying research outcomes may be attributed to differences in population, geographic location, cultural context, variable definitions, and methods of data analysis. However, most studies are consistent with our conclusions, indicating that lower educational levels are significantly associated with earlier age at menopause (<xref rid="hoaf050-B17" ref-type="bibr">InterLACE Study Team, 2019</xref>; <xref rid="hoaf050-B16" ref-type="bibr">Huang <italic toggle="yes">et al.</italic>, 2020</xref>). Additionally, a cross-sectional study of Canadian women found that not having a partner, low family income and low educational level were associated with earlier natural menopause, while current employment was associated with later natural menopause (<xref rid="hoaf050-B6" ref-type="bibr">Costanian <italic toggle="yes">et al.</italic>, 2018</xref>). This is consistent with our observations.</p></sec><sec><title>Clinical implications</title><p>Combining these findings with previous literature, we speculate that economic disadvantage may lead to a chronic state of stress, which can affect hormone levels and reproductive health (<xref rid="hoaf050-B18" ref-type="bibr">Jaillardon and Kaiser, 2023</xref>). Similar to economic disadvantage, women with lower education levels often face more social and economic pressures, which can affect reproductive health through various pathways. Additionally, women with lower education levels may lack necessary healthcare knowledge and support, leading to less timely and appropriate management of reproductive health issues, which further impacts their reproductive health. Regarding the impact of adverse marital status, several mechanisms based on existing research may explain these effects. First, individuals with adverse marital status, such as widows, experience higher levels of pro-inflammatory cytokine production and dysregulation of the autonomic nervous and neuroendocrine systems (<xref rid="hoaf050-B11" ref-type="bibr">Fagundes and Wu, 2021</xref>), which can affect ovarian function and hormone levels, leading to earlier menopause. Second, after widowhood, women are more likely to experience symptoms of depression and anxiety (<xref rid="hoaf050-B20" ref-type="bibr">Kristiansen <italic toggle="yes">et al.</italic>, 2019</xref>; <xref rid="hoaf050-B25" ref-type="bibr">Lin <italic toggle="yes">et al.</italic>, 2019</xref>). These psychological issues can affect the secretion of sex hormones and the growth of the endometrium (<xref rid="hoaf050-B38" ref-type="bibr">Wdowiak <italic toggle="yes">et al.</italic>, 2022</xref>), thus impacting normal menopause. Finally, after widowhood, women may be more prone to adopting unhealthy lifestyle habits, such as smoking and poor diet (<xref rid="hoaf050-B7" ref-type="bibr">Ding <italic toggle="yes">et al.</italic>, 2021</xref>; <xref rid="hoaf050-B32" ref-type="bibr">Pasqualini <italic toggle="yes">et al.</italic>, 2024</xref>), and may face greater economic pressure, all of which can exacerbate chronic stress responses, accelerate the aging process, and thereby impair reproductive health. In summary, adverse marital statuses such as widowhood can affect women&#x02019;s age at menopause through multiple pathways. Understanding these mechanisms can help in developing targeted interventions to improve the reproductive health of affected women.</p><p>In our WQS analysis, PIR (weight&#x02009;=&#x02009;0.214), housing instability (0.175), employment status (0.164), and regular health care access (0.163) collectively formed the core SDoH cluster influencing age at menopause, accounting for 71.6% of the total joint effect. These findings substantiate the implementation of integrated multidimensional interventions targeting economic stability, housing security, employment support, and healthcare access, which would likely yield substantially greater benefits than single-dimensional policy adjustments (e.g. expanding health insurance coverage alone showed only 0.036 weight). Moreover, the gradient distribution of weights (PIR&#x02019;s weight being &#x0223c;6-fold that of health insurance) suggests that material deprivation factors may exert profoundly stronger effects on reproductive aging than institutional safeguards.</p><p>In our study, although some subgroups of other SDoH factors, such as employment status, food security, and housing instability, showed significant effects on the outcomes in the initial model (Model 1), these factors lost their significance in the fully adjusted model (Model 2). This may be due to the correlations between these factors and the significant factors (such as PIR, educational level, and marital status), leading to a reduction in their independent effects when controlling for these stronger predictors (even though our correlation heatmap did not show strong correlations, this possibility cannot be entirely ruled out). Additionally, these factors may influence outcomes through indirect pathways. For example, educational level may indirectly affect reproductive health by improving employment opportunities and income levels. Therefore, in the fully adjusted model, when controlling for educational level and other mediating variables (such as PIR), the direct effect of employment opportunities may weaken or disappear. Despite this, these factors remain important in public health policy-making, particularly in promoting socioeconomic equality and improving women&#x02019;s health.</p><p>In our multi-model analyses, the effect sizes of SDoH-menopause age associations showed minimal numerical differences between Model 2 (with race/ethnicity adjustment) and Model 3 (without this adjustment), while maintaining virtually identical statistical significance patterns. From a public health intervention perspective, Model 3 more comprehensively reflects the potential magnitude of health benefits achievable through improving specific SDoH factors within real-world contexts marked by systemic racial disparities. Notably, this unadjusted model may incorporate unmeasured confounding. We therefore propose a dual-interpretation framework: Model 2 provides estimates of &#x02018;direct effects&#x02019; controlling for racial confounding, while Model 3 approximates the &#x02018;total effects&#x02019; encompassing structurally mediated pathways in social reality. Together, they establish complementary evidence dimensions for policy formulation.</p></sec><sec><title>Research implications</title><p>Despite providing valuable insights into how socioeconomic factors influence women&#x02019;s reproductive health, this study leaves several questions unanswered. First, although we identified the impact of economic disadvantage and lower educational levels on age at menopause, the underlying biological mechanisms still require further exploration. For instance, the specific pathways through which chronic stress and a state of stress affect hormone levels and reproductive health have not been fully clarified. Second, the effects of marital status on women&#x02019;s reproductive health may differ across different cultural and social contexts. Our study is based primarily on data from specific regions, so more multinational comparative studies are needed to validate these findings and understand their global universality and variability. Additionally, the societal, psychological, and physiological changes following widowhood and their specific impacts on women&#x02019;s reproductive health need more detailed research, especially regarding long-term effects and potential intervention strategies. Finally, the influence of other SDoH, such as food security and housing instability, on women&#x02019;s reproductive health also deserves further exploration.</p></sec><sec><title>Strengths and limitations</title><p>The strengths of this study lie in the use of a large, nationally representative population to investigate the impact of multiple adverse SDoH on age at menopause, while adjusting for confounding factors such as age, race/ethnicity, smoking, alcohol consumption, and chronic comorbidities. Additionally, this study considered the combined exposure to multiple adverse SDoH to assess their overall impact. More critically, our application of WQS regression transcended the limitations of traditional linear modeling. First, by quantifying composite weights of SDoH factors, it uncovered amplification effects of multidimensional social deprivation. Second, the weight hierarchy established mechanistic priorities, i.e. dominance of the PIR (weight&#x02009;=&#x02009;0.214), implicating economic stress-related inflammatory pathways as probable core biological mediators. Finally, the weight ratios provide a robust evidence base for policy adjustments addressing health inequalities.</p><p>However, the study also has certain limitations. First, many key factors that may influence age at menopause, such as parity, previous hormone use, and exposure to harmful chemicals, were not included due to limitations in model complexity and data availability. These factors can have significant effects on the outcomes and their exclusion may limit the comprehensiveness of our findings. Second, the data for defining various exposure factors and outcome variables primarily relied on self-reported questionnaire responses, which may be subject to participant response and recall biases, potentially introducing certain confounding biases. Finally, due to the cross-sectional design of NHANES, all SDoH data were collected retrospectively after menopause (or at the time of study interview), rather than being dynamically assessed prior to menopause. While certain factors (e.g. educational level) may remain relatively stable during adulthood and are unlikely to have changed substantially between menopause and interview, other variables (e.g. employment status) could have undergone significant changes due to retirement (particularly among women aged &#x02265;65&#x02009;years) or major life events. Although we attempted to mitigate this bias through age-stratified analyses, residual confounding may persist. Consequently, such cross-sectional data cannot precisely capture premenopausal exposure status, potentially compromising causal inference regarding the association between SDoH factors and age at menopause. Thus, the conclusions drawn should be interpreted with caution, and future investigations should employ longitudinal designs with larger, more representative samples to prospectively evaluate SDoH at critical timepoints throughout the reproductive lifespan (from menarche to menopause). Such rigorous study designs would not only validate our current findings but also more accurately elucidate the complex temporal relationships and underlying biological mechanisms linking SDoH with reproductive aging processes.</p></sec></sec><sec sec-type="conclusion"><title>Conclusion</title><p>This study, through the analysis of data from 6083 women in the USA, reveals the associations between adverse SDoH and age at menopause. Specifically, adverse PIR, educational level, and marital status (being widowed) are associated with earlier age at menopause. Overall exposure to adverse SDoH factors similarly leads to earlier age at menopause. The PIR contributed most substantially to the inverse association between SDoH and age at menopause. Future research can further investigate the underlying causal relationships between these factors. This study will aid in the development of public health policies for women, providing important evidence to improve women&#x02019;s health and reduce health inequalities.</p></sec><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material id="sup1" position="float" content-type="local-data"><label>hoaf050_Supplementary_Data</label><media xlink:href="hoaf050_supplementary_data.docx"/></supplementary-material></sec></body><back><ack id="ack1"><title>Acknowledgements</title><p>During the preparation of this work, the authors used Qwen, an AI assistant by Alibaba Cloud, in order to improve the readability and language quality of the manuscript. After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.</p></ack><sec><title>Supplementary data</title><p>
+<xref rid="sup1" ref-type="supplementary-material">Supplementary data</xref> are available at <italic toggle="yes">Human Reproduction Open</italic> online.</p></sec><sec sec-type="data-availability"><title>Data availability</title><p>The data underlying this study are publicly available from the National Health and Nutrition Examination Survey (NHANES) database, maintained by the Centers for Disease Control and Prevention (CDC) at <ext-link xlink:href="https://www.cdc.gov/nchs/nhanes/index.htm" ext-link-type="uri">https://www.cdc.gov/nchs/nhanes/index.htm</ext-link>.</p></sec><sec><title>Authors&#x02019; roles</title><p>Y.G. conducted an analysis of the data and was the main contributor to the manuscript. Y.J.Z., T.L.Y., and Y.Z. contributed to the conceptualization and design of the study, Q.L., Ji.L., and S.R.L. collected and initially screened the data. Z.M.D., D.D.T., and Ju.L. revised the manuscript critically for important intellectual content. All authors read and approved the final manuscript.</p></sec><sec><title>Funding</title><p>This work was supported by the National Key Research and Development Program of China (2023YFC2705700), the Interdisciplinary Innovative Talents Foundation from Renmin Hospital of Wuhan University (JCRCYG-2022-009), and the National Natural Science Foundation of China (72474005).</p></sec><sec sec-type="COI-statement"><title>Conflict of interest</title><p>The authors declare that they have no competing interests.</p></sec><ref-list id="ref1"><title>References</title><ref id="hoaf050-B1"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Alinia</surname>
+<given-names>T</given-names>
+</string-name>, <string-name><surname>Sabour</surname><given-names>S</given-names></string-name>, <string-name><surname>Hashemipour</surname><given-names>M</given-names></string-name>, <string-name><surname>Hovsepian</surname><given-names>S</given-names></string-name>, <string-name><surname>Pour</surname><given-names>HR</given-names></string-name>, <string-name><surname>Jahanfar</surname><given-names>S.</given-names></string-name></person-group> &#x000a0;<article-title>Relationship between vitamin D levels and age of menopause and reproductive lifespan: analysis based on the National Health and Nutrition Examination Survey (NHANES) 2001-2018</article-title>. <source>Eur J Obstet Gynecol Reprod Biol</source> &#x000a0;<year>2023</year>;<volume>289</volume>:<fpage>183</fpage>&#x02013;<lpage>189</lpage>.<pub-id pub-id-type="pmid">37690281</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B2"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Anagnostis</surname>
+<given-names>P</given-names>
+</string-name>, <string-name><surname>Christou</surname><given-names>K</given-names></string-name>, <string-name><surname>Artzouchaltzi</surname><given-names>AM</given-names></string-name>, <string-name><surname>Gkekas</surname><given-names>NK</given-names></string-name>, <string-name><surname>Kosmidou</surname><given-names>N</given-names></string-name>, <string-name><surname>Siolos</surname><given-names>P</given-names></string-name>, <string-name><surname>Paschou</surname><given-names>SA</given-names></string-name>, <string-name><surname>Potoupnis</surname><given-names>M</given-names></string-name>, <string-name><surname>Kenanidis</surname><given-names>E</given-names></string-name>, <string-name><surname>Tsiridis</surname><given-names>E</given-names></string-name></person-group> &#x000a0;<etal>et al</etal> &#x000a0;<article-title>Early menopause and premature ovarian insufficiency are associated with increased risk of type 2 diabetes: a systematic review and meta-analysis</article-title>. <source>Eur J Endocrinol</source> &#x000a0;<year>2019</year>;<volume>180</volume>:<fpage>41</fpage>&#x02013;<lpage>50</lpage>.<pub-id pub-id-type="pmid">30400047</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B3"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Bundy</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name><surname>Mills</surname><given-names>KT</given-names></string-name>, <string-name><surname>He</surname><given-names>H</given-names></string-name>, <string-name><surname>LaVeist</surname><given-names>TA</given-names></string-name>, <string-name><surname>Ferdinand</surname><given-names>KC</given-names></string-name>, <string-name><surname>Chen</surname><given-names>J</given-names></string-name>, <string-name><surname>He</surname><given-names>J.</given-names></string-name></person-group> &#x000a0;<article-title>Social determinants of health and premature death among adults in the USA from 1999 to 2018: a national cohort study</article-title>. <source>Lancet Public Health</source> &#x000a0;<year>2023</year>;<volume>8</volume>:<fpage>e422</fpage>&#x02013;<lpage>e431</lpage>.<pub-id pub-id-type="pmid">37244672</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B4"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Chaturvedi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name><surname>Zhu</surname><given-names>A</given-names></string-name>, <string-name><surname>Gadela</surname><given-names>NV</given-names></string-name>, <string-name><surname>Prabhakaran</surname><given-names>D</given-names></string-name>, <string-name><surname>Jafar</surname><given-names>TH.</given-names></string-name></person-group> &#x000a0;<article-title>Social determinants of health and disparities in hypertension and cardiovascular diseases</article-title>. <source>Hypertension</source> &#x000a0;<year>2024</year>;<volume>81</volume>:<fpage>387</fpage>&#x02013;<lpage>399</lpage>.<pub-id pub-id-type="pmid">38152897</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B5"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Chen</surname>
+<given-names>L</given-names>
+</string-name>, <string-name><surname>Hu</surname><given-names>Z</given-names></string-name>, <string-name><surname>Wang</surname><given-names>X</given-names></string-name>, <string-name><surname>Song</surname><given-names>Y</given-names></string-name>, <string-name><surname>Chen</surname><given-names>Z</given-names></string-name>, <string-name><surname>Zhang</surname><given-names>L</given-names></string-name>, <string-name><surname>Zheng</surname><given-names>C</given-names></string-name>, <string-name><surname>Vallis</surname><given-names>J</given-names></string-name>, <string-name><surname>Zhou</surname><given-names>H</given-names></string-name>, <string-name><surname>Cao</surname><given-names>X</given-names></string-name></person-group> &#x000a0;<etal>et al</etal> &#x000a0;<article-title>Age at menarche and menopause, reproductive lifespan, and risk of cardiovascular events among Chinese postmenopausal women: results from a large national representative cohort study</article-title>. <source>Front Cardiovasc Med</source> &#x000a0;<year>2022</year>;<volume>9</volume>:<fpage>870360</fpage>.<pub-id pub-id-type="pmid">36158833</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B6"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Costanian</surname>
+<given-names>C</given-names>
+</string-name>, <string-name><surname>McCague</surname><given-names>H</given-names></string-name>, <string-name><surname>Tamim</surname><given-names>H.</given-names></string-name></person-group> &#x000a0;<article-title>Age at natural menopause and its associated factors in Canada: cross-sectional analyses from the Canadian Longitudinal Study on Aging</article-title>. <source>Menopause</source> &#x000a0;<year>2018</year>;<volume>25</volume>:<fpage>265</fpage>&#x02013;<lpage>272</lpage>.<pub-id pub-id-type="pmid">28968303</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B7"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Ding</surname>
+<given-names>D</given-names>
+</string-name>, <string-name><surname>Gale</surname><given-names>J</given-names></string-name>, <string-name><surname>Bauman</surname><given-names>A</given-names></string-name>, <string-name><surname>Phongsavan</surname><given-names>P</given-names></string-name>, <string-name><surname>Nguyen</surname><given-names>B.</given-names></string-name></person-group> &#x000a0;<article-title>Effects of divorce and widowhood on subsequent health behaviours and outcomes in a sample of middle-aged and older Australian adults</article-title>. <source>Sci Rep</source> &#x000a0;<year>2021</year>;<volume>11</volume>:<fpage>15237</fpage>.<pub-id pub-id-type="pmid">34341364</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B8"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Dobson</surname>
+<given-names>R</given-names>
+</string-name>, <string-name><surname>Rice</surname><given-names>DR</given-names></string-name>, <string-name><surname>D&#x02019;Hooghe</surname><given-names>M</given-names></string-name>, <string-name><surname>Horne</surname><given-names>R</given-names></string-name>, <string-name><surname>Learmonth</surname><given-names>Y</given-names></string-name>, <string-name><surname>Mateen</surname><given-names>FJ</given-names></string-name>, <string-name><surname>Marck</surname><given-names>CH</given-names></string-name>, <string-name><surname>Reyes</surname><given-names>S</given-names></string-name>, <string-name><surname>Williams</surname><given-names>MJ</given-names></string-name>, <string-name><surname>Giovannoni</surname><given-names>G</given-names></string-name></person-group> &#x000a0;<etal>et al</etal> &#x000a0;<article-title>Social determinants of health in multiple sclerosis</article-title>. <source>Nat Rev Neurol</source> &#x000a0;<year>2022</year>;<volume>18</volume>:<fpage>723</fpage>&#x02013;<lpage>734</lpage>.<pub-id pub-id-type="pmid">36369488</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B9"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Dunneram</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name><surname>Greenwood</surname><given-names>DC</given-names></string-name>, <string-name><surname>Cade</surname><given-names>JE.</given-names></string-name></person-group> &#x000a0;<article-title>Diet, menopause and the risk of ovarian, endometrial and breast cancer</article-title>. <source>Proc Nutr Soc</source> &#x000a0;<year>2019</year>;<volume>78</volume>:<fpage>438</fpage>&#x02013;<lpage>448</lpage>.<pub-id pub-id-type="pmid">30706844</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B10"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Egede</surname>
+<given-names>LE</given-names>
+</string-name>, <string-name><surname>Walker</surname><given-names>RJ</given-names></string-name>, <string-name><surname>Williams</surname><given-names>JS.</given-names></string-name></person-group> &#x000a0;<article-title>Addressing structural inequalities, structural racism, and social determinants of health: a vision for the future</article-title>. <source>J Gen Intern Med</source> &#x000a0;<year>2024</year>;<volume>39</volume>:<fpage>487</fpage>&#x02013;<lpage>491</lpage>.<pub-id pub-id-type="pmid">37740168</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B11"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Fagundes</surname>
+<given-names>CP</given-names>
+</string-name>, <string-name><surname>Wu</surname><given-names>EL.</given-names></string-name></person-group> &#x000a0;<article-title>Biological mechanisms underlying widowhood&#x02019;s health consequences: does diet play a role?</article-title> &#x000a0;<source>Compr Psychoneuroendocrinol</source> &#x000a0;<year>2021</year>;<volume>7</volume>:<fpage>100058</fpage>.<pub-id pub-id-type="pmid">35757059</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B12"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Goh</surname>
+<given-names>M</given-names>
+</string-name>, <string-name><surname>Nguyen</surname><given-names>HH</given-names></string-name>, <string-name><surname>Khan</surname><given-names>NN</given-names></string-name>, <string-name><surname>Milat</surname><given-names>F</given-names></string-name>, <string-name><surname>Boyle</surname><given-names>JA</given-names></string-name>, <string-name><surname>Vincent</surname><given-names>AJ.</given-names></string-name></person-group> &#x000a0;<article-title>Identifying and addressing osteoporosis knowledge gaps in women with premature ovarian insufficiency and early menopause: a mixed-methods study</article-title>. <source>Clin Endocrinol (Oxf)</source> &#x000a0;<year>2019</year>;<volume>91</volume>:<fpage>498</fpage>&#x02013;<lpage>507</lpage>.<pub-id pub-id-type="pmid">31218708</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B13"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Gonzalez-Martin</surname>
+<given-names>R</given-names>
+</string-name>, <string-name><surname>Grau-Perez</surname><given-names>M</given-names></string-name>, <string-name><surname>Sebastian-Leon</surname><given-names>P</given-names></string-name>, <string-name><surname>Diaz-Gimeno</surname><given-names>P</given-names></string-name>, <string-name><surname>Vidal</surname><given-names>C</given-names></string-name>, <string-name><surname>Tellez-Plaza</surname><given-names>M</given-names></string-name>, <string-name><surname>Dominguez</surname><given-names>F.</given-names></string-name></person-group> &#x000a0;<article-title>Association of blood cadmium and lead levels with self-reported reproductive lifespan and pregnancy loss: the National Health and Nutrition Examination Survey 1999-2018</article-title>. <source>Environ Res</source> &#x000a0;<year>2023</year>;<volume>233</volume>:<fpage>116514</fpage>.<pub-id pub-id-type="pmid">37392826</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B14"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Henderson</surname>
+<given-names>KD</given-names>
+</string-name>, <string-name><surname>Bernstein</surname><given-names>L</given-names></string-name>, <string-name><surname>Henderson</surname><given-names>B</given-names></string-name>, <string-name><surname>Kolonel</surname><given-names>L</given-names></string-name>, <string-name><surname>Pike</surname><given-names>MC.</given-names></string-name></person-group> &#x000a0;<article-title>Predictors of the timing of natural menopause in the Multiethnic Cohort Study</article-title>. <source>Am J Epidemiol</source> &#x000a0;<year>2008</year>;<volume>167</volume>:<fpage>1287</fpage>&#x02013;<lpage>1294</lpage>.<pub-id pub-id-type="pmid">18359953</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B15"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Hu</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name><surname>Chen</surname><given-names>L</given-names></string-name>, <string-name><surname>Wang</surname><given-names>X</given-names></string-name>, <string-name><surname>Zhang</surname><given-names>L</given-names></string-name>, <string-name><surname>Chen</surname><given-names>Z</given-names></string-name>, <string-name><surname>Zheng</surname><given-names>C</given-names></string-name>, <string-name><surname>Cao</surname><given-names>X</given-names></string-name>, <string-name><surname>Song</surname><given-names>Y</given-names></string-name>, <string-name><surname>Zhou</surname><given-names>H</given-names></string-name>, <string-name><surname>Tian</surname><given-names>Y</given-names></string-name></person-group> &#x000a0;<etal>et al</etal> &#x000a0;<article-title>Reproductive lifespan in association with risk of hypertension among Chinese postmenopausal women: results from a large representative nationwide population</article-title>. <source>Front Cardiovasc Med</source> &#x000a0;<year>2022</year>;<volume>9</volume>:<fpage>898608</fpage>.<pub-id pub-id-type="pmid">36003912</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B16"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Huang</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name><surname>Shi</surname><given-names>J</given-names></string-name>, <string-name><surname>Liu</surname><given-names>W</given-names></string-name>, <string-name><surname>Wei</surname><given-names>S</given-names></string-name>, <string-name><surname>Zhang</surname><given-names>Z.</given-names></string-name></person-group> &#x000a0;<article-title>The influence of educational level in peri-menopause syndrome and quality of life among Chinese women</article-title>. <source>Gynecol Endocrinol</source> &#x000a0;<year>2020</year>;<volume>36</volume>:<fpage>991</fpage>&#x02013;<lpage>996</lpage>.<pub-id pub-id-type="pmid">32573286</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B17"><mixed-citation publication-type="journal">
+<collab>InterLACE Study Team</collab>. <article-title>Variations in reproductive events across life: a pooled analysis of data from 505 147 women across 10 countries</article-title>. <source>Hum Reprod</source> &#x000a0;<year>2019</year>;<volume>34</volume>:<fpage>881</fpage>&#x02013;<lpage>893</lpage>.<pub-id pub-id-type="pmid">30835788</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B18"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Jaillardon</surname>
+<given-names>L</given-names>
+</string-name>, <string-name><surname>Kaiser</surname><given-names>M.</given-names></string-name></person-group> &#x000a0;<article-title>Pathogenesis of the crosstalk between reproductive function and stress in animals&#x02014;part 2: prolactin, thyroid, inflammation and oxidative stress</article-title>. <source>Reprod Domest Anim</source> &#x000a0;<year>2023</year>;<volume>58</volume>:<fpage>137</fpage>&#x02013;<lpage>143</lpage>.<pub-id pub-id-type="pmid">37724656</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B19"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Kang</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name><surname>Jhee</surname><given-names>JH</given-names></string-name>, <string-name><surname>Joo</surname><given-names>YS</given-names></string-name>, <string-name><surname>Lee</surname><given-names>SM</given-names></string-name>, <string-name><surname>Nam</surname><given-names>KH</given-names></string-name>, <string-name><surname>Yun</surname><given-names>HR</given-names></string-name>, <string-name><surname>Han</surname><given-names>SH</given-names></string-name>, <string-name><surname>Yoo</surname><given-names>TH</given-names></string-name>, <string-name><surname>Kang</surname><given-names>SW</given-names></string-name>, <string-name><surname>Park</surname><given-names>JT.</given-names></string-name></person-group> &#x000a0;<article-title>Association of reproductive lifespan duration and chronic kidney disease in postmenopausal women</article-title>. <source>Mayo Clin Proc</source> &#x000a0;<year>2020</year>;<volume>95</volume>:<fpage>2621</fpage>&#x02013;<lpage>2632</lpage>.<pub-id pub-id-type="pmid">33168161</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B20"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Kristiansen</surname>
+<given-names>CB</given-names>
+</string-name>, <string-name><surname>Kj&#x000e6;r</surname><given-names>JN</given-names></string-name>, <string-name><surname>Hjorth</surname><given-names>P</given-names></string-name>, <string-name><surname>Andersen</surname><given-names>K</given-names></string-name>, <string-name><surname>Prina</surname><given-names>AM.</given-names></string-name></person-group> &#x000a0;<article-title>The association of time since spousal loss and depression in widowhood: a systematic review and meta-analysis</article-title>. <source>Soc Psychiatry Psychiatr Epidemiol</source> &#x000a0;<year>2019</year>;<volume>54</volume>:<fpage>781</fpage>&#x02013;<lpage>792</lpage>.<pub-id pub-id-type="pmid">30887075</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B21"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Leone</surname>
+<given-names>T</given-names>
+</string-name>, <string-name><surname>Brown</surname><given-names>L</given-names></string-name>, <string-name><surname>Gemmill</surname><given-names>A.</given-names></string-name></person-group> &#x000a0;<article-title>Secular trends in premature and early menopause in low-income and middle-income countries</article-title>. <source>BMJ Glob Health</source> &#x000a0;<year>2023</year>;<volume>8</volume>:<fpage>e012312</fpage>.</mixed-citation></ref><ref id="hoaf050-B22"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Levine</surname>
+<given-names>L</given-names>
+</string-name>, <string-name><surname>Hall</surname><given-names>JE.</given-names></string-name></person-group> &#x000a0;<article-title>Does the environment affect menopause? A review of the effects of endocrine disrupting chemicals on menopause</article-title>. <source>Climacteric</source> &#x000a0;<year>2023</year>;<volume>26</volume>:<fpage>206</fpage>&#x02013;<lpage>215</lpage>.<pub-id pub-id-type="pmid">37011670</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B23"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Liang</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name><surname>Liu</surname><given-names>ML</given-names></string-name>, <string-name><surname>Pu</surname><given-names>YQ</given-names></string-name>, <string-name><surname>Huang</surname><given-names>S</given-names></string-name>, <string-name><surname>Jiang</surname><given-names>N</given-names></string-name>, <string-name><surname>Bao</surname><given-names>WW</given-names></string-name>, <string-name><surname>Hu</surname><given-names>LX</given-names></string-name>, <string-name><surname>Zhang</surname><given-names>YS</given-names></string-name>, <string-name><surname>Gui</surname><given-names>ZH</given-names></string-name>, <string-name><surname>Pu</surname><given-names>XY</given-names></string-name></person-group> &#x000a0;<etal>et al</etal> &#x000a0;<article-title>Cumulative inequality in social determinants of health in relation to depression symptom: an analysis of nationwide cross-sectional data from U.S. NHANES 2005-2018</article-title>. <source>Psychiatry Res</source> &#x000a0;<year>2024</year>;<volume>336</volume>:<fpage>115894</fpage>.<pub-id pub-id-type="pmid">38598946</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B24"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Lim</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name><surname>Kang</surname><given-names>D</given-names></string-name>, <string-name><surname>Hong</surname><given-names>YS</given-names></string-name>, <string-name><surname>Kim</surname><given-names>H</given-names></string-name>, <string-name><surname>Ryu</surname><given-names>S</given-names></string-name>, <string-name><surname>Chang</surname><given-names>Y</given-names></string-name>, <string-name><surname>Park</surname><given-names>HY</given-names></string-name>, <string-name><surname>Cho</surname><given-names>J.</given-names></string-name></person-group> &#x000a0;<article-title>Association between reproductive lifespan and lung function among postmenopausal women</article-title>. <source>J Thorac Dis</source> &#x000a0;<year>2020</year>;<volume>12</volume>:<fpage>4243</fpage>&#x02013;<lpage>4252</lpage>.<pub-id pub-id-type="pmid">32944336</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B25"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Lin</surname>
+<given-names>IF</given-names>
+</string-name>, <string-name><surname>Brown</surname><given-names>SL</given-names></string-name>, <string-name><surname>Wright</surname><given-names>MR</given-names></string-name>, <string-name><surname>Hammersmith</surname><given-names>AM.</given-names></string-name></person-group> &#x000a0;<article-title>Depressive symptoms following later-life marital dissolution and subsequent repartnering</article-title>. <source>J Health Soc Behav</source> &#x000a0;<year>2019</year>;<volume>60</volume>:<fpage>153</fpage>&#x02013;<lpage>168</lpage>.<pub-id pub-id-type="pmid">30957562</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B26"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Lin</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name><surname>Zhang</surname><given-names>J</given-names></string-name>, <string-name><surname>Liu</surname><given-names>X</given-names></string-name>, <string-name><surname>Zheng</surname><given-names>Q</given-names></string-name>, <string-name><surname>Lin</surname><given-names>D</given-names></string-name>, <string-name><surname>Pan</surname><given-names>M.</given-names></string-name></person-group> &#x000a0;<article-title>Association between Healthy Eating Index-2015 total and component food scores with reproductive lifespan among postmenopausal women: a population-based study from NHANES 2005-2016</article-title>. <source>BMC Public Health</source> &#x000a0;<year>2024</year>;<volume>24</volume>:<fpage>2631</fpage>.<pub-id pub-id-type="pmid">39334070</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B27"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Liu</surname>
+<given-names>J</given-names>
+</string-name>, <string-name><surname>Jin</surname><given-names>X</given-names></string-name>, <string-name><surname>Liu</surname><given-names>W</given-names></string-name>, <string-name><surname>Chen</surname><given-names>W</given-names></string-name>, <string-name><surname>Wang</surname><given-names>L</given-names></string-name>, <string-name><surname>Feng</surname><given-names>Z</given-names></string-name>, <string-name><surname>Huang</surname><given-names>J.</given-names></string-name></person-group> &#x000a0;<article-title>The risk of long-term cardiometabolic disease in women with premature or early menopause: a systematic review and meta-analysis</article-title>. <source>Front Cardiovasc Med</source> &#x000a0;<year>2023</year>;<volume>10</volume>:<fpage>1131251</fpage>.<pub-id pub-id-type="pmid">37025693</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B28"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Namazi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name><surname>Sadeghi</surname><given-names>R</given-names></string-name>, <string-name><surname>Behboodi Moghadam</surname><given-names>Z.</given-names></string-name></person-group> &#x000a0;<article-title>Social determinants of health in menopause: an integrative review</article-title>. <source>Int J Womens Health</source> &#x000a0;<year>2019</year>;<volume>11</volume>:<fpage>637</fpage>&#x02013;<lpage>647</lpage>.<pub-id pub-id-type="pmid">31849539</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B29"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Nitkowska</surname>
+<given-names>M</given-names>
+</string-name>, <string-name><surname>Czy&#x0017c;yk</surname><given-names>M</given-names></string-name>, <string-name><surname>Friedman</surname><given-names>A.</given-names></string-name></person-group> &#x000a0;<article-title>Reproductive life characteristics in females affected with Parkinson&#x02019;s disease and in healthy control subjects&#x02014;a comparative study on Polish population</article-title>. <source>Neurol Neurochir Pol</source> &#x000a0;<year>2014</year>;<volume>48</volume>:<fpage>322</fpage>&#x02013;<lpage>327</lpage>.<pub-id pub-id-type="pmid">25440010</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B30"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Nowakowski</surname>
+<given-names>ACH</given-names>
+</string-name>, <string-name><surname>Graves</surname><given-names>KY.</given-names></string-name></person-group> &#x000a0;<article-title>Does inflammation mediate relationships between racial identity and onset of menopause among US adults?</article-title> &#x000a0;<source>J Racial Ethn Health Disparities</source> &#x000a0;<year>2017</year>;<volume>4</volume>:<fpage>1128</fpage>&#x02013;<lpage>1137</lpage>.<pub-id pub-id-type="pmid">27924623</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B31"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Pallikadavath</surname>
+<given-names>S</given-names>
+</string-name>, <string-name><surname>Ogollah</surname><given-names>R</given-names></string-name>, <string-name><surname>Singh</surname><given-names>A</given-names></string-name>, <string-name><surname>Dean</surname><given-names>T</given-names></string-name>, <string-name><surname>Dewey</surname><given-names>A</given-names></string-name>, <string-name><surname>Stones</surname><given-names>W.</given-names></string-name></person-group> &#x000a0;<article-title>Natural menopause among women below 50 years in India: a population-based study</article-title>. <source>Indian J Med Res</source> &#x000a0;<year>2016</year>;<volume>144</volume>:<fpage>366</fpage>&#x02013;<lpage>377</lpage>.<pub-id pub-id-type="pmid">28139535</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B32"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Pasqualini</surname>
+<given-names>M</given-names>
+</string-name>, <string-name><surname>Sol&#x000e9;-Aur&#x000f3;</surname><given-names>A</given-names></string-name>, <string-name><surname>Arpino</surname><given-names>B.</given-names></string-name></person-group> &#x000a0;<article-title>The partner in the plate: the association between changes in partnership status and protein consumption among older people in Europe</article-title>. <source>Ageing Soc</source> &#x000a0;<year>2024</year>;<volume>44</volume>:<fpage>1883</fpage>&#x02013;<lpage>1897</lpage>.</mixed-citation></ref><ref id="hoaf050-B33"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Raj</surname>
+<given-names>A</given-names>
+</string-name>, <string-name><surname>Chakole</surname><given-names>S</given-names></string-name>, <string-name><surname>Agrawal</surname><given-names>S</given-names></string-name>, <string-name><surname>Gupta</surname><given-names>A</given-names></string-name>, <string-name><surname>Khekade</surname><given-names>H</given-names></string-name>, <string-name><surname>Prasad</surname><given-names>R</given-names></string-name>, <string-name><surname>Lohakare</surname><given-names>T</given-names></string-name>, <string-name><surname>Wanjari</surname><given-names>M.</given-names></string-name></person-group> &#x000a0;<article-title>The impact of menopause on cardiovascular aging: a comprehensive review of androgen influences</article-title>. <source>Cureus</source> &#x000a0;<year>2023</year>;<volume>15</volume>:<fpage>e43569</fpage>.<pub-id pub-id-type="pmid">37719547</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B34"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Reeves</surname>
+<given-names>A</given-names>
+</string-name>, <string-name><surname>Elliott</surname><given-names>MR</given-names></string-name>, <string-name><surname>Karvonen-Gutierrez</surname><given-names>CA</given-names></string-name>, <string-name><surname>Harlow</surname><given-names>SD.</given-names></string-name></person-group> &#x000a0;<article-title>Systematic exclusion at study commencement masks earlier menopause for Black women in the Study of Women&#x02019;s Health Across the Nation (SWAN)</article-title>. <source>Int J Epidemiol</source> &#x000a0;<year>2023</year>;<volume>52</volume>:<fpage>1612</fpage>&#x02013;<lpage>1623</lpage>.<pub-id pub-id-type="pmid">37382579</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B35"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Rytz</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name><surname>Kochaksaraei</surname><given-names>GS</given-names></string-name>, <string-name><surname>Skeith</surname><given-names>L</given-names></string-name>, <string-name><surname>Ronksley</surname><given-names>PE</given-names></string-name>, <string-name><surname>Dumanski</surname><given-names>SM</given-names></string-name>, <string-name><surname>Robert</surname><given-names>M</given-names></string-name>, <string-name><surname>Ahmed</surname><given-names>SB.</given-names></string-name></person-group> &#x000a0;<article-title>Menstrual abnormalities and reproductive lifespan in females with CKD: a systematic review and meta-analysis</article-title>. <source>Clin J Am Soc Nephrol</source> &#x000a0;<year>2022</year>;<volume>17</volume>:<fpage>1742</fpage>&#x02013;<lpage>1753</lpage>.<pub-id pub-id-type="pmid">36418040</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B36"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Sinha</surname>
+<given-names>I</given-names>
+</string-name>, <string-name><surname>Tigga</surname><given-names>P</given-names></string-name>, <string-name><surname>Mondal</surname><given-names>N</given-names></string-name>, <string-name><surname>Sen</surname><given-names>J.</given-names></string-name></person-group> &#x000a0;<article-title>Association between age at menarche and age at menopause among women of an indigenous population of North Bengal, India</article-title>. <source>J Biosoc Sci</source> &#x000a0;<year>2021</year>;<volume>53</volume>:<fpage>319</fpage>&#x02013;<lpage>335</lpage>.<pub-id pub-id-type="pmid">32375912</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B37"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Sochocka</surname>
+<given-names>M</given-names>
+</string-name>, <string-name><surname>Karska</surname><given-names>J</given-names></string-name>, <string-name><surname>Pszczo&#x00142;owska</surname><given-names>M</given-names></string-name>, <string-name><surname>Ochnik</surname><given-names>M</given-names></string-name>, <string-name><surname>Fu&#x00142;ek</surname><given-names>M</given-names></string-name>, <string-name><surname>Fu&#x00142;ek</surname><given-names>K</given-names></string-name>, <string-name><surname>Kurpas</surname><given-names>D</given-names></string-name>, <string-name><surname>Chojdak-&#x00141;ukasiewicz</surname><given-names>J</given-names></string-name>, <string-name><surname>Rosner-Tenerowicz</surname><given-names>A</given-names></string-name>, <string-name><surname>Leszek</surname><given-names>J.</given-names></string-name></person-group> &#x000a0;<article-title>Cognitive decline in early and premature menopause</article-title>. <source>Int J Mol Sci</source> &#x000a0;<year>2023</year>;<volume>24</volume>:<fpage>6566</fpage>.<pub-id pub-id-type="pmid">37047549</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B38"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Wdowiak</surname>
+<given-names>A</given-names>
+</string-name>, <string-name><surname>Makara-Studzi&#x00144;ska</surname><given-names>M</given-names></string-name>, <string-name><surname>Raczkiewicz</surname><given-names>D</given-names></string-name>, <string-name><surname>Cyranka</surname><given-names>K.</given-names></string-name></person-group> &#x000a0;<article-title>Reproductive problems and intensity of anxiety and depression in women treated for infertility</article-title>. <source>Psychiatr Pol</source> &#x000a0;<year>2022</year>;<volume>56</volume>:<fpage>153</fpage>&#x02013;<lpage>170</lpage>.<pub-id pub-id-type="pmid">35569155</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B39"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Wu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name><surname>Sun</surname><given-names>W</given-names></string-name>, <string-name><surname>Liu</surname><given-names>H</given-names></string-name>, <string-name><surname>Zhang</surname><given-names>D.</given-names></string-name></person-group> &#x000a0;<article-title>Age at menopause and risk of developing endometrial cancer: a meta-analysis</article-title>. <source>Biomed Res Int</source> &#x000a0;<year>2019</year>;<volume>2019</volume>:<fpage>8584130</fpage>.<pub-id pub-id-type="pmid">31275987</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B40"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Xing</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name><surname>Alman</surname><given-names>AC</given-names></string-name>, <string-name><surname>Kirby</surname><given-names>RS.</given-names></string-name></person-group> &#x000a0;<article-title>Premature menopause and all-cause mortality and life span among women older than 40 years in the NHANES I epidemiologic follow-up study: propensity score matching analysis</article-title>. <source>J Womens Health (Larchmt)</source> &#x000a0;<year>2023</year>;<volume>32</volume>:<fpage>950</fpage>&#x02013;<lpage>959</lpage>.<pub-id pub-id-type="pmid">37439866</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B41"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Zhang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name><surname>Wei</surname><given-names>X-T</given-names></string-name>, <string-name><surname>Niu</surname><given-names>J-J</given-names></string-name>, <string-name><surname>Lin</surname><given-names>Z-X</given-names></string-name>, <string-name><surname>Xu</surname><given-names>Q</given-names></string-name>, <string-name><surname>Ni</surname><given-names>J-J</given-names></string-name>, <string-name><surname>Zhang</surname><given-names>W-L</given-names></string-name>, <string-name><surname>Han</surname><given-names>B-X</given-names></string-name>, <string-name><surname>Yan</surname><given-names>S-S</given-names></string-name>, <string-name><surname>Feng</surname><given-names>G-J</given-names></string-name></person-group> &#x000a0;<etal>et al</etal> &#x000a0;<article-title>Joint genome-wide association analyses identified 49 novel loci for age at natural menopause</article-title>. <source>J Clin Endocrinol Metab</source> &#x000a0;<year>2021</year>;<volume>106</volume>:<fpage>2574</fpage>&#x02013;<lpage>2591</lpage>.<pub-id pub-id-type="pmid">34050765</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B42"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Zhang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name><surname>Huangfu</surname><given-names>Z</given-names></string-name>, <string-name><surname>Wang</surname><given-names>S.</given-names></string-name></person-group> &#x000a0;<article-title>Review of mendelian randomization studies on age at natural menopause</article-title>. <source>Front Endocrinol (Lausanne)</source> &#x000a0;<year>2023</year>;<volume>14</volume>:<fpage>1234324</fpage>.<pub-id pub-id-type="pmid">37766689</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B43"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Zhang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name><surname>Liu</surname><given-names>L</given-names></string-name>, <string-name><surname>Song</surname><given-names>F</given-names></string-name>, <string-name><surname>Song</surname><given-names>Y</given-names></string-name>, <string-name><surname>Dai</surname><given-names>H.</given-names></string-name></person-group> &#x000a0;<article-title>Ages at menarche and menopause, and mortality among postmenopausal women</article-title>. <source>Maturitas</source> &#x000a0;<year>2019</year>;<volume>130</volume>:<fpage>50</fpage>&#x02013;<lpage>56</lpage>.<pub-id pub-id-type="pmid">31706436</pub-id>
+</mixed-citation></ref><ref id="hoaf050-B44"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name>
+<surname>Zhong</surname>
+<given-names>J</given-names>
+</string-name>, <string-name><surname>Zhang</surname><given-names>Y</given-names></string-name>, <string-name><surname>Zhu</surname><given-names>K</given-names></string-name>, <string-name><surname>Li</surname><given-names>R</given-names></string-name>, <string-name><surname>Zhou</surname><given-names>X</given-names></string-name>, <string-name><surname>Yao</surname><given-names>P</given-names></string-name>, <string-name><surname>Franco</surname><given-names>OH</given-names></string-name>, <string-name><surname>Manson</surname><given-names>JE</given-names></string-name>, <string-name><surname>Pan</surname><given-names>A</given-names></string-name>, <string-name><surname>Liu</surname><given-names>G.</given-names></string-name></person-group> &#x000a0;<article-title>Associations of social determinants of health with life expectancy and future health risks among individuals with type 2 diabetes: two nationwide cohort studies in the UK and USA</article-title>. <source>Lancet Healthy Longev</source> &#x000a0;<year>2024</year>;<volume>5</volume>:<fpage>e542</fpage>&#x02013;<lpage>e551</lpage>.<pub-id pub-id-type="pmid">39106873</pub-id>
+</mixed-citation></ref></ref-list></back></article>

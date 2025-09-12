@@ -1,0 +1,915 @@
+<!DOCTYPE article
+PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.3 20210610//EN" "JATS-archivearticle1-3-mathml3.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" dtd-version="1.3" id="acel70141" xml:lang="en" article-type="research-article"><?properties open_access?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Aging Cell</journal-id><journal-id journal-id-type="iso-abbrev">Aging Cell</journal-id><journal-id journal-id-type="doi">10.1111/(ISSN)1474-9726</journal-id><journal-id journal-id-type="publisher-id">ACEL</journal-id><journal-title-group><journal-title>Aging Cell</journal-title></journal-title-group><issn pub-type="ppub">1474-9718</issn><issn pub-type="epub">1474-9726</issn><publisher><publisher-name>John Wiley and Sons Inc.</publisher-name><publisher-loc>Hoboken</publisher-loc></publisher></journal-meta>
+<article-meta><article-id pub-id-type="pmid">40545776</article-id><article-id pub-id-type="pmc">12419843</article-id>
+<article-id pub-id-type="doi">10.1111/acel.70141</article-id><article-id pub-id-type="publisher-id">ACEL70141</article-id><article-id pub-id-type="other">ACE-25-0329-RAr</article-id><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Cell&#x02010;Surface <styled-content style="fixed-case" toggle="no">LAMP1</styled-content> is a Senescence Marker in Aging and Idiopathic Pulmonary Fibrosis</article-title></title-group><contrib-group><contrib id="acel70141-cr-0001" contrib-type="author"><name><surname>Meca&#x02010;Laguna</surname><given-names>Gabriel</given-names></name><xref rid="acel70141-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70141-cr-0002" contrib-type="author"><name><surname>Qiu</surname><given-names>Michael</given-names></name><xref rid="acel70141-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="acel70141-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="acel70141-cr-0003" contrib-type="author"><name><surname>Hou</surname><given-names>Yafei</given-names></name><xref rid="acel70141-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70141-cr-0004" contrib-type="author"><name><surname>Barkovskaya</surname><given-names>Anna</given-names></name><xref rid="acel70141-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70141-cr-0005" contrib-type="author"><name><surname>Shankar</surname><given-names>Apoorva</given-names></name><xref rid="acel70141-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70141-cr-0006" contrib-type="author"><name><surname>Dixit</surname><given-names>Bhavna</given-names></name><xref rid="acel70141-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70141-cr-0007" contrib-type="author"><name><surname>Rae</surname><given-names>Michael J.</given-names></name><xref rid="acel70141-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70141-cr-0008" contrib-type="author"><name><surname>Boominathan</surname><given-names>Amutha</given-names></name><xref rid="acel70141-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70141-cr-0009" contrib-type="author" corresp="yes"><name><surname>Sharma</surname><given-names>Amit</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0851-3965</contrib-id><xref rid="acel70141-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>amit.sharma@lifespanresearchinstitute.org</email></address></contrib></contrib-group><aff id="acel70141-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Lifespan Research Institute</institution>
+<city>Mountain View</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="acel70141-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biochemistry and Molecular Biology</named-content>
+<institution>University of Miami Miller School of Medicine</institution>
+<city>Miami</city>
+<named-content content-type="country-part">Florida</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Amit Sharma (<email>amit.sharma@lifespanresearchinstitute.org</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>22</day><month>6</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>9</month><year>2025</year></pub-date><volume>24</volume><issue seq="90">9</issue><issue-id pub-id-type="doi">10.1111/acel.v24.9</issue-id><elocation-id>e70141</elocation-id><history>
+<date date-type="rev-recd"><day>24</day><month>5</month><year>2025</year></date>
+<date date-type="received"><day>06</day><month>3</month><year>2025</year></date>
+<date date-type="accepted"><day>06</day><month>6</month><year>2025</year></date>
+</history><permissions><!--Copyright &#x000a9; 2025 The Anatomical Society and John Wiley & Sons Ltd--><copyright-statement content-type="article-copyright">&#x000a9; 2025 The Author(s). <italic toggle="yes">Aging Cell</italic> published by Anatomical Society and John Wiley &#x00026; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pdf" xlink:href="file:ACEL-24-e70141.pdf"/><abstract><title>ABSTRACT</title><p>The accumulation of senescent cells (SEN) with aging produces a chronic inflammatory state that accelerates age&#x02010;related diseases. Eliminating SEN has been shown to delay, prevent, and in some cases reverse aging in animal disease models and extend lifespan. There is thus an unmet clinical need to identify and target SEN while sparing healthy cells. Here, we show that Lysosomal&#x02010;Associated Membrane Protein 1 (LAMP1) is a membrane&#x02010;specific biomarker of cellular senescence. We have validated selective LAMP1 upregulation in SEN in human and mouse cells. Lamp1<sup>+</sup> cells express high levels of the prototypical senescence markers p16, p21, Glb1, and have low Lmnb1 expression as compared to Lamp1<sup>&#x02212;</sup> cells. The percentage of Lamp1<sup>+</sup> cells is increased with age and in mice with fibrotic lungs due to bleomycin (BLM) instillation. The RNA&#x02010;Sequencing analysis of the Lamp1&#x02010;enriched populations in sham and BLM mice lung tissue revealed enrichment of several senescence&#x02010;related genes in both groups when compared to the SenMayo gene set derived from transcriptomic profiling of senescence markers in Mayo Clinic research datasets. Finally, we use a dual antibody&#x02010;drug conjugate (ADC) strategy to eliminate SEN in cell culture assay.</p></abstract><abstract abstract-type="graphical"><p>We have validated the selective upregulation of LAMP1 in SEN in culture, and the percentage of Lamp1<sup>+</sup> cells increases in various tissues with age, as well as in fibrotic lungs following BLM instillation. The RNA&#x02010;Sequencing analysis of the Lamp1&#x02010;enriched populations confirmed the enrichment of senescence&#x02010;related genes.<boxed-text position="anchor" content-type="graphic" id="acel70141-blkfxd-0001"><graphic xlink:href="ACEL-24-e70141-g002.jpg" position="anchor" id="jats-graphic-1"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="acel70141-kwd-0001"><styled-content style="fixed-case" toggle="no">ADC</styled-content></kwd><kwd id="acel70141-kwd-0002">aging</kwd><kwd id="acel70141-kwd-0003">biomarker</kwd><kwd id="acel70141-kwd-0004"><styled-content style="fixed-case" toggle="no">LAMP1</styled-content></kwd><kwd id="acel70141-kwd-0005">senescence</kwd><kwd id="acel70141-kwd-0006">surface</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>SENS Research Foundation</institution><institution-id institution-id-type="doi">10.13039/100013772</institution-id></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>VitaDAO</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="7"/><table-count count="1"/><page-count count="18"/><word-count count="12500"/></counts><custom-meta-group><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.2 mode:remove_FC converted:09.09.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group id="acel70141-ntgp-0001"><fn fn-type="funding" id="acel70141-note-0001"><p>
+<bold>Funding:</bold> This work was supported by the SENS Research Foundation (SRF) and VitaDAO.</p></fn><fn fn-type="equal" id="acel70141-note-0002"><p>Gabriel Meca&#x02010;Laguna and Michael Qiu contributed equally.</p></fn></fn-group></notes></front><body id="acel70141-body-0001"><sec id="acel70141-sec-0001"><label>1</label><title>Introduction</title><p>Throughout life, cells are continually exposed to a myriad of different stressors, including oncogenic stress, telomeric shortening, wounds, infections, irradiation, and certain drugs. If the cellular insult constitutes irreparable damage, programmed cell death pathways provoke apoptosis in the affected cells. However, most such challenges can be resolved, in which case damaged cells arrest their cycle to restore homeostatic conditions eventually. Cellular senescence, initially described in 1961 by Leonard Hayflick (Hayflick and Moorhead&#x000a0;<xref rid="acel70141-bib-0024" ref-type="bibr">1961</xref>), is an irreversible cell cycle arrest following cellular insult (Munoz&#x02010;Espin and Serrano&#x000a0;<xref rid="acel70141-bib-0040" ref-type="bibr">2014</xref>). Phenotypically, senescent cells (SEN) secrete a cocktail of pro&#x02010;inflammatory and other molecules known as the senescence&#x02010;associated secretory phenotype (SASP), which contributes to the chronic, sterile, low&#x02010;grade inflammation of aging (inflammaging), accelerating morbidity onset (Munoz&#x02010;Espin and Serrano&#x000a0;<xref rid="acel70141-bib-0040" ref-type="bibr">2014</xref>; Xu et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0063" ref-type="bibr">2018</xref>). Accordingly, transplantation of SEN induces physical dysfunction in mice (Xu et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0063" ref-type="bibr">2018</xref>). Conversely, eliminating SEN has been shown to increase health and lifespan (Kirkland and Tchkonia&#x000a0;<xref rid="acel70141-bib-0034" ref-type="bibr">2017</xref>). Thus, SEN contribute to age&#x02010;related decline. For this reason, there is a growing interest in developing interventions that eliminate SEN or modulate their inflammatory secretory phenotype (Kirkland and Tchkonia&#x000a0;<xref rid="acel70141-bib-0034" ref-type="bibr">2017</xref>).</p><p>So far, the combination of dasatinib and quercetin (D+Q), navitoclax, and fisetin are the most widely tested senolytics, which target apoptotic vulnerabilities in SEN (Chang et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0011" ref-type="bibr">2016</xref>; Yousefzadeh et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0066" ref-type="bibr">2018</xref>; Zhu et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0069" ref-type="bibr">2015</xref>). Additionally, the immune system executes surveillance on SEN (Kale et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0030" ref-type="bibr">2020</xref>). Investigators have exploited chimeric antigen receptor (CAR) biotechnology to target SEN with engineered lymphocytes, leveraging surface proteins like uPAR or stress&#x02010;associated NKG2D ligands (Amor et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0005" ref-type="bibr">2020</xref>; Deng et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0017" ref-type="bibr">2024</xref>; Yang et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0064" ref-type="bibr">2023</xref>). Approaches with small molecules have shown promising results in&#x000a0;vitro and in&#x000a0;vivo in various models. However, limited efficacy has been observed in human clinical trials (Nambiar et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0041" ref-type="bibr">2023</xref>) or in genetically heterogeneous mice in the Interventions Testing Program (ITP) (Harrison et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0023" ref-type="bibr">2024</xref>). Other strategies that have been used to target SEN in&#x000a0;vitro and in&#x000a0;vivo based on their surface proteome (surfaceome) include antibody&#x02010;drug conjugates (ADCs) against B2M and ApoD (Poblocka et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0046" ref-type="bibr">2021</xref>; Takaya et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0056" ref-type="bibr">2023</xref>) and antibody&#x02010;dependent cell&#x02010;mediated cytotoxicity (ADCC) against DPP4 (Kim et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0033" ref-type="bibr">2017</xref>).</p><p>Despite the well&#x02010;documented role of SEN in aging and age&#x02010;related diseases, the lack of a robust biomarker for characterizing senescence in tissue samples is a significant impediment in the field. Such a biomarker should be agnostic to the tissue and cell type of origin, as well as the senescence&#x02010;causing insult. The lack of such a biomarker limits researchers' ability to evaluate SEN elimination (senolysis) after candidate senolytic treatments.</p><p>One of the most well&#x02010;documented hallmarks of SEN is their increased lysosomal content and activity (Dimri et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0018" ref-type="bibr">1995</xref>; Hernandez&#x02010;Segura et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0025" ref-type="bibr">2017</xref>; Rovira et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0050" ref-type="bibr">2022</xref>). This hallmark feeds into multiple other features of senescence, such as changes in morphology, the SASP phenotype, and metabolic alterations. Indeed, early efforts quantifying lysosomal activity resulted in the discovery of senescence&#x02010;associated &#x003b2;&#x02010;galactosidase (SA&#x02010;&#x003b2;&#x02010;Gal), one of the most widely used biomarkers of senescence (Dimri et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0018" ref-type="bibr">1995</xref>).</p><p>Lysosomal&#x02010;Associated Membrane Protein 1 (LAMP1, also known as CD107a) is a master orchestrator of the structural integrity of lysosomes (Eskelinen&#x000a0;<xref rid="acel70141-bib-0020" ref-type="bibr">2006</xref>). It is estimated that LAMP1 (and LAMP2) constitute half of all proteins of the lysosomal membrane (Eskelinen&#x000a0;<xref rid="acel70141-bib-0020" ref-type="bibr">2006</xref>; Hunziker and Geuze&#x000a0;<xref rid="acel70141-bib-0027" ref-type="bibr">1996</xref>). LAMP1, as a type I transmembrane glycoprotein, is mostly localized in late endosomes and lysosomes (Hunziker and Geuze&#x000a0;<xref rid="acel70141-bib-0027" ref-type="bibr">1996</xref>) and is a heavily N&#x02010;glycosylated protein (Alessandrini et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0003" ref-type="bibr">2017</xref>). In immune cells, CD107a is also a cell&#x02010;surface marker of immune activation and cytotoxic degranulation (Alessandrini et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0003" ref-type="bibr">2017</xref>; Krzewski et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0035" ref-type="bibr">2013</xref>); however, it can only be detected using inhibitors of intracellular protein transport (such as GolgiStop<sup>TM</sup>, monesin&#x02010;containing, or brefeldin A&#x02010;containing reagents) since its expression on the membrane is transient and the protein is internalized rapidly. Therefore, LAMP1 is only briefly found at the cell surface of healthy cells due to the fusion of lysosomes with the plasma membrane, and thus, is mostly undetectable. In the context of disease, it has been reported that melanoma, carcinoma, and fibrosarcoma cells exhibit abnormal localization of LAMP1 on their plasma membranes, possibly as part of the repair of the damaged cell surface (Corrotte et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0015" ref-type="bibr">2015</xref>; Reddy et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0047" ref-type="bibr">2001</xref>; Sarafian et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0052" ref-type="bibr">1998</xref>). Cell&#x02010;surface LAMP1 has been associated with more malignant and metastatic cancers, where it promotes drug resistance through increased lysosomal exocytosis (Alessandrini et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0003" ref-type="bibr">2017</xref>).</p><p>In summary, the ability to identify and characterize SEN is crucial for understanding their role in aging and developing targeted interventions. Here, we describe LAMP1 as a cell&#x02010;surface&#x02010;specific marker of senescence. LAMP1's presence on the cellular membrane is highly increased in human and mouse SEN. In mouse tissue, cells expressing Lamp1 on their surface showed features of senescence and increased with natural aging. Additionally, senescence induction in the lungs of mice, induced by bleomycin (BLM), resulted in an increase in Lamp1<sup>+</sup> cells. Finally, SEN are eliminated using a LAMP1&#x02010;targeting antibody. These findings describe a biomarker that can be leveraged to further understand and target SEN.</p></sec><sec sec-type="results" id="acel70141-sec-0002"><label>2</label><title>Results</title><sec id="acel70141-sec-0003"><label>2.1</label><title>Multi&#x02010;Omic Screens Identify <styled-content style="fixed-case" toggle="no">LAMP1</styled-content> Upregulation in Cellular Senescence and Co&#x02010;Expression With p21</title><p>We analyzed a publicly available proteomic screen of SEN plasma membrane to identify proteins enriched on the surface of SEN (Marin et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0037" ref-type="bibr">2023</xref>). This screen contains proteins enriched on SEN of several cell types of origin and modes of senescence induction (Figure&#x000a0;<xref rid="acel70141-fig-0001" ref-type="fig">1a</xref>). Interestingly, pathway analysis identified the GO terms and KEGG pathways &#x0201c;Lysosome,&#x0201d; &#x0201c;Lysosomal Lumen,&#x0201d; and &#x0201c;Lytic Vacuole&#x0201d; among the top significantly upregulated pathways on the membrane of senescent human fetal lung fibroblasts (IMR&#x02010;90s), a melanoma cell line (SK&#x02010;MEL&#x02010;103), B16&#x02010;F10 mouse melanoma cells, as well as mouse embryonic fibroblasts (MEFs) (Figure&#x000a0;<xref rid="acel70141-fig-0001" ref-type="fig">1b,c</xref>) where damage&#x02010;induced senescence (DIS) was induced using chemotherapy drugs (variously doxorubicin, palbociclib, or nutlin). This confirms the fundamental role of lysosomal dysfunction in SEN, which has also been reported elsewhere (Curnock et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0016" ref-type="bibr">2023</xref>; Rovira et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0050" ref-type="bibr">2022</xref>).</p><fig position="float" fig-type="FIGURE" id="acel70141-fig-0001"><label>FIGURE 1</label><caption><p>Computational analysis of lysosomal&#x02010;associated proteins in senescent cells and old tissue. (a) Schematic of the proteomic screen of the plasma membrane of SEN. IMR&#x02010;90, SK&#x02010;MEL&#x02010;103, B16&#x02010;F10, and MEF cell lines were treated with doxorubicin, palbociclib, or nutlin to induce senescence and were collected for proteomic analysis (Marin et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0037" ref-type="bibr">2023</xref>). Created with <ext-link xlink:href="https://app.biorender.com/BioRender.com" ext-link-type="uri">BioRender.com</ext-link>. (b, c) Pathway enrichment analysis of proteins that were significantly upregulated on the surface of SEN in at least three conditions (Enrichr). (d) Distinct human muscle cells co&#x02010;expressing high (LogFC &#x0003e;&#x02009;2) LAMP1 and CDKN1A (p21). (e&#x02013;g) Correlation between LAMP1 expression and senescence&#x02010;associated markers (e) p21, (f) p16, and (g) BAX, BCL2&#x02010;associated X, apoptosis regulator, in healthy tissue (Correlation AnalyzeR).</p></caption><graphic xlink:href="ACEL-24-e70141-g003" position="anchor" id="jats-graphic-3"/></fig><p>LAMP1 is essential for lysosomal biogenesis (Rohrer et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0048" ref-type="bibr">1996</xref>). Analysis of the human muscle aging atlas that consists of almost 300,000 cells isolated from the muscles of young (15&#x02013;46&#x02009;years old) and old (74&#x02013;99&#x02009;years old) adults revealed that LAMP1 expression was elevated in multiple cell types in aged cells compared to young (Figure&#x000a0;<xref rid="acel70141-supitem-0004" ref-type="supplementary-material">S1a,b</xref>) (Lai et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0036" ref-type="bibr">2024</xref>). We further observed a strong correlation of LAMP1 with multiple cell populations with high CDKN1A/p21 expression, a critical mediator of cell cycle arrest in SEN (Figure&#x000a0;<xref rid="acel70141-fig-0001" ref-type="fig">1d</xref>). SEN are known to be heterogeneous (Admasu et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0001" ref-type="bibr">2021</xref>; Hernandez&#x02010;Segura et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0025" ref-type="bibr">2017</xref>), so we tested whether this correlation holds across datasets. We interrogated public data from healthy and cancer tissues and observed a strong correlation of LAMP1 expression with other established senescence genes (Miller and Bishop&#x000a0;<xref rid="acel70141-bib-0038" ref-type="bibr">2021</xref>). Not only did LAMP1 have a strong expression correlation with p21 (p21&#x02014;healthy tissue, <italic toggle="yes">R</italic>&#x02009;=&#x02009;0.94) (Figure&#x000a0;<xref rid="acel70141-fig-0001" ref-type="fig">1e</xref>), but its expression was also positively correlated with p16 (Figure&#x000a0;<xref rid="acel70141-fig-0001" ref-type="fig">1f</xref>) and BAX (BCL2 associated X, an apoptosis regulator) (Figure&#x000a0;<xref rid="acel70141-fig-0001" ref-type="fig">1g</xref>), which are putative markers of senescence. Moreover, LAMP1 expression strongly correlated with p21 in cancer tissue (<italic toggle="yes">R</italic>&#x02009;=&#x02009;0.95) and with the surface senescence marker PLAUR (uPAR), which has also been reported as a SEN surface marker and target for senolytic immunotherapy (Amor et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0005" ref-type="bibr">2020</xref>) (Figure&#x000a0;<xref rid="acel70141-supitem-0004" ref-type="supplementary-material">S1c,d</xref>).</p></sec><sec id="acel70141-sec-0004"><label>2.2</label><title>
+<styled-content style="fixed-case" toggle="no">LAMP1</styled-content> Is Upregulated on the Cell Membrane of Senescent Cells</title><p>To confirm the in silico transcriptomics and proteomics data, we used a well&#x02010;characterized doxorubicin model of senescence induction in human fetal lung fibroblasts, IMR&#x02010;90. Senescence was established using a 24&#x02010;h treatment of doxorubicin (300&#x02009;nM) followed by 9&#x02009;days of complete media. After doxorubicin, we observed a significant increase in the percentage of SA&#x02010;&#x003b2;&#x02010;Gal<sup>+</sup> IMR&#x02010;90 fibroblasts (SEN), compared to untreated non&#x02010;senescent cells (NS) (Figure&#x000a0;<xref rid="acel70141-fig-0002" ref-type="fig">2a,b</xref>). Immunofluorescence confirmed the increased expression of total cytoplasmic and membrane LAMP1 in permeabilized SEN with negligible detection in NS controls (Figure&#x000a0;<xref rid="acel70141-fig-0002" ref-type="fig">2c</xref>). These results confirmed an increased expression of LAMP1 in the cytoplasm and membrane, as observed in publicly available transcriptomics and proteomics data (Figure&#x000a0;<xref rid="acel70141-fig-0001" ref-type="fig">1</xref>, Figure&#x000a0;<xref rid="acel70141-supitem-0004" ref-type="supplementary-material">S1</xref>).</p><fig position="float" fig-type="FIGURE" id="acel70141-fig-0002"><label>FIGURE 2</label><caption><p>LAMP1 is upregulated on the cellular membrane of senescent cells. (a) SA&#x02010;&#x003b2;&#x02010;Gal staining in IMR&#x02010;90 fibroblasts 9&#x02009;days after treatment with doxorubicin. Scale bar&#x02009;=&#x02009;150&#x02009;&#x003bc;m. (b) Percentage of cells staining positive for SA&#x02010;&#x003b2;&#x02010;Gal; <italic toggle="yes">n</italic>&#x02009;=&#x02009;3, unpaired <italic toggle="yes">t</italic>&#x02010;test; data represented as mean&#x02009;&#x000b1;&#x02009;SEM. (c) Representative images of total LAMP1 staining in SEN doxorubicin&#x02010;treated fibroblasts and NS controls, <italic toggle="yes">n</italic>&#x02009;=&#x02009;3. Red, LAMP1. Blue, Hoechst. Scale bar&#x02009;=&#x02009;150&#x02009;&#x003bc;m. (d&#x02010;i) LAMP1 expression on the surface of SEN and NS measured by flow cytometry. (d&#x02010;ii) LAMP1<sup>+</sup> percentage of analyzed cells; <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;3, unpaired <italic toggle="yes">t</italic>&#x02010;test. (d&#x02010;iii) Mean fluorescence intensity (MFI) of doxorubicin&#x02010;treated IMR&#x02010;90 fibroblasts stained for LAMP1, <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;3, unpaired <italic toggle="yes">t</italic>&#x02010;test; data represented as mean&#x02009;&#x000b1;&#x02009;SEM. (e) LAMP1<sup>+</sup> cell proportion in senescent IMR&#x02010;90 cells at different time points after doxorubicin treatment. <italic toggle="yes">n</italic>&#x02009;=&#x02009;2; data represented as mean&#x02009;&#x000b1;&#x02009;SD. (f&#x02010;i) LAMP1 cell&#x02010;surface staining on IMR&#x02010;90 cells of increasing PD numbers; <italic toggle="yes">n</italic>&#x02009;=&#x02009;2, data represented as gated cells (%). (f&#x02010;ii) Quantification of gated cells expressing LAMP1 on their cell surface with progressively higher population doubling number, <italic toggle="yes">n</italic>&#x02009;=&#x02009;2; data represented as mean&#x02009;&#x000b1;&#x02009;SD. (g) Representative image (<italic toggle="yes">n</italic>&#x02009;=&#x02009;3 biological replicates) of etoposide&#x02010;treated fibroblasts stained with LAMP1 on the surface of SEN and NS. *<italic toggle="yes">p</italic>&#x02009;&#x02264;&#x02009;0.05; ***<italic toggle="yes">p</italic>&#x02009;&#x02264;&#x02009;0.001; ****<italic toggle="yes">p</italic>&#x02009;&#x02264;&#x02009;0.0001.</p></caption><graphic xlink:href="ACEL-24-e70141-g004" position="anchor" id="jats-graphic-5"/></fig><p>Furthermore, flow cytometric analysis of unfixed and non&#x02010;permeabilized SEN and NS IMR90s revealed that only about 1% of NS express LAMP1 on the surface. In comparison, 20% to more than 60% of SEN express stable surface LAMP1 (Figure&#x000a0;<xref rid="acel70141-fig-0002" ref-type="fig">2d&#x02010;i,d&#x02010;ii</xref>). Additionally, SEN showed a five&#x02010;fold increase in mean fluorescence intensity (MFI) for LAMP1 staining compared to NS controls (Figure&#x000a0;<xref rid="acel70141-fig-0002" ref-type="fig">2d&#x02010;iii</xref>). These observations are consistent with the in silico data, which show increased expression of LAMP1 in SEN and those from older individuals.</p><p>Previously, Rovira et&#x000a0;al. reported a gradual increase in LAMP1 gene expression in senescent SK&#x02010;MEL&#x02010;103 melanoma cells (Rovira et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0050" ref-type="bibr">2022</xref>). To determine the kinetics of LAMP1 expression on the surface of SEN, cells treated with doxorubicin for a varying number of days were analyzed with flow cytometry. We observed a steady increase in the percentage of SEN with surface LAMP1, reaching over 60% by days 7 and 8 and remaining at that level up to day 9 after senescence&#x02010;causing insult (Figure&#x000a0;<xref rid="acel70141-fig-0002" ref-type="fig">2e</xref>).</p><p>As the phenotype of SEN may vary depending on the type of initiating damage (Admasu et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0001" ref-type="bibr">2021</xref>; Hernandez&#x02010;Segura et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0025" ref-type="bibr">2017</xref>), we confirmed the surface expression of LAMP1 in other modes of senescence induction. It is well established that continuous passaging of cells results in replicative senescence (Hayflick and Moorhead&#x000a0;<xref rid="acel70141-bib-0024" ref-type="bibr">1961</xref>). Our results show a progressive increase in surface LAMP1 expression from 10% in cells with PD (population doubling) 30&#x02013;40 to roughly one quarter in PD 42&#x02013;52 cells, culminating with more than 60% of replicative senescent cells (PD&#x02009;&#x0003e;&#x02009;52) exhibiting surface LAMP1, versus negligible levels in controls (Figure&#x000a0;<xref rid="acel70141-fig-0002" ref-type="fig">2f&#x02010;i,f&#x02010;ii</xref>). Similarly, etoposide is a well&#x02010;known chemotherapy drug routinely used to induce senescence in cultured cells (Georget et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0021" ref-type="bibr">2023</xref>). Etoposide&#x02010;induced senescence was established using a 48&#x02010;h treatment with 5&#x02009;&#x003bc;M etoposide. Cells were maintained for an additional 8&#x02009;days in cell culture. After etoposide treatment of IMR&#x02010;90 cells, we observed an increase in cells positive for SA&#x02010;&#x003b2;&#x02010;Gal (Figure&#x000a0;<xref rid="acel70141-supitem-0005" ref-type="supplementary-material">S2a</xref>). 20% of etoposide&#x02010;treated IMR&#x02010;90 cells expressed LAMP1 on their surface, compared to 1% of NS controls (Figure&#x000a0;<xref rid="acel70141-fig-0002" ref-type="fig">2g</xref>, Figure&#x000a0;<xref rid="acel70141-supitem-0005" ref-type="supplementary-material">S2b,c</xref>). Finally, a western blot analysis of the whole cell lysates, lysosomal and membrane fractions (Boominathan et&#x000a0;al. <xref rid="acel70141-bib-0009" ref-type="bibr">2016</xref>; Dixit et&#x000a0;al. <xref rid="acel70141-bib-0019" ref-type="bibr">2021</xref>) of doxorubicin&#x02010;treated SEN and NS also confirmed an increase in LAMP1 in the membrane of only SEN. At the same time, an increase in LAMP1 was also detected in the lysosomal fraction compared to samples from NS (Figure&#x000a0;<xref rid="acel70141-supitem-0005" ref-type="supplementary-material">S2d</xref>).</p><p>We observed a low surface expression of LAMP2 in SEN. Only about 10% of SEN were LAMP2<sup>+</sup>, whereas 1% of NS had surface LAMP2 expression (Figure&#x000a0;<xref rid="acel70141-supitem-0005" ref-type="supplementary-material">S2e</xref>). This data suggests that other lysosomal proteins localize to the cell membrane of SEN.</p><p>Given that the LAMP1 gene is conserved in mice (mLamp1, or Lamp1), we used doxorubicin to induce senescence in mouse embryonic fibroblasts (MEFs) and NIH/3T3 fibroblasts to confirm our previous observations. MEFs were treated with doxorubicin (150&#x02009;nM) for 24&#x02009;h, and senescence was confirmed qualitatively by SA&#x02010;&#x003b2;&#x02010;Gal after 9&#x02009;days (Figure&#x000a0;<xref rid="acel70141-fig-0003" ref-type="fig">3a</xref>). Flow cytometric analysis of unfixed and non&#x02010;permeabilized MEFs showed a 10&#x02010;fold significant increase in the percentage of SEN MEFs expressing surface Lamp1 compared to NS controls (Figure&#x000a0;<xref rid="acel70141-fig-0003" ref-type="fig">3b&#x02010;i,b&#x02010;ii</xref>). The analysis of the MFI in MEFs also confirmed a more than 2&#x02010;fold increase in the Lamp1 expression in SEN compared to NS (Figure&#x000a0;<xref rid="acel70141-fig-0003" ref-type="fig">3b&#x02010;iii</xref>). Similarly, senescent NIH/3T3 cells increased the expression of Lamp1 on their surface, with 7% Lamp1<sup>+</sup> cells in the NS population versus 56% in the SEN population (Figure&#x000a0;<xref rid="acel70141-supitem-0006" ref-type="supplementary-material">S3a</xref>). This suggests that cell&#x02010;surface human and mouse LAMP1 expression is absent or low in NS, but it is markedly higher in SEN.</p><fig position="float" fig-type="FIGURE" id="acel70141-fig-0003"><label>FIGURE 3</label><caption><p>Lamp1<sup>+</sup> cells express high levels of prototypical senescence markers in mouse tissues. (a) SA&#x02010;&#x003b2;&#x02010;Gal staining in MEFs 9&#x02009;days after treatment with doxorubicin. Scale bar&#x02009;=&#x02009;150&#x02009;&#x003bc;m. (b&#x02010;i) Representative image of Lamp1 expression on the surface of SEN (red) and NS (blue) compared to isotype control (gray). Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;3 biological replicates. (b&#x02010;ii) Quantification of gated cells expressing Lamp1 on their cell surface. Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;3 biological replicates, unpaired <italic toggle="yes">t</italic>&#x02010;test; data represented as mean&#x02009;&#x000b1;&#x02009;SEM. (b&#x02010;iii) MFI of SEN and NS stained with Lamp1. Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;3 biological replicates, unpaired <italic toggle="yes">t</italic>&#x02010;test; data represented as mean&#x02009;&#x000b1;&#x02009;SEM. (c) Lamp1<sup>+</sup> population in the lungs (c&#x02010;i), liver (c&#x02010;ii), and kidneys (c&#x02010;iii) of middle&#x02010;aged mice (39&#x02013;63&#x02009;weeks old). Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;2 biological replicates. (d) Representative flow cytometry gating strategy used to quantify Lamp1<sup>+</sup> cells in the liver of 16&#x02010;week&#x02010;old mice. Cells were gated based on size, singlets, and viability, and compared to unstained and isotype controls. (e) Percentage of Lamp1<sup>+</sup> cells in the liver, lungs, and kidneys of middle&#x02010;aged mice (39&#x02013;63&#x02010;week&#x02010;old) compared to young (16&#x02010;week&#x02010;old). Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;2 biological replicates. (f) Schematic of the experimental approach. Single cells were isolated from mouse tissue and sorted based on their Lamp1 status. RNA was isolated, and RT&#x02010;qPCR was used to validate prototypical markers of senescence. Created with <ext-link xlink:href="https://app.biorender.com/BioRender.com" ext-link-type="uri">BioRender.com</ext-link>. (g) Gene expression of p16, p21, Glb1, and Lmnb1 of Lamp1<sup>&#x02212;</sup> and Lamp1<sup>+</sup> cells. Unsorted single cells were used as controls (green). Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;3 biological replicates, unpaired <italic toggle="yes">t</italic>&#x02010;test; data represented as mean&#x02009;&#x000b1;&#x02009;SEM. <italic toggle="yes">Gapdh</italic> and <italic toggle="yes">Actb</italic> were used as housekeeping controls. *<italic toggle="yes">p</italic>&#x02009;&#x02264;&#x02009;0.05; **<italic toggle="yes">p</italic>&#x02009;&#x02264;&#x02009;0.01; ***<italic toggle="yes">p</italic>&#x02009;&#x02264;&#x02009;0.001.</p></caption><graphic xlink:href="ACEL-24-e70141-g001" position="anchor" id="jats-graphic-7"/></fig></sec><sec id="acel70141-sec-0005"><label>2.3</label><title>Lamp1<sup>+</sup> Cells Express High Levels of Prototypical Senescence Markers in Multiple Mouse Tissues</title><p>The age&#x02010;dependent increase in senescence burden is well documented (Dimri et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0018" ref-type="bibr">1995</xref>; Tuttle et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0057" ref-type="bibr">2020</xref>; Wang et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0061" ref-type="bibr">2009</xref>). LAMP1 is a widely expressed lysosomal protein (Eskelinen&#x000a0;<xref rid="acel70141-bib-0020" ref-type="bibr">2006</xref>). We set out to determine the surface expression of Lamp1 in the cells from the lung, liver, kidneys, and spleen of middle&#x02010;aged mice (39&#x02013;63&#x02010;week&#x02010;old animals) in comparison to younger (16&#x02010;week&#x02010;old) mice. Flow cytometry revealed that younger mice had fewer cells with surface Lamp1 (Figure&#x000a0;<xref rid="acel70141-fig-0003" ref-type="fig">3c&#x02013;e</xref>, Figure&#x000a0;<xref rid="acel70141-supitem-0006" ref-type="supplementary-material">S3b&#x02013;d</xref>, Table&#x000a0;<xref rid="acel70141-tbl-0001" ref-type="table">1</xref>). Results show that in the lung, only 2.75% of cells expressed Lamp1 on the surface in the younger mice, compared to 5.12% in older mice (Figure&#x000a0;<xref rid="acel70141-fig-0003" ref-type="fig">3c&#x02010;i,e</xref>, Figure&#x000a0;<xref rid="acel70141-supitem-0006" ref-type="supplementary-material">S3d</xref>, Table&#x000a0;<xref rid="acel70141-tbl-0001" ref-type="table">1</xref>). Similarly, in the liver, approximately 4% of cells expressed surface Lamp1 compared to 10% in the older livers (Figure&#x000a0;<xref rid="acel70141-fig-0003" ref-type="fig">3c&#x02010;ii,e</xref>, Figure&#x000a0;<xref rid="acel70141-supitem-0006" ref-type="supplementary-material">S3d</xref>, Table&#x000a0;<xref rid="acel70141-tbl-0001" ref-type="table">1</xref>). While in the kidney, the percentage of cells with surface Lamp1 was approximately 2%, compared to 4% in older kidneys (Figure&#x000a0;<xref rid="acel70141-fig-0003" ref-type="fig">3c&#x02010;iii,e</xref>, Figure&#x000a0;<xref rid="acel70141-supitem-0006" ref-type="supplementary-material">S3d</xref>, Table&#x000a0;<xref rid="acel70141-tbl-0001" ref-type="table">1</xref>). A similar increase in the proportion of surface Lamp1&#x02010;expressing cells was also observed in the spleen (2% in young compared to about 10% in older samples) (Figure&#x000a0;<xref rid="acel70141-supitem-0006" ref-type="supplementary-material">S3b,d</xref>, Table&#x000a0;<xref rid="acel70141-tbl-0001" ref-type="table">1</xref>). In summary, at least in the organs studied, approximately half as many Lamp1<sup>+</sup> SEN were observed in younger mice compared to older mice (Table&#x000a0;<xref rid="acel70141-tbl-0001" ref-type="table">1</xref>). These results suggest different rates of senescence accumulation in various organs. Overall, our results indicate that surface Lamp1 can be detected in multiple mouse organs, and there is an increase in the proportion of cells that express it with aging (Table&#x000a0;<xref rid="acel70141-tbl-0001" ref-type="table">1</xref>). Interestingly, these numbers align with previous reports that estimated the senescence burden using other markers in the tissues of middle&#x02010;aged, old, or challenged mice (Wang et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0059" ref-type="bibr">2024</xref>, <xref rid="acel70141-bib-0060" ref-type="bibr">2021</xref>, <xref rid="acel70141-bib-0061" ref-type="bibr">2009</xref>).</p><table-wrap position="float" id="acel70141-tbl-0001" content-type="TABLE"><label>TABLE 1</label><caption><p>Percentage of Lamp1<sup>+</sup> cells observed in different mouse organs.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="3" valign="bottom" colspan="1"/><th align="center" colspan="4" valign="bottom" rowspan="1">Percentage of cell&#x02010;surface Lamp1 (%)</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" colspan="2" valign="bottom" rowspan="1">Young</th><th align="center" colspan="2" valign="bottom" rowspan="1">Old</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">Mean</th><th align="center" valign="bottom" rowspan="1" colspan="1">SD</th><th align="center" valign="bottom" rowspan="1" colspan="1">Mean</th><th align="center" valign="bottom" rowspan="1" colspan="1">SD</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Lung</td><td align="center" valign="top" rowspan="1" colspan="1">2.75</td><td align="center" valign="top" rowspan="1" colspan="1">0.36</td><td align="center" valign="top" rowspan="1" colspan="1">5.12</td><td align="center" valign="top" rowspan="1" colspan="1">1.45</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Liver</td><td align="center" valign="top" rowspan="1" colspan="1">3.85</td><td align="center" valign="top" rowspan="1" colspan="1">1.23</td><td align="center" valign="top" rowspan="1" colspan="1">9.91</td><td align="center" valign="top" rowspan="1" colspan="1">0.69</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Spleen</td><td align="center" valign="top" rowspan="1" colspan="1">2.08</td><td align="center" valign="top" rowspan="1" colspan="1">0.89</td><td align="center" valign="top" rowspan="1" colspan="1">6.92</td><td align="center" valign="top" rowspan="1" colspan="1">4.10</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kidney</td><td align="center" valign="top" rowspan="1" colspan="1">1.73</td><td align="center" valign="top" rowspan="1" colspan="1">0.01</td><td align="center" valign="top" rowspan="1" colspan="1">4.09</td><td align="center" valign="top" rowspan="1" colspan="1">1.05</td></tr></tbody></table></table-wrap><p>To determine whether the cells positive for surface Lamp1 are indeed senescent, we isolated both Lamp1&#x02010;enriched (Lamp1<sup>+</sup>) and Lamp1&#x02010;depleted (Lamp1<sup>&#x02212;</sup>) cell populations from the liver and lungs of middle&#x02010;aged mice (Figure&#x000a0;<xref rid="acel70141-fig-0003" ref-type="fig">3f</xref>). We confirmed high purity in the sorted samples (Figure&#x000a0;<xref rid="acel70141-supitem-0006" ref-type="supplementary-material">S3e,f</xref>). Consistent with our hypothesis, quantitative real&#x02010;time PCR analysis of liver samples revealed that cell&#x02010;surface Lamp1<sup>+</sup> cells express the prototypical markers of senescence, p16 and p21, at higher levels than Lamp1<sup>&#x02212;</sup> cells (Figure&#x000a0;<xref rid="acel70141-fig-0003" ref-type="fig">3g</xref>). Notably, p16 expression in the Lamp1&#x02010;depleted population was even lower than in unsorted cells. Presumably, the whole tissue (unsorted population) contains Lamp1<sup>+</sup> and Lamp1<sup>&#x02212;</sup> cells (Figure&#x000a0;<xref rid="acel70141-fig-0003" ref-type="fig">3g</xref>), leading to the intermediate value. Additionally, Lamp1<sup>+</sup> cells exhibited features of compromised nuclear integrity, as represented by Lmnb1 downregulation compared to Lamp1<sup>&#x02212;</sup> (Figure&#x000a0;<xref rid="acel70141-fig-0003" ref-type="fig">3g</xref>). Finally, Glb1&#x02014;the gene encoding lysosomal &#x003b2;&#x02010;D&#x02010;galactosidase and responsible for SA&#x02010;&#x003b2;&#x02010;Gal activity&#x02014;is upregulated in cell&#x02010;surface Lamp1<sup>+</sup> cells. In line with our p16 findings, we observed a slight decrease in the expression of Glb1 in Lamp1<sup>&#x02212;</sup> compared to whole tissue or Lamp1<sup>+</sup> cells (Figure&#x000a0;<xref rid="acel70141-fig-0003" ref-type="fig">3g</xref>).</p><p>Lamp1<sup>+</sup> cells from the lung had significantly increased expression of p16 but not p21 compared to Lamp1<sup>&#x02212;</sup> cells (Figure&#x000a0;<xref rid="acel70141-supitem-0006" ref-type="supplementary-material">S3g</xref>). In line with previous results, lung Lamp1<sup>+</sup> cells had lower Lmnb1 expression than Lamp1<sup>&#x02212;</sup> cells (Figure&#x000a0;<xref rid="acel70141-supitem-0006" ref-type="supplementary-material">S3g</xref>). Overall, our results indicate that, at least in the liver and lung, Lamp1&#x02010;enriched cells express multiple markers of senescence.</p></sec><sec id="acel70141-sec-0006"><label>2.4</label><title>Lamp1<sup>+</sup> Cells Accumulate in Mice With Fibrosis</title><p>Our data so far show that not only do cells undergoing senescence in cell culture express LAMP1 on their surface, but that cell&#x02010;surface Lamp1 can be used to enrich cells expressing senescence&#x02010;associated genes from various tissues. We next investigated whether this strategy could track senescence burden in pathological states in which SEN are implicated. Idiopathic pulmonary fibrosis (IPF) is a lung disease characterized by progressive and irreversible scarring (fibrosis) of the lung parenchyma (Juarez et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0029" ref-type="bibr">2015</xref>). The etiology of IPF remains elusive, but its prevalence is strongly associated with advancing age, particularly in those over 50, with a higher incidence in the sixth and seventh decades of life (Selman et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0055" ref-type="bibr">2016</xref>). Notably, studies demonstrated increased expression of several senescence markers in various types of cells within the lung of IPF experimental models and patients (Parimon et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0044" ref-type="bibr">2021</xref>).</p><p>It is well established that the genotoxic agent BLM induces pulmonary fibrosis in humans (Mohammed et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0039" ref-type="bibr">2024</xref>) and in the mouse lung (Schafer et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0054" ref-type="bibr">2017</xref>). In this study, we explored whether cell&#x02010;surface LAMP1 may serve as a biomarker of SEN in mice after IPF induction. As illustrated in Figure&#x000a0;<xref rid="acel70141-fig-0004" ref-type="fig">4a</xref>, BLM or saline was administered to mice via the oropharyngeal route. Following BLM instillation, the weight of the treated mice decreased, suggesting successful IPF induction (Figure&#x000a0;<xref rid="acel70141-fig-0004" ref-type="fig">4b</xref>). Previously, extensive fibrotic lesions have been reported in the lungs of mice 20&#x02013;28&#x02009;days post&#x02010;BLM challenge (Schafer et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0054" ref-type="bibr">2017</xref>). The Picrosirius red stain is one of the widely used histochemical techniques for staining collagen and detecting changes in matrix organization characteristic of fibrosis (Vogel et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0058" ref-type="bibr">2015</xref>). Our data confirmed significantly increased collagen deposition in the lungs of BLM&#x02010;treated mice compared to sham&#x02010;treated mice (Figure&#x000a0;<xref rid="acel70141-fig-0004" ref-type="fig">4c&#x02010;i,c&#x02010;ii</xref>). An increase in TGF&#x02010;&#x003b2; primarily drives collagen deposition in the lungs of patients with IPF (Gimenez et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0022" ref-type="bibr">2017</xref>). Real&#x02010;time qPCR analysis of the lung tissue confirmed a three&#x02010;fold increase in the expression of <italic toggle="yes">Tgf&#x02010;&#x003b2;</italic> in BLM&#x02010;treated compared to sham&#x02010;treated mice (Figure&#x000a0;<xref rid="acel70141-fig-0004" ref-type="fig">4d</xref>). Additionally, real&#x02010;time qPCR analysis also confirmed an increase in the expression of p21 and p16 in lung tissue from BLM&#x02010;treated mice compared to that of sham&#x02010;treated mice (Figure&#x000a0;<xref rid="acel70141-supitem-0007" ref-type="supplementary-material">S4a</xref>).</p><fig position="float" fig-type="FIGURE" id="acel70141-fig-0004"><label>FIGURE 4</label><caption><p>Mice with bleomycin&#x02010;induced pulmonary fibrosis have a higher percentage and diversity of Lamp1<sup>+</sup> cells. (a) Schematic of the experimental design for the induction of fibrosis and senescence in mice. Bleomycin sulfate was delivered on day 0 using the oropharyngeal route of administration. After 24&#x02009;days, the lungs were collected. Created with <ext-link xlink:href="https://app.biorender.com/BioRender.com" ext-link-type="uri">BioRender.com</ext-link>. (b) BLM&#x02010;induced weight loss. Weight is normalized to the day of BLM instillation (day 0), <italic toggle="yes">n</italic>&#x02009;=&#x02009;6 (<italic toggle="yes">n</italic>&#x02009;=&#x02009;3 saline&#x02010;treated mice; <italic toggle="yes">n</italic>&#x02009;=&#x02009;3 BLM&#x02010;treated mice). (c&#x02010;i) Representative lung sections stained with Picrosirius red. Scale bar&#x02009;=&#x02009;500&#x02009;&#x003bc;m. (c&#x02010;ii) Quantification of collagen&#x02010;high areas (pixels) in controls and BLM&#x02010;treated mice (<italic toggle="yes">n</italic>&#x02009;=&#x02009;3 saline&#x02010;treated mice; <italic toggle="yes">n</italic>&#x02009;=&#x02009;3 BLM&#x02010;treated mice); data represented as mean&#x02009;&#x000b1;&#x02009;SEM, unpaired <italic toggle="yes">t</italic>&#x02010;test. (d) Gene expression of <italic toggle="yes">Tgf&#x02010;&#x003b2;</italic>. <italic toggle="yes">Hprt</italic> was used as a housekeeping control, data represented as mean&#x02009;&#x000b1;&#x02009;SEM, unpaired <italic toggle="yes">t</italic>&#x02010;test. (e&#x02010;i) Fold change increase of Lamp1<sup>+</sup> cells in the lungs of BLM&#x02010;treated mice compared to saline controls. Data represented as mean&#x02009;&#x000b1;&#x02009;SEM, unpaired <italic toggle="yes">t</italic>&#x02010;test. (e&#x02010;ii) Representative flow cytometry histogram of Lamp1 expression in saline&#x02010;treated controls and BLM&#x02010;treated fibrotic lungs. Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;3 biological replicates. (f) Schematic of the experimental design for the induction of fibrosis and senescence in mice. Bleomycin sulfate was delivered on day 0 using the oropharyngeal route of administration. After 18&#x02013;23&#x02009;days, the lungs were collected to characterize cells expressing Lamp1. Mouse behavior was collected on day 17 (<italic toggle="yes">n</italic>&#x02009;=&#x02009;7; <italic toggle="yes">n</italic>&#x02009;=&#x02009;3 saline&#x02010;treated mice; <italic toggle="yes">n</italic>&#x02009;=&#x02009;4 BLM&#x02010;treated mice). Created with <ext-link xlink:href="https://app.biorender.com/BioRender.com" ext-link-type="uri">BioRender.com</ext-link>. (g) Time spent on a rotarod (seconds) (<italic toggle="yes">n</italic>&#x02009;=&#x02009;7; <italic toggle="yes">n</italic>&#x02009;=&#x02009;3 saline&#x02010;treated mice; <italic toggle="yes">n</italic>&#x02009;=&#x02009;4 BLM&#x02010;treated mice); data represented as mean&#x02009;&#x000b1;&#x02009;SEM, unpaired <italic toggle="yes">t</italic>&#x02010;test. (h) Spontaneous movement was measured for 10&#x02009;min during open field (<italic toggle="yes">n</italic>&#x02009;=&#x02009;7; <italic toggle="yes">n</italic>&#x02009;=&#x02009;3 saline&#x02010;treated mice; <italic toggle="yes">n</italic>&#x02009;=&#x02009;4 BLM&#x02010;treated mice); data represented as mean&#x02009;&#x000b1;&#x02009;SEM, unpaired <italic toggle="yes">t</italic>&#x02010;test. (i) Characterization of cells expressing surface Lamp1 in the BLM&#x02010;treated fibrotic pooled lungs and the saline&#x02010;treated mice pooled lungs. Data are representative of <italic toggle="yes">n</italic>&#x02009;=&#x02009;3 saline&#x02010;treated mice and <italic toggle="yes">n</italic>&#x02009;=&#x02009;4 BLM&#x02010;treated mice. (j) Representative flow cytometry histogram of Lamp1 expression in saline&#x02010;treated controls and BLM&#x02010;treated fibrotic lungs. Live, Cd45<sup>+</sup>, Cd11c<sup>+</sup>, and SiglecF<sup>&#x02212;</sup> cells were considered dendritic cells (DCs) (left panel). Live, Cd45<sup>+</sup>, Cd11c<sup>+</sup>, and SiglecF<sup>+</sup> cells were considered macrophages (right panel). *<italic toggle="yes">p</italic>&#x02009;&#x02264;&#x02009;0.05; **<italic toggle="yes">p</italic>&#x02009;&#x02264;&#x02009;0.01.</p></caption><graphic xlink:href="ACEL-24-e70141-g007" position="anchor" id="jats-graphic-9"/></fig><p>As we previously found that cell&#x02010;surface Lamp1 expression is associated with a senescent phenotype, we next set out to analyze single cells prepared from the lungs of sham&#x02010; and BLM&#x02010;treated mice. Viable cells from whole&#x02010;lung single&#x02010;cell suspensions were analyzed for Lamp1 surface expression (Figure&#x000a0;<xref rid="acel70141-supitem-0007" ref-type="supplementary-material">S4b</xref>). Results show a 1.5&#x02010; to 3&#x02010;fold increase in the number of Lamp1<sup>+</sup> cells after the BLM challenge relative to sham treatment (Figure&#x000a0;<xref rid="acel70141-fig-0004" ref-type="fig">4e&#x02010;i,e&#x02010;ii</xref>). All BLM&#x02010;treated mice showed an increase in Lamp1<sup>+</sup> cells, but there was mouse&#x02010;to&#x02010;mouse variability in the degree of increase (Figure&#x000a0;<xref rid="acel70141-fig-0004" ref-type="fig">4e&#x02010;i</xref>). Our data indicate a greater number of Lamp1<sup>+</sup> cells in mice with an increased senescence burden following BLM treatment.</p><p>Previous reports found an increase in the senescence phenotype in different cell types collected from IPF lungs, including endothelial cells (ECs), epithelial cells, AT2 cells, basal cells, fibroblasts, mesenchymal progenitor cells, and innate and adaptive immune cells (Parimon et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0044" ref-type="bibr">2021</xref>; Schafer et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0054" ref-type="bibr">2017</xref>). We wondered if an increase in Lamp1 on the cell surface also occurs in multiple cell types in the fibrotic mouse lung. To this end, we repeated the BLM instillation to induce lung fibrosis (Figure&#x000a0;<xref rid="acel70141-fig-0004" ref-type="fig">4f</xref>). Running time on a rotarod and spontaneous activity were recorded as a measure of general condition deterioration after the treatment, indicative of fibrosis development. Results from the rotarod test reveal a significant decline in the time mice stayed on the rotating rod following BLM instillation (Figure&#x000a0;<xref rid="acel70141-fig-0004" ref-type="fig">4g</xref>). The open field test evaluates general activity levels, gross locomotor activity, and exploration habits in mice. Animals were placed into an open arena and allowed to freely explore while data was gathered using an electronic tracking system (Noldus Ethovision). We confirmed a decline in spontaneous activity and the total distance moved in the BLM&#x02010;treated mice compared to sham control mice (Figure&#x000a0;<xref rid="acel70141-fig-0004" ref-type="fig">4h</xref>). To determine which lung cell types express Lamp1 on the surface, we designed a multicolor flow cytometry panel that identifies several cell lineages. Our results show that the majority of Lamp1<sup>+</sup> cells in the lungs of sham&#x02010;treated mice were ECs (as defined by Cd45<sup>&#x02212;</sup>, Cd31<sup>+</sup>) (Figure&#x000a0;<xref rid="acel70141-fig-0004" ref-type="fig">4i</xref>). Small populations of Cd45<sup>+</sup>, Cd11c&#x02010;high, Siglec&#x02010;high macrophages, as well as Cd11c&#x02010;low and undefined Cd45<sup>&#x02212;</sup> cells also expressed surface Lamp1 in the sham mice. By contrast, we observed multiple distinct cell types expressing surface Lamp1 after BLM instillation. Most of these cells were ECs, macrophages, and dendritic cells (defined as Cd45<sup>+</sup>, Cd11c&#x02010;high, Siglec&#x02010;low) (Figure&#x000a0;<xref rid="acel70141-fig-0004" ref-type="fig">4i,j</xref>). In contrast, only a small percentage of T cells (Cd45<sup>+</sup>, Cd11c&#x02010;low, Cd3e<sup>+</sup>) in the BLM&#x02010;treated mice expressed surface Lamp1 (Figure&#x000a0;<xref rid="acel70141-supitem-0007" ref-type="supplementary-material">S4c</xref>).</p><p>To comprehensively understand the phenotype of cell&#x02010;surface Lamp1 cells, we performed Bulk RNA&#x02010;Sequencing (RNA&#x02010;Seq.) of Lamp1&#x02010;enriched, Lamp1&#x02010;depleted, and unsorted cell suspensions from the whole lung in sham&#x02010;treated and BLM&#x02010;treated mice 21&#x02009;days after BLM instillation (Figure&#x000a0;<xref rid="acel70141-fig-0005" ref-type="fig">5a</xref>). We observed a significant increase in fibrotic genes in unsorted lung cells from BLM&#x02010;treated mice compared to those from sham&#x02010;treated mice (Figure&#x000a0;<xref rid="acel70141-fig-0005" ref-type="fig">5b</xref>). We compared the upregulated genes in Lamp1&#x02010;enriched cells in sham&#x02010;treated mice versus those in Lamp1&#x02010;enriched cells in the BLM&#x02010;treated mice. We observed an overlap of 312 genes between both datasets (Figure&#x000a0;<xref rid="acel70141-fig-0005" ref-type="fig">5c</xref>). Lamp1&#x02010;enriched cells from sham&#x02010;treated mice had different pathways upregulated compared to Lamp1&#x02010;enriched cells from BLM&#x02010;treated mice (Figure&#x000a0;<xref rid="acel70141-fig-0005" ref-type="fig">5d,e</xref>). Notably, pathways related to pulmonary fibrosis, such as TGF&#x02010;&#x003b2; regulation, extracellular matrix organization, or collagen biosynthesis, were preferentially upregulated in Lamp1&#x02010;enriched cells from the BLM&#x02010;treated mice (Figure&#x000a0;<xref rid="acel70141-fig-0005" ref-type="fig">5e</xref>). In line with our hypothesis, Lamp1&#x02010;enriched cells showed a clear senescence signature compared to Lamp1&#x02010;depleted cells according to the SenMayo gene panel, both in sham&#x02010;treated mice and BLM&#x02010;treated mice (Saul et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0053" ref-type="bibr">2022</xref>) (Figure&#x000a0;<xref rid="acel70141-fig-0005" ref-type="fig">5f,g</xref>, Figure&#x000a0;<xref rid="acel70141-supitem-0008" ref-type="supplementary-material">S5a</xref>, Appendix&#x000a0;<xref rid="acel70141-supitem-0001" ref-type="supplementary-material">S1&#x02013;</xref>, <xref rid="acel70141-supitem-0003" ref-type="supplementary-material">S3</xref>).</p><fig position="float" fig-type="FIGURE" id="acel70141-fig-0005"><label>FIGURE 5</label><caption><p>Lung Lamp1&#x02010;enriched cells have a senescent gene signature. (a) Schematic of the experimental design for the induction of fibrosis and senescence in mice. Bleomycin sulfate was delivered on day 0 using the oropharyngeal route of administration. After 21&#x02009;days, the lungs were harvested, and whole&#x02010;tissue single cells were collected for sequencing. Additionally, cells were sorted based on surface Lamp1 expression and collected for sequencing. Created with <ext-link xlink:href="https://app.biorender.com/BioRender.com" ext-link-type="uri">BioRender.com</ext-link>. (b) GSEA of sham&#x02010;treated mice compared to BLM&#x02010;treated mice for the pathway &#x0201c;WP_LUNG_FIBROSIS.&#x0201d; (c) Upregulated genes in the Lamp1&#x02010;enriched samples in sham&#x02010; (blue) and BLM&#x02010;treated (red) mice. Light pink represents genes upregulated in both sham and BLM when comparing Lamp1&#x02010;enriched versus Lamp1&#x02010;depleted cells. (d) Upregulated pathways in Lamp1&#x02010;enriched cells in the sham&#x02010;treated mice (BioPlanet 2019). All pathways had a <italic toggle="yes">p</italic>adj &#x0003c;&#x02009;0.05. Pathways on top had lower <italic toggle="yes">p</italic>adj values. (e) Upregulated pathways in Lamp1&#x02010;enriched cells in the BLM&#x02010;treated mice (BioPlanet 2019). All pathways had a <italic toggle="yes">p</italic>adj &#x0003c;&#x02009;0.05. Pathways on top had lower <italic toggle="yes">p</italic>adj values. (f, g) GSEA of sham&#x02010;treated mice and BLM&#x02010;treated mice for the pathway &#x0201c;SAUL_SEN_MAYO.&#x0201d; Lamp1&#x02010;depleted cells were compared to Lamp1&#x02010;enriched cells for (f) sham&#x02010;treated mice and (g) BLM&#x02010;treated mice.</p></caption><graphic xlink:href="ACEL-24-e70141-g006" position="anchor" id="jats-graphic-11"/></fig></sec><sec id="acel70141-sec-0007"><label>2.5</label><title>A <styled-content style="fixed-case" toggle="no">LAMP1</styled-content>&#x02010;Targeting Antibody&#x02010;Drug Conjugate (<styled-content style="fixed-case" toggle="no">ADC</styled-content>) Targets Senescent Cells</title><p>Finally, we wanted to assess whether SEN cell&#x02010;surface LAMP1 can be exploited to target and clear SEN. First, to test LAMP1 surface expression in physiological conditions, we performed LAMP1 labeling for flow cytometry at both 4&#x000b0;C and 37&#x000b0;C. We observed that LAMP1 remained stable and selectively elevated on the surface of SEN in both conditions (Figure&#x000a0;<xref rid="acel70141-fig-0006" ref-type="fig">6a</xref>). We then utilized an ADC approach to test if cell&#x02010;surface LAMP1 can be targeted to selectively deliver a cytotoxic payload to SEN. IMR&#x02010;90 SEN and NS controls were incubated with either a human anti&#x02010;LAMP1 antibody or an IgG control antibody. Following incubation, a secondary ADC antibody targeting the primary anti&#x02010;LAMP1 antibody and conjugated with a cytotoxic duocarmycin payload was added to the wells. To assess cell viability, we used the xCELLigence RTCA&#x02010;MP (Agilent, USA), which tracks real&#x02010;time cell viability by measuring the cellular impedance of live cells (Ke et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0032" ref-type="bibr">2011</xref>). Changes in impedance are expressed as a cell index (CI) value, which derives from relative impedance changes corresponding to cellular coverage of the electrode sensors, normalized to baseline impedance values with medium only. Percent cytotoxicity was determined based on the normalized CI value of cells treated with the antibody&#x02010;ADC sequence relative to control cells untreated with either. Real&#x02010;time killing was measured every 15&#x02009;min for 48&#x02009;h. Results show a significant decline in the normalized CI in SEN treated with the two&#x02010;part anti&#x02010;LAMP1 ADC strategy compared to the cells treated with the IgG control antibody plus ADC. In contrast, this treatment did not affect the viability of the NS control (Figure&#x000a0;<xref rid="acel70141-fig-0006" ref-type="fig">6b</xref>). Our results further show an increase in percent cytotoxicity in SEN following treatment with the two&#x02010;part ADC within 10&#x02009;h and a steady increase in the cytotoxicity to around 50% by the 48 h mark. We did not observe any increase in cytotoxicity in NS treated with this approach within 48&#x02009;h (Figure&#x000a0;<xref rid="acel70141-fig-0006" ref-type="fig">6b&#x02013;d</xref>). We conclude that SEN can be targeted using an anti&#x02010;LAMP1 ADC treatment (Figure&#x000a0;<xref rid="acel70141-fig-0006" ref-type="fig">6e</xref>).</p><fig position="float" fig-type="FIGURE" id="acel70141-fig-0006"><label>FIGURE 6</label><caption><p>A LAMP1&#x02010;ADC kills senescent cells. (a) LAMP1 expression on the surface of SEN and NS IMR&#x02010;90 at 4&#x000b0;C and 37&#x000b0;C. Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;3 biological replicates. (b) Normalized cell index in SEN and NS IMR&#x02010;90 after 48&#x02009;h of labeling with LAMP1 plus ADC, IgG control plus ADC, or nothing. Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;3 biological replicates; mean&#x02009;&#x000b1;&#x02009;SEM, unpaired <italic toggle="yes">t</italic>&#x02010;test. (c) Real&#x02010;time kinetics of ADC killing NS and SEN IMR&#x02010;90 as measured by the xCELLigence RTCA&#x02010;MP platform every 15&#x02009;min. Untreated NS and SEN IMR&#x02010;90 were used as controls (0% death). Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;3 biological replicates. (d) Cytotoxicity in SEN and NS IMR&#x02010;90 after 48&#x02009;h of labeling with LAMP1 plus ADC, IgG control plus ADC, or nothing. Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;3 biological replicates; mean&#x02009;&#x000b1;&#x02009;SEM, unpaired <italic toggle="yes">t</italic>&#x02010;test. (e) ADC approach to target SEN while sparing healthy NS schematic. Created with <ext-link xlink:href="https://app.biorender.com/BioRender.com" ext-link-type="uri">BioRender.com</ext-link>. *<italic toggle="yes">p</italic> &#x02264;&#x02009;0.05.</p></caption><graphic xlink:href="ACEL-24-e70141-g005" position="anchor" id="jats-graphic-13"/></fig></sec></sec><sec sec-type="discussion" id="acel70141-sec-0008"><label>3</label><title>Discussion</title><p>Identifying SEN in living tissue based on the activity of SA&#x02010;&#x003b2;&#x02010;Gal has been critical for understanding the biology of aging and the role of cellular senescence in physiology (Dimri et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0018" ref-type="bibr">1995</xref>). Since then, several other markers have been used to identify SEN, including increased expression of the cell cycle checkpoint inhibitors p16 and p21, SASP factors such as IL&#x02010;6, IL&#x02010;8, and MMP9, and release of the DAMP signaling molecule HMGB1 into the extracellular milieu (Hernandez&#x02010;Segura et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0026" ref-type="bibr">2018</xref>). Use of these markers has enabled the discovery of the role of SEN in the biological aging process and diseases of aging. It has identified SEN as targets for the treatment of numerous diseases associated with aging and for degenerative aging in general (Kirkland and Tchkonia&#x000a0;<xref rid="acel70141-bib-0034" ref-type="bibr">2017</xref>). However, no known &#x0201c;unique&#x0201d; senescence markers exist, and most existing markers are useful in cell culture models but have limited application in the identification of senescence in tissues or require transgenic models that cannot be translated to human medicine. The lack of specific and broadly applicable markers of SEN in tissues and living organisms has led to guidelines called &#x0201c;minimum information for cellular senescence experimentation in&#x000a0;vivo&#x0201d; (MICSE) that recommend measuring at least two or more markers for greater confidence (Ogrodnik et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0042" ref-type="bibr">2024</xref>).</p><p>Here, we build upon prior findings that lysosomal dysfunction is characteristic of cellular senescence and is often associated with aging and age&#x02010;related diseases (Curnock et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0016" ref-type="bibr">2023</xref>; Rovira et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0050" ref-type="bibr">2022</xref>). Analysis of previously published single&#x02010;cell RNA&#x02010;Sequencing (scRNA&#x02010;Seq.) data shows a strong correlation of expression of the lysosomal membrane protein LAMP1 with p21. This was further confirmed by studying the correlation of LAMP1 with several senescence phenotypes in healthy and cancer tissue samples, suggesting its involvement in the senescence cell fate. Increased expression of lysosomal proteins during senescence has been previously reported (Curnock et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0016" ref-type="bibr">2023</xref>; Deng et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0017" ref-type="bibr">2024</xref>; Kang et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0031" ref-type="bibr">2017</xref>; Marin et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0037" ref-type="bibr">2023</xref>; Rovira et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0050" ref-type="bibr">2022</xref>). In agreement with these studies, we observed an increase in the expression of total LAMP1 in SEN by immunofluorescence assay. While no previous studies have focused on LAMP1 as a selective and sensitive marker of senescence, it has been identified among over&#x02010;represented cell&#x02010;surface proteins in several prior reports (Deng et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0017" ref-type="bibr">2024</xref>; Marin et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0037" ref-type="bibr">2023</xref>). A surfaceome mass spectrometry screen of NHLFs, MEFs, primary mouse astrocytes, and HUVECs induced to senesce using several methods (genotoxic stress, oxidative stress, or proteasome&#x02010;induced stress) revealed that LAMP1 was among the top 27 differentially expressed proteins (DEPs) in the membrane of SEN (Deng et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0017" ref-type="bibr">2024</xref>). An increase in the LAMP1 expression has also been previously reported on the surface of SEN from the human melanoma line SK&#x02010;MEL&#x02010;103 (Rovira et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0050" ref-type="bibr">2022</xref>) and in the membrane fraction of etoposide&#x02010;treated SEN (Kang et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0031" ref-type="bibr">2017</xref>).</p><p>In this study, we observed about 10% of cells that were Lamp1<sup>+</sup> in the liver of 39&#x02013;63&#x02009;weeks old mice, which is similar to the 8.4%&#x02009;&#x000b1;&#x02009;1.7% of hepatocytes deemed senescent in mice of a similar age via &#x003b3;H2AX foci (Wang et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0061" ref-type="bibr">2009</xref>) and expectedly lower than the 15% of hepatocytes deemed senescent in 24&#x02010;month&#x02010;old mice using TAF (Ogrodnik et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0043" ref-type="bibr">2017</xref>). The quantitative real&#x02010;time PCR analysis of Lamp1<sup>+</sup> cells further confirmed that the expression of several other senescence markers (p16, p21, and Glb1) was elevated in these cells compared to Lamp1<sup>&#x02212;</sup> cells, with the unsorted mixed population being intermediate between the two. The entire proteome of senescent Lamp1<sup>+</sup> cells in humans and mice remains uncharacterized.</p><p>Our results show that around 6% of cells in the lung of middle&#x02010;aged mice express Lamp1 on the surface, which not only had significantly higher <italic toggle="yes">p16</italic> but also a lower <italic toggle="yes">Lmnb1</italic> expression compared to the cells without surface Lamp1. Similarly, Wang et&#x000a0;al. reported 6.7% SEN based on TAF in the lungs of 12&#x02010;month&#x02010;old mice (Wang et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0061" ref-type="bibr">2009</xref>), and Biran et&#x000a0;al. reported about 6%&#x02013;7% SA&#x02010;&#x003b2;&#x02010;Gal<sup>+</sup> cells in the lungs of older (24&#x02010;month&#x02010;old) mice (Biran et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0008" ref-type="bibr">2017</xref>). Additionally, our data show little senescence burden in young mice, which increases with age. An increase in senescence burden is a characteristic of several pathologies, including inflammatory lung diseases like IPF and COPD (Schafer et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0054" ref-type="bibr">2017</xref>). An increase in the expression of SA&#x02010;&#x003b2;&#x02010;Gal, p16, or p21 in the lungs of mice treated with BLM is also well documented (Biran et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0008" ref-type="bibr">2017</xref>; Schafer et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0054" ref-type="bibr">2017</xref>). Consistent with these findings, our data from the BLM&#x02010;treated mouse model of IPF also confirmed a significant increase in the proportion of cells in the lung expressing Lamp1 on the surface, with a high degree of mouse&#x02010;to&#x02010;mouse variability (9%&#x02013;24%).</p><p>Lamp1 is also known to be transiently expressed on the surface of many cell types, most notably immune cells such as activated natural killer (NK) and T cells (Cohnen et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0014" ref-type="bibr">2013</xref>). In the BLM&#x02010;treated mice, cells expressing surface Lamp1 were predominantly macrophages and ECs, with smaller numbers of other types of cells, like dendritic cells. In sham&#x02010;treated mice, most cells that expressed Lamp1 on their surface were ECs. Others have previously shown a senescent phenotype in different types of cells in the IPF lungs (Parimon et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0044" ref-type="bibr">2021</xref>). In contrast, we did not observe a change in the proportion of fibroblasts or epithelial cells in sham versus BLM&#x02010;treated mice lungs based on surface Lamp1 expression, even though AT2 cells in the lung are often associated with increased senescence burden (Yao et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0065" ref-type="bibr">2021</xref>). Mesenchymal stem cells (MSCs) express a significant amount of the protein LAMP1 on their cell surface when undergoing differentiation into adipocytes. However, in the lung, this is a rare population (Xu et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0062" ref-type="bibr">2020</xref>). Interestingly, a recent study using genetic tools to trace the functional role of p16&#x02010;expressing cells reported that senescent macrophages and ECs represent distinct cell populations with different fates and functions during liver fibrosis and repair, as removal of p16&#x02010;expressing macrophages significantly reduced tissue damage, whereas p16&#x02010;ECs were involved in tissue repair and regeneration (Zhao et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0068" ref-type="bibr">2024</xref>). In line with this, we observed that most Lamp1<sup>+</sup> cells in the sham&#x02010;treated mice were ECs. After BLM challenge, we observed an increase in macrophage&#x02010;expressing cell&#x02010;surface Lamp1. This finding invites more investigations into the role of senescence in different cell types in the pathology of IPF. Whether this phenomenon also exists in other age&#x02010;related pathologies needs to be studied in the future. Additionally, it presents an intriguing possibility to test whether the selective delivery of senolytic interventions to specific cell types (such as senescent macrophages instead of senescent ECs) may further refine the efficacy of senolytic interventions in resolving IPF. Our data showed that different cell types have different predispositions to acquire a senescent phenotype. Heterogeneity in senescence based on the cell type warrants further investigation. The RNA&#x02010;Seq. analysis of the Lamp1&#x02010;enriched populations in sham and BLM mice lung tissue revealed enrichment of several senescence&#x02010;related genes in both groups when compared to the SenMayo gene set derived from transcriptomic profiling of senescence markers in Mayo Clinic research datasets, further confirming the senescence phenotype in the Lamp1 enriched populations.</p><p>Recent studies have investigated immune surveillance of SEN in aging and disease (Burton and Stolzing&#x000a0;<xref rid="acel70141-bib-0010" ref-type="bibr">2018</xref>; Pereira et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0045" ref-type="bibr">2019</xref>; Sagiv et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0051" ref-type="bibr">2016</xref>; Zhang et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0067" ref-type="bibr">2022</xref>). These efforts have led to the development of immune&#x02010;based therapeutic interventions for treating age&#x02010;related diseases (Arora et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0006" ref-type="bibr">2021</xref>; Yang et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0064" ref-type="bibr">2023</xref>). The discovery and validation of several SEN surface markers, including ApoD, DPP4, and PLAUR (uPAR), open the door to clearing SEN by targeting these antigens using engineered lymphocytes (Amor et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0005" ref-type="bibr">2020</xref>; Burton and Stolzing&#x000a0;<xref rid="acel70141-bib-0010" ref-type="bibr">2018</xref>; Kim et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0033" ref-type="bibr">2017</xref>; Poblocka et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0046" ref-type="bibr">2021</xref>; Rossi and Abdelmohsen&#x000a0;<xref rid="acel70141-bib-0049" ref-type="bibr">2021</xref>; Takaya et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0056" ref-type="bibr">2023</xref>; Yang et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0064" ref-type="bibr">2023</xref>). uPAR&#x02010;specific CAR&#x02010;T cells efficiently ablate SEN in&#x000a0;vitro and in&#x000a0;vivo, extend the survival of mice with lung adenocarcinoma treated with senescence&#x02010;inducing chemotherapy, and restore tissue homeostasis in mice in which liver fibrosis is induced chemically or by diet (Amor et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0005" ref-type="bibr">2020</xref>). Moreover, treatment with anti&#x02010;uPAR CAR&#x02010;T cells ameliorates age&#x02010;associated metabolic dysfunction, as evidenced by improvements in glucose tolerance, in aged mice and those on a high&#x02010;fat diet (Amor et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0004" ref-type="bibr">2024</xref>). However, CAR&#x02010;T therapeutic interventions are expensive and not free from potential adverse effects (Chohan et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0012" ref-type="bibr">2023</xref>).</p><p>Here, we performed proof&#x02010;of&#x02010;principle experiments to test the therapeutic targeting of SEN based on the expression of surface LAMP1 using a two&#x02010;part ADC. We measured cytotoxicity using the xCELLigence RTCA&#x02010;MP platform, which enables continuous monitoring of cell viability, unlike other endpoint&#x02010;only methods. Others have tried similar approaches and time points to evaluate cytotoxicity with other surface markers, including ApoD (Takaya et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0056" ref-type="bibr">2023</xref>) and DPP4 (Kim et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0033" ref-type="bibr">2017</xref>). The results from cell culture data were promising and should be tested in&#x000a0;vivo in the future.</p><p>Our results demonstrated that several types of SEN express LAMP1 on the surface. However, the heterogeneity of the senescence phenotype requires further investigation. While initially thought to be a uniform phenotype, recent research has revealed significant variability in the senescence phenotype, driven by factors such as cell type of origin, cell cycle, and the nature of the inducing stimulus (Admasu et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0001" ref-type="bibr">2021</xref>; Hernandez&#x02010;Segura et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0025" ref-type="bibr">2017</xref>). Advances in scRNA&#x02010;Seq. and other &#x0201c;omic&#x0201d; technologies enable the detailed characterization of SEN heterogeneity at the single&#x02010;cell level, revealing diverse characteristics and behaviors of SEN within a population and providing insights into the underlying molecular mechanisms (Cohn et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0013" ref-type="bibr">2023</xref>). Future research will provide a deeper understanding of the diversity of Lamp1<sup>+</sup> cells in the lung and other organs, shedding light on their distinct roles in driving aging and age&#x02010;related diseases. Additionally, unbiased proteomics will elucidate the proteome of Lamp1<sup>+</sup> SEN and their SASP.</p><p>Another interesting question that remains to be answered is the mechanism by which LAMP1 is presented on the surface of SEN. It has been hypothesized that proteins from the lysosome and other phospholipid&#x02010;rich bilayer organelles could be stably present in the plasma membrane as a mechanism to repair or support the damaged cell surface (Corrotte et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0015" ref-type="bibr">2015</xref>; Reddy et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0047" ref-type="bibr">2001</xref>; Sarafian et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0052" ref-type="bibr">1998</xref>). When the cellular surface is damaged, lysosomes may fuse with the plasma membrane to stabilize the lipid bilayer. This hypothesis is supported by a report from Reddy et&#x000a0;al. who described a Ca<sup>2+</sup>&#x02010;regulated exocytosis mechanism that mediates plasma membrane damage repair (Corrotte et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0015" ref-type="bibr">2015</xref>; Idone et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0028" ref-type="bibr">2008</xref>). We have also recently demonstrated an increase in lysosomal exocytosis in SEN, which is regulated by the PIKfyve kinase. Inhibition of this kinase leads to senolytic activity in cell culture and a mouse model of IPF (Barkovskaya et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0007" ref-type="bibr">2025</xref>). Our results also show an increase in the surface expression of LAMP2 in SEN (Figure&#x000a0;<xref rid="acel70141-supitem-0005" ref-type="supplementary-material">S2e</xref>). However, the expression was lower compared to LAMP1 in SEN. Whether other lysosomal membrane proteins could be used to target SEN warrants further investigation.</p><p>LAMP1 is typically localized on lysosomal membranes, but it can also be transiently displayed on the cell surface under certain conditions, which is of particular interest in immunology and cancer research due to its role in cell signaling, migration, and immune modulation (Krzewski et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0035" ref-type="bibr">2013</xref>). For instance, in immune cells, such as T cells and NK cells, LAMP1 is commonly translocated to the cell surface as a marker of degranulation or cellular activation. This occurs when cytotoxic granules (lysosome&#x02010;like organelles) fuse with the plasma membrane, resulting in the display of LAMP1 and other lysosomal proteins on the cell surface. LAMP1 can also reach the cell surface via vesicular transport from the trans&#x02010;Golgi network (TGN) or endosomes. After being synthesized and glycosylated in the endoplasmic reticulum (ER) and Golgi, LAMP1 is directed to lysosomes through clathrin&#x02010;coated vesicles with mannose&#x02010;6&#x02010;phosphate receptors or other sorting receptors. However, a small fraction of LAMP1 can bypass the lysosomes and be trafficked directly to the plasma membrane through secretory vesicles, particularly under conditions that impair normal lysosomal trafficking. While these are examples of transient processes by which LAMP1 may be briefly displayed on the cell surface under homeostatic conditions, many tumor cells show a persistent increase in surface expression of LAMP1, which has been linked to their ability to evade immune detection and metastasize. The expression can be upregulated under cellular stress, such as hypoxia or nutrient deprivation, which induces autophagy and lysosomal biogenesis. These conditions increase lysosomal exocytosis and result in greater LAMP1 display on the surface (Agarwal et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0002" ref-type="bibr">2015</xref>). This aberrant increase in cell&#x02010;surface LAMP1 expression is more reminiscent of the stable presence of LAMP1 on the cell surface of SEN that we report here and awaits further investigation.</p><p>As stated earlier, a recent study from our laboratory has shown that the process responsible for presenting LAMP1 on the surface of SEN is a vital pro&#x02010;survival mechanism, and its inhibition has been reported to be senolytic (Barkovskaya et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0007" ref-type="bibr">2025</xref>). However, whether the surface expression of LAMP1 is merely the consequence of this process is not clear. One way to investigate this would be to manipulate the expression of LAMP1 in SEN by knockdown. Interestingly, Andrejewski et&#x000a0;al. have reported that LAMP1 knockout mice are not only viable and fertile, but their lysosomal properties are not affected, presumably because of compensatory upregulation of LAMP2 (Andrejewski et&#x000a0;al. <xref rid="acel70141-bib-0070" ref-type="bibr">1999</xref>). It would be intriguing to characterize senescence in these mice.</p><p>In conclusion, our results show that LAMP1 is upregulated on the surface of SEN compared to NS controls. LAMP1 is upregulated on the membrane in human cells that have been induced to senesce through various mechanisms. Similarly, Lamp1 is upregulated in multiple senescent mouse cell lines. We demonstrate that SEN can be distinguished from tissues based on the expression of Lamp1 on the cell surface. Finally, we confirmed our findings in&#x000a0;vivo using a fibrosis mouse model, where we found a greater abundance of Lamp1<sup>+</sup> cells. In summary, we propose lysosomal&#x02010;associated membrane proteins, particularly LAMP1, as selective markers of cellular senescence in&#x000a0;vitro and in&#x000a0;vivo.</p></sec><sec sec-type="materials-and-methods" id="acel70141-sec-0009"><label>4</label><title>Materials and Methods</title><sec id="acel70141-sec-0010"><label>4.1</label><title>Cell Culture and Senescence Induction</title><p>IMR&#x02010;90 (human lung fibroblasts) and MEFs (mouse embryonic fibroblasts) were cultured in DMEM medium (Corning) supplemented with 10% fetal bovine serum (Sigma) and Penicillin&#x02013;Streptomycin (Corning) in a humidified atmosphere with 5% CO<sub>2</sub>, 3% O<sub>2</sub> at 37&#x000b0;C. Cells were routinely checked for mycoplasma.</p><p>To induce senescence in&#x000a0;vitro, IMR&#x02010;90 cells were treated with 300&#x02009;nM doxorubicin (Tocris) for 24&#x02009;h, then kept in regular culture medium for 9&#x02009;days before cell collection. Senescence establishment was evaluated 10&#x02009;days after doxorubicin treatment. Alternatively, IMR&#x02010;90 cells were treated with 5&#x02009;&#x003bc;M etoposide (ApexBio) for 48&#x02009;h and maintained in culture for 8&#x02009;days. MEFs received 150&#x02009;nM of doxorubicin for 24&#x02009;h and were considered senescent after 9&#x02009;days post&#x02010;challenge. To achieve replicative senescence, IMR&#x02010;90 cells were passaged continuously until the exhaustion of replication. Replicative senescence was confirmed by SA&#x02010;&#x003b2;&#x02010;Gal assay. Assays with SEN were done 10&#x02009;days after drug&#x02010;induced senescence.</p></sec><sec id="acel70141-sec-0011"><label>4.2</label><title>Senescence&#x02010;Associated &#x003b2;&#x02010;Galactosidase</title><p>SA&#x02010;&#x003b2;&#x02010;Gal staining was performed using a Senescence Detection Kit (Abcam) following the manufacturer's instructions. Shortly, cells were fixed using a fixative solution, washed, and stained with a staining solution containing 20&#x02009;mg/mL X&#x02010;Gal. Cells were incubated for 24&#x02009;h, without CO<sub>2</sub>, and imaged.</p></sec><sec id="acel70141-sec-0012"><label>4.3</label><title>Animals</title><p>All animal protocols were reviewed and approved by the IACUC. Male C57BL/6J mice used for modeling idiopathic pulmonary fibrosis were purchased from the Jackson Laboratory. All mice were given food and water ad&#x000a0;libitum. To induce pulmonary fibrosis, 3 or 3.5&#x02013;4&#x02009;mg/kg of Bleomycin sulfate (MedChem Express) was administered using the oropharyngeal administration route. Mice were weighed daily and assessed for well&#x02010;being by a trained specialist. Mice were given additional food and gels to mitigate BLM&#x02010;induced weight loss. Lungs were collected 18&#x02013;24&#x02009;days after BLM instillation. For validation of fibrosis, the left lobe of the lung was collected for histology, and the right lobes were immediately flash frozen and used for RT&#x02010;qPCR. For flow cytometry, whole lungs or left and right lobes were dissociated and stained as described below.</p></sec><sec id="acel70141-sec-0013"><label>4.4</label><title>Histology</title><p>Lungs were harvested and fixed in 10% neutral buffered formalin for 24&#x02009;h before being transferred to 70% ethanol prior to paraffin embedding. 5&#x02009;&#x003bc;m paraffin&#x02010;embedded sections were deparaffinized, rehydrated, and treated with 0.2% phosphomolybdic acid aqueous solution for 5&#x02009;min. Sections were then stained with Picrosirius red prepared in 0.1% saturated aqueous solution of picric acid for 2&#x02009;h at room temperature. The sections were washed with 0.015&#x02009;N hydrochloric acid for 3&#x02009;min, rinsed in 70% ethanol, dehydrated with increasing concentrations of EtOH and xylene. Sections were mounted and imaged with the Olympus Slide View. Picrosirius red staining was quantified using ImageJ.</p></sec><sec id="acel70141-sec-0014"><label>4.5</label><title>Mouse Tissue Extraction and Dissociation</title><p>Mice were euthanized in a CO<sub>2</sub> chamber, and cervical dislocation was used as a secondary validation of death, as recommended by the IACUC. For liver extraction, perfusion was performed by injecting 5&#x02009;mL of DPBS (Corning) into the vena cava with a syringe, and the portal vein was cut to allow fluid to drain. Each extracted liver, kidney, or 2&#x02013;3 lungs pooled together from mice in the same group was briefly washed in PBS, then transferred into an individual gentleMACS C Tube (Miltenyi Biotec) containing 5&#x02009;mL of appropriate dissociation buffer and minced with scissors. For dissociation of liver and kidney, the dissociation buffer contained 10&#x02009;mM HEPES, 137&#x02009;mM NaCl, 1&#x02009;mg/mL collagenase I (Sigma&#x02010;Aldrich), 1% BSA, and 0.04&#x02009;mg/mL DNase I. For lungs, a dissociation buffer containing 10&#x02009;mM HEPES, 137&#x02009;mM NaCl, 2&#x02009;mg/mL collagenase I (Sigma&#x02010;Aldrich), 1% BSA, and 0.04&#x02009;mg/mL DNase I was used. The gentleMACS C tubes were then attached to the gentleMACS Octo Dissociator with Heaters (Miltenyi Biotec). For lung, the m_lung_01_01 program was run three times, followed by a 30&#x02010;min incubation at 37&#x000b0;C on the gentleMACS Octo Dissociator, and 5&#x02009;s of the program m_lung_02_01. For the kidney, the m_liver_02_02 program was run twice consecutively and incubated for 30&#x02009;min at 37&#x000b0;C, during which the m_liver_02_02 program was run twice consecutively halfway through incubation. For liver, the m_liver_01_02 program was run twice consecutively and incubated for 30&#x02009;min at 37&#x000b0;C, during which the m_liver_01_02 program was run twice consecutively halfway through incubation. Cell suspensions were then passed through a 40 &#x003bc;m cell strainer (Corning) and processed with RBC lysis buffer (Zymo Research). For liver, debris removal solution (Miltenyi Biotec) was used following the cell strainer step and before RBC lysis following the manufacturer's instructions.</p></sec><sec id="acel70141-sec-0015"><label>4.6</label><title>Rotarod and Open Field</title><p>For rotarod, mice were trained three times 2&#x02013;3&#x02009;days before measurement. The following setup was used: ramp, initial speed 5&#x02009;rpm, final speed 40&#x02009;rpm, ramp 120&#x02009;s. During training, mice were returned to the rotarod after falling to remain for the total duration. For the measurement, the time of fall was recorded. Measurements were repeated three times and reported as an average for each mouse. For open field (Noldus EthoVision), mice were acclimated for at least 1&#x02009;h in the testing room. Mice were placed in the EthoVision field of view and spontaneous activity was recorded for 10&#x02009;min and analyzed using Noldus Ethovision software.</p></sec><sec id="acel70141-sec-0016"><label>4.7</label><title>Flow Cytometry and Fluorescence&#x02010;Activated Cell Sorting</title><p>Single&#x02010;cell suspensions of IMR&#x02010;90, MEFs, 3T3, mouse lung, kidney, spleen, or liver were stained with 7&#x02010;AAD (1:100 dilution) and anti&#x02010;Lamp1 antibody (1:100 dilution, human, clone H4A3, BioLegend; mouse, REA777, Miltenyi Biotec) in FACS buffer (PBS with 2% FBS or PBS with 0.5% BSA and EDTA) for 30&#x02009;min at 4&#x000b0;C, protected from light. After staining, cells were washed with FACS buffer and then analyzed on MACSQuant Analyzer (Miltenyi Biotec) and/or fluorescence&#x02010;activated cell sorting on MACSQuant Tyto Sorter (Miltenyi Biotec). To test LAMP1 binding in physiological conditions, trypsinized and washed cells were incubated at 37&#x000b0;C for 15&#x02009;min with the required antibodies. For the LAMP2 staining, cells were stained at 1:50 for 30&#x02009;min on ice using LAMP2 Monoclonal Antibody (H4B4) (Invitrogen).</p></sec><sec id="acel70141-sec-0017"><label>4.8</label><title>Immunofluorescence</title><p>SEN and NS were washed once in PBS and fixed in 4% PFA for 15&#x02009;min at room temperature. After washing the PFA with PBS 3 times, 0.2% Triton X&#x02010;100 was added for 15&#x02009;min and then washed with PBS three times. Blocking was done using 5% goat serum overnight at 4&#x000b0;C. Primary antibodies (1:500) were prepared in 5% goat serum with TBST and incubated overnight at 4&#x000b0;C. Secondary antibodies (1:1000) and Hoechst (1:2000) were added for 1&#x02009;h at room temperature in the dark. After washing with PBS, representative images were taken with an EVOS microscope.</p></sec><sec id="acel70141-sec-0018"><label>4.9</label><title>Real&#x02010;Time Cytotoxicity Assay (<styled-content style="fixed-case" toggle="no">xCELLigence RTCA</styled-content>&#x02010;<styled-content style="fixed-case" toggle="no">MP</styled-content>)</title><p>ADC toxicity to senescent IMR&#x02010;90 was measured using the xCELLigence RTCA&#x02010;MP platform (Agilent). Cytotoxicity was normalized to negative untreated controls, IgG controls, and positive full&#x02010;lysis controls. 50&#x02009;nM of Anti&#x02010;Mouse IgG Fc&#x02010;Duocarmycin Antibody with Cleavable Linker (MORADEC, AM&#x02010;102&#x02010;DD) was added to the wells for 2&#x02009;h after 1&#x02009;h of anti&#x02010;LAMP1 incubation (26&#x02009;nM). Impedance measurements to assess cell viability were performed every 15&#x02009;min for 24&#x02013;48&#x02009;h. All experiments were performed in triplicates in at least three independent experiments.</p></sec><sec id="acel70141-sec-0019"><label>4.10</label><title>Quantitative <styled-content style="fixed-case" toggle="no">RT</styled-content>&#x02010;<styled-content style="fixed-case" toggle="no">PCR</styled-content>
+</title><p>RNA was extracted from mouse tissue cells with Qiagen RNeasy Plus mini kit following the manufacturer's instructions. cDNA was synthesized with PrimeScript RT reagent Kit (Takara Bio) following the manufacturer's instructions. Real&#x02010;time PCR was done using AzuraQuant Green Fast qPCR Mix LoRox (RealTimePrimers) on QuantStudio3 (Applied Biosystems, Thermo Fisher) in 96&#x02010;well plates, and gene expression levels were calculated using the 2<sup>&#x02212;&#x00394;&#x00394;Ct</sup> method. Unless otherwise specified, Actb was used as the housekeeping control. Mouse <italic toggle="yes">Hprt</italic> was used as the housekeeping control in the BLM&#x02010;treated mice lungs.</p><p>PCR primers (primer 1; primer 2):</p><p>Lmnb1: CAACTGACCTCATCTGGAAGAAC; TGAAGACTGTGCTTCTCTGAGC.</p><p>Glb1: CTTCCCACTGAACACTGAGGC; TTGGCACGAACAAGGTCTTTT.</p><p>p16: CCGAACTCTTTCGGTCGTAC; AGTTCGAATCTGCACCGTAGT.</p><p>p21: TGTCGCTGTCTTGCACTCTG; GACCAATCTGCGCTTGGAGT.</p><p>Tgf&#x02010;b: TGATACGCCTGAGTGGCTGTCT; CACAAGAGCAGTGAGCGCTGAA.</p><p>Hprt: GCTGACCTGCTGGATTACAT; TTGGGGCTGTACTGCTTAAC.</p><p>Gapdh: CTGGAGAAACCTGCCAAGTA; TGTTGCTGTAGCCGTATTCA.</p><p>Actb: AAGAGCTATGAGCTGCCTGA; TACGGATGTCAACGTCACAC.</p></sec><sec id="acel70141-sec-0020"><label>4.11</label><title>Pathway Analysis and Correlation Analysis</title><p>To analyze the proteomics screen of the plasma membrane of SEN we used the online tool Enrichr (<ext-link xlink:href="https://maayanlab.cloud/Enrichr/enrich" ext-link-type="uri">https://maayanlab.cloud/Enrichr/enrich</ext-link>). The list of 636 genes was obtained from Marin et&#x000a0;al.&#x000a0;(<xref rid="acel70141-bib-0037" ref-type="bibr">2023</xref>) and a hard threshold was set for upregulation in at least three out of seven senescence induction models (Marin et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0037" ref-type="bibr">2023</xref>). Enrichr presented as KEGG 2021 Human, BioPlanet 2019 or GO Cellular Component 2023, as indicated in the figure legends. Web interface tool Correlation AnalyzeR was used to study the correlation between LAMP1 and genes of interest, with a &#x0201c;Basic&#x0201d; corGSEA annotation (<ext-link xlink:href="https://gccri.bishop-lab.uthscsa.edu/shiny/correlation-analyzer/" ext-link-type="uri">https://gccri.bishop&#x02010;lab.uthSENa.edu/shiny/correlation&#x02010;analyzer/</ext-link>).</p></sec><sec id="acel70141-sec-0021"><label>4.12</label><title>Single&#x02010;Cell <styled-content style="fixed-case" toggle="no">RNA</styled-content> Sequencing Analysis</title><p>The scRNA&#x02010;Seq. data from the &#x0201c;Human Muscle Ageing Cell Atlas (HLMA)&#x0201d; was analyzed using the online tool (<ext-link xlink:href="https://db.cngb.org/cdcp/hlma/rnaseq/" ext-link-type="uri">https://db.cngb.org/cdcp/hlma/rnaseq/</ext-link>). CDKN1A&#x02010; and LAMP1&#x02010;expressing cells were filtered based on &#x0003e;&#x02009;2 expression to identify cell clusters expressing p21&#x02010;high LAMP1&#x02010;high (Lai et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0036" ref-type="bibr">2024</xref>).</p></sec><sec id="acel70141-sec-0022"><label>4.13</label><title>Statistical Methods</title><p>Graph Pad Prism 10 was used to perform statistical analysis. Images were processed using ImageJ. Flow cytometry data were analyzed using FlowLogic. Gene Set Enrichment Analysis (GSEA) was performed with Galaxy and RNA&#x02010;Seq. data quality control was performed by Azenta. Unless otherwise specified, all data are presented as mean&#x02009;&#x000b1;&#x02009;SEM. Unless otherwise specified, all experiments are representative of at least three independent experiments.</p><p>Comparisons between groups were done using an unpaired <italic toggle="yes">t</italic>&#x02010;test or ordinary one&#x02010;way ANOVA. Statistical parameters are defined in the figure legends.</p></sec></sec><sec id="acel70141-sec-0023"><title>Author Contributions</title><p>G.M.&#x02010;L. and A. Sharma wrote the manuscript. A.Sharma secured the funding for the project, project administration, and supervision. M.J.R. and A.B., extensively reviewed the manuscript. G.M.&#x02010;L., M.Q., and A. Sharma designed the study. G.M.&#x02010;L. and M.Q. performed most experiments and analyzed results. A.B., B.D., Y.H., A. Boominathan, and A. Shankar performed experiments and analyzed results. All authors participated in discussion and editing the manuscript. All authors have read and agreed to the published version of the manuscript.</p></sec><sec sec-type="COI-statement" id="acel70141-sec-0025"><title>Conflicts of Interest</title><p>A patent application related to the work described in this manuscript has been filed by the SENS Research Foundation (SRF), now operating as the Lifespan Research Institute (LRI), with A.S. listed as an inventor. All authors are or have been employees of SRF or LRI and have received salary support from these organizations. The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="acel70141-supitem-0001" position="float" content-type="local-data"><caption><p>
+Appendix S1.
+</p></caption><media xlink:href="ACEL-24-e70141-s009.csv"/></supplementary-material><supplementary-material id="acel70141-supitem-0002" position="float" content-type="local-data"><caption><p>
+Appendix S2.
+</p></caption><media xlink:href="ACEL-24-e70141-s008.csv"/></supplementary-material><supplementary-material id="acel70141-supitem-0003" position="float" content-type="local-data"><caption><p>
+Appendix S3.
+</p></caption><media xlink:href="ACEL-24-e70141-s007.csv"/></supplementary-material><supplementary-material id="acel70141-supitem-0004" position="float" content-type="local-data"><caption><p>
+<bold>Figure S1.</bold> LAMP1 expression increases with age and correlates with senescence&#x02010;associated genes in healthy and cancer tissues. (a, b) LAMP1 expression in human muscle cells from young and old donors. Data acquired from Muscle Cell Aging Atlas (Lai et&#x000a0;al.&#x000a0;<xref rid="acel70141-bib-0036" ref-type="bibr">2024</xref>). (c) LAMP1 expression correlation with CDKN1A (p21) expression in cancer tissue (Correlation AnalyzeR). (d) LAMP1 expression correlation with the senescence surface biomarker uPAR (PLAUR) in healthy tissue (Correlation AnalyzeR).</p></caption><media xlink:href="ACEL-24-e70141-s010.tiff"/></supplementary-material><supplementary-material id="acel70141-supitem-0005" position="float" content-type="local-data"><caption><p>
+<bold>Figure S2.</bold> Etoposide&#x02010;induced SEN upregulate LAMP1 on the plasma membrane. (a) Representative image of etoposide&#x02010;treated SEN and NS IMR&#x02010;90 controls after SA&#x02010;&#x003b2;&#x02010;Gal colorimetric assay. Scale bar&#x02009;=&#x02009;150&#x02009;&#x003bc;m. (b) Percentage of LAMP1<sup>+</sup> cells in total cell population following treatment with etoposide, <italic toggle="yes">n</italic>&#x02009;=&#x02009;3 biological replicates, ordinary one&#x02010;way ANOVA. (c) MFI of etoposide&#x02010;treated IMR&#x02010;90 fibroblasts stained with LAMP1, <italic toggle="yes">n</italic>&#x02009;=&#x02009;3 biological replicates, ordinary one&#x02010;way ANOVA; data represented as mean&#x02009;&#x000b1;&#x02009;SEM. ISO&#x02009;=&#x02009;isotype control. (d) Immunoblot assessment of LAMP1 in different subcellular fractions (cell membrane, cytosolic, and lysosomal fractions) of SEN and NS IMR&#x02010;90; <italic toggle="yes">n</italic>&#x02009;=&#x02009;3 biological replicates. (e) Representative flow cytometry plot of cell&#x02010;surface LAMP2 in SEN and NS IMR&#x02010;90. Left, NS. Right, SEN. Gray represents unstained cells. Black represents isotype controls. <sup>ns</sup>
+<italic toggle="yes">p</italic>&#x02009;&#x0003e;&#x02009;0.05; **<italic toggle="yes">p</italic>&#x02009;&#x02264;&#x02009;0.01; ***<italic toggle="yes">p</italic>&#x02009;&#x02264;&#x02009;0.001.</p></caption><media xlink:href="ACEL-24-e70141-s004.tiff"/></supplementary-material><supplementary-material id="acel70141-supitem-0006" position="float" content-type="local-data"><caption><p>
+<bold>Figure S3.</bold> Lamp1 expression in mouse SEN and organs. (a) Representative flow cytometry histogram of Lamp1 cell&#x02010;surface expression in mouse 3T3 cells. Light blue, NS controls. Light red, SEN. Data is representative of <italic toggle="yes">n</italic>&#x02009;=&#x02009;2 biological replicates. (b) Lamp1<sup>+</sup> cells in the spleen of middle&#x02010;aged mice (39&#x02013;63&#x02009;weeks old). Data is representative of <italic toggle="yes">n</italic>&#x02009;=&#x02009;2 biological replicates. Light gray, unstained. Black, isotype control. Red, Lamp1 expression. (c) Representative flow cytometry gating strategy used to quantify Lamp1<sup>+</sup> cells in 16&#x02010;week&#x02010;old mice. Cells were gated based on size, singlets, and viability, and compared to controls. (d) Lamp1<sup>+</sup> cells in the liver, lungs, spleen, and kidneys of middle&#x02010;aged mice (16&#x02010;week&#x02010;old). Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;2 biological replicates. (e, f) Cell fractions sorted for Lamp1 have an increased Lamp1 cell&#x02010;surface expression in (e) lungs and (d) liver. Light red, cells sorted based on Lamp1 expression. Data is representative of <italic toggle="yes">n</italic>&#x02009;=&#x02009;3 biological replicates. (g) Gene expression of <italic toggle="yes">p16</italic>, <italic toggle="yes">p21</italic>, and <italic toggle="yes">Lmnb1</italic> of Lamp1<sup>&#x02212;</sup> and Lamp1<sup>+</sup> cells. Lamp1&#x02010;depleted live single cells were used as controls (blue). Data is representative of <italic toggle="yes">n</italic>&#x02009;&#x02265;&#x02009;3 biological replicates, unpaired <italic toggle="yes">t</italic>&#x02010;test; data represented as mean&#x02009;&#x000b1;&#x02009;SEM. <italic toggle="yes">Gapdh</italic> used as housekeeping controls. *<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05; <sup>&#x003a9;</sup>
+<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.08.</p></caption><media xlink:href="ACEL-24-e70141-s006.tiff"/></supplementary-material><supplementary-material id="acel70141-supitem-0007" position="float" content-type="local-data"><caption><p>
+<bold>Figure S4.</bold> Validation of fibrosis and senescence induction after bleomycin. (a) Left, gene expression of <italic toggle="yes">p21</italic>. <italic toggle="yes">Hprt</italic> was used as a housekeeping control, data represented as mean&#x02009;&#x000b1;&#x02009;SEM, unpaired <italic toggle="yes">t</italic>&#x02010;test. <sup>&#x00026;</sup>
+<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.06. Right, gene expression of <italic toggle="yes">p16</italic>. <italic toggle="yes">Gapdh</italic> was used as a housekeeping control, data represented as mean&#x02009;&#x000b1;&#x02009;SEM, unpaired <italic toggle="yes">t</italic>&#x02010;test. (b) Gating strategy used to isolate Lamp1<sup>+</sup> cells.&#x02009;(c) Representative flow cytometry histogram of Lamp1 expression in saline&#x02010;treated controls and BLM&#x02010;treated fibrotic lungs. Cd45<sup>+</sup>, Cd11c<sup>&#x02212;</sup>, and Cd3<sup>+</sup> cells were considered T cells.</p></caption><media xlink:href="ACEL-24-e70141-s003.tiff"/></supplementary-material><supplementary-material id="acel70141-supitem-0008" position="float" content-type="local-data"><caption><p>
+<bold>Figure S5.</bold> Enrichment of senescence&#x02010;associated genes in Lamp1&#x02010;enriched lung cells. (a) Heat map of the SenMayo genes in Lamp1&#x02010;enriched and Lamp1&#x02010;depleted cells from sham and BLM mice. <italic toggle="yes">Z</italic>&#x02010;score.</p></caption><media xlink:href="ACEL-24-e70141-s005.tiff"/></supplementary-material><supplementary-material id="acel70141-supitem-0009" position="float" content-type="local-data"><caption><p>
+Data S1.
+</p></caption><media xlink:href="ACEL-24-e70141-s001.docx"/></supplementary-material><supplementary-material id="acel70141-supitem-0010" position="float" content-type="local-data"><caption><p>
+Data S2.
+</p></caption><media xlink:href="ACEL-24-e70141-s002.xlsx"/></supplementary-material></sec></body><back><ack id="acel70141-sec-0024"><title>Acknowledgments</title><p>This work was supported by the SENS Research Foundation (SRF), Lifespan Research Institute, and VitaDAO. We would like to acknowledge the donors of SENS Research Foundation, Lifespan Research Institute and VitaDAO for sponsoring this work. We would like to acknowledge Esmeralda Jimenez for her contributions caring for the animals, conducting daily wellness checks and maintenance, and for providing valuable insights on animal welfare and experimental procedures.</p></ack><sec sec-type="data-availability" id="acel70141-sec-0027"><title>Data Availability Statement</title><p>Supporting source data are available online with this manuscript. Data are also available upon reasonable request. The Bulk RNA&#x02010;Sequencing data generated in this manuscript has been deposited under the accession GSE297723.</p></sec><ref-list content-type="cited-references" id="acel70141-bibl-0001"><title>References</title><ref id="acel70141-bib-0001"><mixed-citation publication-type="journal" id="acel70141-cit-0001">
+<string-name>
+<surname>Admasu</surname>, <given-names>T. D.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Rae</surname>
+</string-name>, and <string-name>
+<given-names>A.</given-names>
+<surname>Stolzing</surname>
+</string-name>. <year>2021</year>. &#x0201c;<article-title>Dissecting Primary and Secondary Senescence to Enable New Senotherapeutic Strategies</article-title>.&#x0201d; <source>Ageing Research Reviews</source>
+<volume>70</volume>: <elocation-id>101412</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.arr.2021.101412</pub-id>.<pub-id pub-id-type="pmid">34302996</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0002"><mixed-citation publication-type="journal" id="acel70141-cit-0002">
+<string-name>
+<surname>Agarwal</surname>, <given-names>A. K.</given-names>
+</string-name>, <string-name>
+<given-names>N.</given-names>
+<surname>Srinivasan</surname>
+</string-name>, <string-name>
+<given-names>R.</given-names>
+<surname>Godbole</surname>
+</string-name>, et&#x000a0;al. <year>2015</year>. &#x0201c;<article-title>Role of Tumor Cell Surface Lysosome&#x02010;Associated Membrane Protein&#x02010;1 (LAMP1) and Its Associated Carbohydrates in Lung Metastasis</article-title>.&#x0201d; <source>Journal of Cancer Research and Clinical Oncology</source>
+<volume>141</volume>, no. <issue>9</issue>: <fpage>1563</fpage>&#x02013;<lpage>1574</lpage>. <pub-id pub-id-type="doi">10.1007/s00432-015-1917-2</pub-id>.<pub-id pub-id-type="pmid">25614122</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0003"><mixed-citation publication-type="journal" id="acel70141-cit-0003">
+<string-name>
+<surname>Alessandrini</surname>, <given-names>F.</given-names>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Pezze</surname>
+</string-name>, and <string-name>
+<given-names>Y.</given-names>
+<surname>Ciribilli</surname>
+</string-name>. <year>2017</year>. &#x0201c;<article-title>LAMPs: Shedding Light on Cancer Biology</article-title>.&#x0201d; <source>Seminars in Oncology</source>
+<volume>44</volume>, no. <issue>4</issue>: <fpage>239</fpage>&#x02013;<lpage>253</lpage>. <pub-id pub-id-type="doi">10.1053/j.seminoncol.2017.10.013</pub-id>.<pub-id pub-id-type="pmid">29526252</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0004"><mixed-citation publication-type="journal" id="acel70141-cit-0004">
+<string-name>
+<surname>Amor</surname>, <given-names>C.</given-names>
+</string-name>, <string-name>
+<given-names>I.</given-names>
+<surname>Fernandez&#x02010;Maestre</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Chowdhury</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Prophylactic and Long&#x02010;Lasting Efficacy of Senolytic CAR T Cells Against Age&#x02010;Related Metabolic Dysfunction</article-title>.&#x0201d; <source>Nature Aging</source>
+<volume>4</volume>, no. <issue>3</issue>: <fpage>336</fpage>&#x02013;<lpage>349</lpage>. <pub-id pub-id-type="doi">10.1038/s43587-023-00560-5</pub-id>.<pub-id pub-id-type="pmid">38267706</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0005"><mixed-citation publication-type="journal" id="acel70141-cit-0005">
+<string-name>
+<surname>Amor</surname>, <given-names>C.</given-names>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Feucht</surname>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Leibold</surname>
+</string-name>, et&#x000a0;al. <year>2020</year>. &#x0201c;<article-title>Senolytic CAR T Cells Reverse Senescence&#x02010;Associated Pathologies</article-title>.&#x0201d; <source>Nature</source>
+<volume>583</volume>, no. <issue>7814</issue>: <fpage>127</fpage>&#x02013;<lpage>132</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-020-2403-9</pub-id>.<pub-id pub-id-type="pmid">32555459</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0070"><mixed-citation publication-type="journal" id="acel70141-cit-0070">
+<string-name>
+<surname>Andrejewski</surname>, <given-names>N.</given-names>
+</string-name>, <string-name>
+<given-names>E. L.</given-names>
+<surname>Punnonen</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Guhde</surname>
+</string-name>, et&#x000a0;al. <year>1999</year>. &#x0201c;<article-title>Normal Lysosomal Morphology and Function in LAMP&#x02010;1&#x02010;Deficient Mice</article-title>.&#x0201d; <source>Journal of Biological Chemistry</source>
+<volume>274</volume>, no. <issue>18</issue>: <fpage>12692</fpage>&#x02013;<lpage>12701</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.274.18.12692</pub-id>.<pub-id pub-id-type="pmid">10212251</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0006"><mixed-citation publication-type="journal" id="acel70141-cit-0006">
+<string-name>
+<surname>Arora</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>P. J.</given-names>
+<surname>Thompson</surname>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Invariant Natural Killer T Cells Coordinate Removal of Senescent Cells</article-title>.&#x0201d; <source>Med</source>
+<volume>2</volume>, no. <issue>8</issue>: <fpage>938</fpage>&#x02013;<lpage>950</lpage>. <pub-id pub-id-type="doi">10.1016/j.medj.2021.04.014</pub-id>.<pub-id pub-id-type="pmid">34617070</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0007"><mixed-citation publication-type="miscellaneous" id="acel70141-cit-0007">
+<string-name>
+<surname>Barkovskaya</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>K.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Shankar</surname>
+</string-name>, et&#x000a0;al. <year>2025</year>. <article-title>&#x0201c;Inhibition of PIKfyve Kinase Induces Senescent Cell Death by Suppressing Lysosomal Exocytosis and Leads to Improved Outcomes in a Mouse Model of Idiopathic Pulmonary Fibrosis.&#x0201d; bioRxiv, 2025.2003.2019.644224</article-title>. <pub-id pub-id-type="doi">10.1101/2025.03.19.644224</pub-id>.</mixed-citation></ref><ref id="acel70141-bib-0008"><mixed-citation publication-type="journal" id="acel70141-cit-0008">
+<string-name>
+<surname>Biran</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Zada</surname>
+</string-name>, <string-name>
+<given-names>P.</given-names>
+<surname>Abou Karam</surname>
+</string-name>, et&#x000a0;al. <year>2017</year>. &#x0201c;<article-title>Quantitative Identification of Senescent Cells in Aging and Disease</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>16</volume>, no. <issue>4</issue>: <fpage>661</fpage>&#x02013;<lpage>671</lpage>. <pub-id pub-id-type="doi">10.1111/acel.12592</pub-id>.<pub-id pub-id-type="pmid">28455874</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0009"><mixed-citation publication-type="journal" id="acel70141-cit-0009">
+<string-name>
+<surname>Boominathan</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Vanhoozer</surname>
+</string-name>, <string-name>
+<given-names>N.</given-names>
+<surname>Basisty</surname>
+</string-name>, et&#x000a0;al. <year>2016</year>. &#x0201c;<article-title>Stable Nuclear Expression of ATP8 and ATP6 Genes Rescues a mtDNA Complex V Null Mutant</article-title>.&#x0201d; <source>Nucleic Acids Research</source>
+<volume>44</volume>, no. <issue>19</issue>: <fpage>9342</fpage>&#x02013;<lpage>9357</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkw756</pub-id>.<pub-id pub-id-type="pmid">27596602</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0010"><mixed-citation publication-type="journal" id="acel70141-cit-0010">
+<string-name>
+<surname>Burton</surname>, <given-names>D. G. A.</given-names>
+</string-name>, and <string-name>
+<given-names>A.</given-names>
+<surname>Stolzing</surname>
+</string-name>. <year>2018</year>. &#x0201c;<article-title>Cellular Senescence: Immunosurveillance and Future Immunotherapy</article-title>.&#x0201d; <source>Ageing Research Reviews</source>
+<volume>43</volume>: <fpage>17</fpage>&#x02013;<lpage>25</lpage>. <pub-id pub-id-type="doi">10.1016/j.arr.2018.02.001</pub-id>.<pub-id pub-id-type="pmid">29427795</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0011"><mixed-citation publication-type="journal" id="acel70141-cit-0011">
+<string-name>
+<surname>Chang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Shao</surname>
+</string-name>, et&#x000a0;al. <year>2016</year>. &#x0201c;<article-title>Clearance of Senescent Cells by ABT263 Rejuvenates Aged Hematopoietic Stem Cells in Mice</article-title>.&#x0201d; <source>Nature Medicine</source>
+<volume>22</volume>, no. <issue>1</issue>: <fpage>78</fpage>&#x02013;<lpage>83</lpage>. <pub-id pub-id-type="doi">10.1038/nm.4010</pub-id>.</mixed-citation></ref><ref id="acel70141-bib-0012"><mixed-citation publication-type="journal" id="acel70141-cit-0012">
+<string-name>
+<surname>Chohan</surname>, <given-names>K. L.</given-names>
+</string-name>, <string-name>
+<given-names>E. L.</given-names>
+<surname>Siegler</surname>
+</string-name>, and <string-name>
+<given-names>S. S.</given-names>
+<surname>Kenderian</surname>
+</string-name>. <year>2023</year>. &#x0201c;<article-title>CAR&#x02010;T Cell Therapy: The Efficacy and Toxicity Balance</article-title>.&#x0201d; <source>Current Hematologic Malignancy Reports</source>
+<volume>18</volume>, no. <issue>2</issue>: <fpage>9</fpage>&#x02013;<lpage>18</lpage>. <pub-id pub-id-type="doi">10.1007/s11899-023-00687-7</pub-id>.<pub-id pub-id-type="pmid">36763238</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0013"><mixed-citation publication-type="journal" id="acel70141-cit-0013">
+<string-name>
+<surname>Cohn</surname>, <given-names>R. L.</given-names>
+</string-name>, <string-name>
+<given-names>N. S.</given-names>
+<surname>Gasek</surname>
+</string-name>, <string-name>
+<given-names>G. A.</given-names>
+<surname>Kuchel</surname>
+</string-name>, and <string-name>
+<given-names>M.</given-names>
+<surname>Xu</surname>
+</string-name>. <year>2023</year>. &#x0201c;<article-title>The Heterogeneity of Cellular Senescence: Insights at the Single&#x02010;Cell Level</article-title>.&#x0201d; <source>Trends in Cell Biology</source>
+<volume>33</volume>, no. <issue>1</issue>: <fpage>9</fpage>&#x02013;<lpage>17</lpage>. <pub-id pub-id-type="doi">10.1016/j.tcb.2022.04.011</pub-id>.<pub-id pub-id-type="pmid">35599179</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0014"><mixed-citation publication-type="journal" id="acel70141-cit-0014">
+<string-name>
+<surname>Cohnen</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>S. C.</given-names>
+<surname>Chiang</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Stojanovic</surname>
+</string-name>, et&#x000a0;al. <year>2013</year>. &#x0201c;<article-title>Surface CD107a/LAMP&#x02010;1 Protects Natural Killer Cells From Degranulation&#x02010;Associated Damage</article-title>.&#x0201d; <source>Blood</source>
+<volume>122</volume>, no. <issue>8</issue>: <fpage>1411</fpage>&#x02013;<lpage>1418</lpage>. <pub-id pub-id-type="doi">10.1182/blood-2012-07-441832</pub-id>.<pub-id pub-id-type="pmid">23847195</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0015"><mixed-citation publication-type="journal" id="acel70141-cit-0015">
+<string-name>
+<surname>Corrotte</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Castro&#x02010;Gomes</surname>
+</string-name>, <string-name>
+<given-names>A. B.</given-names>
+<surname>Koushik</surname>
+</string-name>, and <string-name>
+<given-names>N. W.</given-names>
+<surname>Andrews</surname>
+</string-name>. <year>2015</year>. &#x0201c;<article-title>Approaches for Plasma Membrane Wounding and Assessment of Lysosome&#x02010;Mediated Repair Responses</article-title>.&#x0201d; <source>Methods in Cell Biology</source>
+<volume>126</volume>: <fpage>139</fpage>&#x02013;<lpage>158</lpage>. <pub-id pub-id-type="doi">10.1016/bs.mcb.2014.11.009</pub-id>.<pub-id pub-id-type="pmid">25665445</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0016"><mixed-citation publication-type="journal" id="acel70141-cit-0016">
+<string-name>
+<surname>Curnock</surname>, <given-names>R.</given-names>
+</string-name>, <string-name>
+<given-names>K.</given-names>
+<surname>Yalci</surname>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Palmfeldt</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Jaattela</surname>
+</string-name>, <string-name>
+<given-names>B.</given-names>
+<surname>Liu</surname>
+</string-name>, and <string-name>
+<given-names>B.</given-names>
+<surname>Carroll</surname>
+</string-name>. <year>2023</year>. &#x0201c;<article-title>TFEB&#x02010;Dependent Lysosome Biogenesis Is Required for Senescence</article-title>.&#x0201d; <source>EMBO Journal</source>
+<volume>42</volume>, no. <issue>9</issue>: <elocation-id>e111241</elocation-id>. <pub-id pub-id-type="doi">10.15252/embj.2022111241</pub-id>.<pub-id pub-id-type="pmid">36970883</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0017"><mixed-citation publication-type="journal" id="acel70141-cit-0017">
+<string-name>
+<surname>Deng</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Kumar</surname>
+</string-name>, <string-name>
+<given-names>K.</given-names>
+<surname>Xie</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Targeting Senescent Cells With NKG2D&#x02010;CAR T Cells</article-title>.&#x0201d; <source>Cell Death Discovery</source>
+<volume>10</volume>, no. <issue>1</issue>: <elocation-id>217</elocation-id>. <pub-id pub-id-type="doi">10.1038/s41420-024-01976-7</pub-id>.<pub-id pub-id-type="pmid">38704364</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0018"><mixed-citation publication-type="journal" id="acel70141-cit-0018">
+<string-name>
+<surname>Dimri</surname>, <given-names>G. P.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Basile</surname>
+</string-name>, et&#x000a0;al. <year>1995</year>. &#x0201c;<article-title>A Biomarker That Identifies Senescent Human Cells in Culture and in Aging Skin In&#x000a0;Vivo</article-title>.&#x0201d; <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>92</volume>, no. <issue>20</issue>: <fpage>9363</fpage>&#x02013;<lpage>9367</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.92.20.9363</pub-id>.<pub-id pub-id-type="pmid">7568133</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0019"><mixed-citation publication-type="journal" id="acel70141-cit-0019">
+<string-name>
+<surname>Dixit</surname>, <given-names>B.</given-names>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Vanhoozer</surname>
+</string-name>, <string-name>
+<given-names>N. A.</given-names>
+<surname>Anti</surname>
+</string-name>, <string-name>
+<given-names>M. S.</given-names>
+<surname>O'Connor</surname>
+</string-name>, and <string-name>
+<given-names>A.</given-names>
+<surname>Boominathan</surname>
+</string-name>. <year>2021</year>. &#x0201c;<article-title>Rapid Enrichment of Mitochondria From Mammalian Cell Cultures Using Digitonin</article-title>.&#x0201d; <source>MethodsX</source>
+<volume>8</volume>: <elocation-id>101197</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.mex.2020.101197</pub-id>.<pub-id pub-id-type="pmid">34434723</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0020"><mixed-citation publication-type="journal" id="acel70141-cit-0020">
+<string-name>
+<surname>Eskelinen</surname>, <given-names>E. L.</given-names>
+</string-name>
+<year>2006</year>. &#x0201c;<article-title>Roles of LAMP&#x02010;1 and LAMP&#x02010;2 in Lysosome Biogenesis and Autophagy</article-title>.&#x0201d; <source>Molecular Aspects of Medicine</source>
+<volume>27</volume>, no. <issue>5&#x02013;6</issue>: <fpage>495</fpage>&#x02013;<lpage>502</lpage>. <pub-id pub-id-type="doi">10.1016/j.mam.2006.08.005</pub-id>.<pub-id pub-id-type="pmid">16973206</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0021"><mixed-citation publication-type="journal" id="acel70141-cit-0021">
+<string-name>
+<surname>Georget</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Defois</surname>
+</string-name>, <string-name>
+<given-names>R.</given-names>
+<surname>Guiho</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Development of a DNA Damage&#x02010;Induced Senescence Model in Osteoarthritic Chondrocytes</article-title>.&#x0201d; <source>Aging (Albany NY)</source>
+<volume>15</volume>, no. <issue>17</issue>: <fpage>8576</fpage>&#x02013;<lpage>8593</lpage>. <pub-id pub-id-type="doi">10.18632/aging.204881</pub-id>.<pub-id pub-id-type="pmid">37659108</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0022"><mixed-citation publication-type="journal" id="acel70141-cit-0022">
+<string-name>
+<surname>Gimenez</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>P.</given-names>
+<surname>Duch</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Puig</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Gabasa</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Xaubet</surname>
+</string-name>, and <string-name>
+<given-names>J.</given-names>
+<surname>Alcaraz</surname>
+</string-name>. <year>2017</year>. &#x0201c;<article-title>Dysregulated Collagen Homeostasis by Matrix Stiffening and TGF&#x02010;&#x003b2;1 in Fibroblasts From Idiopathic Pulmonary Fibrosis Patients: Role of FAK/Akt</article-title>.&#x0201d; <source>International Journal of Molecular Sciences</source>
+<volume>18</volume>, no. <issue>11</issue>: <elocation-id>2431</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijms18112431</pub-id>.<pub-id pub-id-type="pmid">29144435</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0023"><mixed-citation publication-type="journal" id="acel70141-cit-0023">
+<string-name>
+<surname>Harrison</surname>, <given-names>D. E.</given-names>
+</string-name>, <string-name>
+<given-names>R.</given-names>
+<surname>Strong</surname>
+</string-name>, <string-name>
+<given-names>P.</given-names>
+<surname>Reifsnyder</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Astaxanthin and Meclizine Extend Lifespan in UM&#x02010;HET3 Male Mice; Fisetin, SG1002 (Hydrogen Sulfide Donor), Dimethyl Fumarate, Mycophenolic Acid, and 4&#x02010;Phenylbutyrate Do Not Significantly Affect Lifespan in Either Sex at the Doses and Schedules Used</article-title>.&#x0201d; <source>Geroscience</source>
+<volume>46</volume>, no. <issue>1</issue>: <fpage>795</fpage>&#x02013;<lpage>816</lpage>. <pub-id pub-id-type="doi">10.1007/s11357-023-01011-0</pub-id>.<pub-id pub-id-type="pmid">38041783</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0024"><mixed-citation publication-type="journal" id="acel70141-cit-0024">
+<string-name>
+<surname>Hayflick</surname>, <given-names>L.</given-names>
+</string-name>, and <string-name>
+<given-names>P. S.</given-names>
+<surname>Moorhead</surname>
+</string-name>. <year>1961</year>. &#x0201c;<article-title>The Serial Cultivation of Human Diploid Cell Strains</article-title>.&#x0201d; <source>Experimental Cell Research</source>
+<volume>25</volume>: <fpage>585</fpage>&#x02013;<lpage>621</lpage>. <pub-id pub-id-type="doi">10.1016/0014-4827(61)90192-6</pub-id>.<pub-id pub-id-type="pmid">13905658</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0026"><mixed-citation publication-type="journal" id="acel70141-cit-0026">
+<string-name>
+<surname>Hernandez&#x02010;Segura</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Nehme</surname>
+</string-name>, and <string-name>
+<given-names>M.</given-names>
+<surname>Demaria</surname>
+</string-name>. <year>2018</year>. &#x0201c;<article-title>Hallmarks of Cellular Senescence</article-title>.&#x0201d; <source>Trends in Cell Biology</source>
+<volume>28</volume>, no. <issue>6</issue>: <fpage>436</fpage>&#x02013;<lpage>453</lpage>. <pub-id pub-id-type="doi">10.1016/j.tcb.2018.02.001</pub-id>.<pub-id pub-id-type="pmid">29477613</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0025"><mixed-citation publication-type="journal" id="acel70141-cit-0025">
+<string-name>
+<surname>Hernandez&#x02010;Segura</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>T. V.</given-names>
+<surname>de Jong</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Melov</surname>
+</string-name>, <string-name>
+<given-names>V.</given-names>
+<surname>Guryev</surname>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Campisi</surname>
+</string-name>, and <string-name>
+<given-names>M.</given-names>
+<surname>Demaria</surname>
+</string-name>. <year>2017</year>. &#x0201c;<article-title>Unmasking Transcriptional Heterogeneity in Senescent Cells</article-title>.&#x0201d; <source>Current Biology</source>
+<volume>27</volume>, no. <issue>17</issue>: <fpage>2652</fpage>&#x02013;<lpage>2660.e4</lpage>. <pub-id pub-id-type="doi">10.1016/j.cub.2017.07.033</pub-id>.<pub-id pub-id-type="pmid">28844647</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0027"><mixed-citation publication-type="journal" id="acel70141-cit-0027">
+<string-name>
+<surname>Hunziker</surname>, <given-names>W.</given-names>
+</string-name>, and <string-name>
+<given-names>H. J.</given-names>
+<surname>Geuze</surname>
+</string-name>. <year>1996</year>. &#x0201c;<article-title>Intracellular Trafficking of Lysosomal Membrane Proteins</article-title>.&#x0201d; <source>BioEssays</source>
+<volume>18</volume>, no. <issue>5</issue>: <fpage>379</fpage>&#x02013;<lpage>389</lpage>. <pub-id pub-id-type="doi">10.1002/bies.950180508</pub-id>.<pub-id pub-id-type="pmid">8639161</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0028"><mixed-citation publication-type="journal" id="acel70141-cit-0028">
+<string-name>
+<surname>Idone</surname>, <given-names>V.</given-names>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Tam</surname>
+</string-name>, <string-name>
+<given-names>J. W.</given-names>
+<surname>Goss</surname>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Toomre</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Pypaert</surname>
+</string-name>, and <string-name>
+<given-names>N. W.</given-names>
+<surname>Andrews</surname>
+</string-name>. <year>2008</year>. &#x0201c;<article-title>Repair of Injured Plasma Membrane by Rapid Ca<sup>2+</sup>&#x02212;Dependent Endocytosis</article-title>.&#x0201d; <source>Journal of Cell Biology</source>
+<volume>180</volume>, no. <issue>5</issue>: <fpage>905</fpage>&#x02013;<lpage>914</lpage>. <pub-id pub-id-type="doi">10.1083/jcb.200708010</pub-id>.<pub-id pub-id-type="pmid">18316410</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0029"><mixed-citation publication-type="journal" id="acel70141-cit-0029">
+<string-name>
+<surname>Juarez</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name>
+<given-names>A. L.</given-names>
+<surname>Chan</surname>
+</string-name>, <string-name>
+<given-names>A. G.</given-names>
+<surname>Norris</surname>
+</string-name>, <string-name>
+<given-names>B. M.</given-names>
+<surname>Morrissey</surname>
+</string-name>, and <string-name>
+<given-names>T. E.</given-names>
+<surname>Albertson</surname>
+</string-name>. <year>2015</year>. &#x0201c;<article-title>Acute Exacerbation of Idiopathic Pulmonary Fibrosis&#x02010;A Review of Current and Novel Pharmacotherapies</article-title>.&#x0201d; <source>Journal of Thoracic Disease</source>
+<volume>7</volume>, no. <issue>3</issue>: <fpage>499</fpage>&#x02013;<lpage>519</lpage>. <pub-id pub-id-type="doi">10.3978/j.issn.2072-1439.2015.01.17</pub-id>.<pub-id pub-id-type="pmid">25922733</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0030"><mixed-citation publication-type="journal" id="acel70141-cit-0030">
+<string-name>
+<surname>Kale</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Sharma</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Stolzing</surname>
+</string-name>, <string-name>
+<given-names>P. Y.</given-names>
+<surname>Desprez</surname>
+</string-name>, and <string-name>
+<given-names>J.</given-names>
+<surname>Campisi</surname>
+</string-name>. <year>2020</year>. &#x0201c;<article-title>Role of Immune Cells in the Removal of Deleterious Senescent Cells</article-title>.&#x0201d; <source>Immunity &#x00026; Ageing</source>
+<volume>17</volume>: <fpage>16</fpage>. <pub-id pub-id-type="doi">10.1186/s12979-020-00187-9</pub-id>.<pub-id pub-id-type="pmid">32518575</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0031"><mixed-citation publication-type="journal" id="acel70141-cit-0031">
+<string-name>
+<surname>Kang</surname>, <given-names>H. T.</given-names>
+</string-name>, <string-name>
+<given-names>J. T.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name>
+<given-names>K.</given-names>
+<surname>Choi</surname>
+</string-name>, et&#x000a0;al. <year>2017</year>. &#x0201c;<article-title>Chemical Screening Identifies ATM as a Target for Alleviating Senescence</article-title>.&#x0201d; <source>Nature Chemical Biology</source>
+<volume>13</volume>, no. <issue>6</issue>: <fpage>616</fpage>&#x02013;<lpage>623</lpage>. <pub-id pub-id-type="doi">10.1038/nchembio.2342</pub-id>.<pub-id pub-id-type="pmid">28346404</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0032"><mixed-citation publication-type="journal" id="acel70141-cit-0032">
+<string-name>
+<surname>Ke</surname>, <given-names>N.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Xu</surname>
+</string-name>, and <string-name>
+<given-names>Y. A.</given-names>
+<surname>Abassi</surname>
+</string-name>. <year>2011</year>. &#x0201c;<article-title>The xCELLigence System for Real&#x02010;Time and Label&#x02010;Free Monitoring of Cell Viability</article-title>.&#x0201d; <source>Methods in Molecular Biology</source>
+<volume>740</volume>: <fpage>33</fpage>&#x02013;<lpage>43</lpage>. <pub-id pub-id-type="doi">10.1007/978-1-61779-108-6_6</pub-id>.<pub-id pub-id-type="pmid">21468966</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0033"><mixed-citation publication-type="journal" id="acel70141-cit-0033">
+<string-name>
+<surname>Kim</surname>, <given-names>K. M.</given-names>
+</string-name>, <string-name>
+<given-names>J. H.</given-names>
+<surname>Noh</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Bodogai</surname>
+</string-name>, et&#x000a0;al. <year>2017</year>. &#x0201c;<article-title>Identification of Senescent Cell Surface Targetable Protein DPP4</article-title>.&#x0201d; <source>Genes &#x00026; Development</source>
+<volume>31</volume>, no. <issue>15</issue>: <fpage>1529</fpage>&#x02013;<lpage>1534</lpage>. <pub-id pub-id-type="doi">10.1101/gad.302570.117</pub-id>.<pub-id pub-id-type="pmid">28877934</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0034"><mixed-citation publication-type="journal" id="acel70141-cit-0034">
+<string-name>
+<surname>Kirkland</surname>, <given-names>J. L.</given-names>
+</string-name>, and <string-name>
+<given-names>T.</given-names>
+<surname>Tchkonia</surname>
+</string-name>. <year>2017</year>. &#x0201c;<article-title>Cellular Senescence: A Translational Perspective</article-title>.&#x0201d; <source>eBioMedicine</source>
+<volume>21</volume>: <fpage>21</fpage>&#x02013;<lpage>28</lpage>. <pub-id pub-id-type="doi">10.1016/j.ebiom.2017.04.013</pub-id>.<pub-id pub-id-type="pmid">28416161</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0035"><mixed-citation publication-type="journal" id="acel70141-cit-0035">
+<string-name>
+<surname>Krzewski</surname>, <given-names>K.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Gil&#x02010;Krzewska</surname>
+</string-name>, <string-name>
+<given-names>V.</given-names>
+<surname>Nguyen</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Peruzzi</surname>
+</string-name>, and <string-name>
+<given-names>J. E.</given-names>
+<surname>Coligan</surname>
+</string-name>. <year>2013</year>. &#x0201c;<article-title>LAMP1/CD107a Is Required for Efficient Perforin Delivery to Lytic Granules and NK&#x02010;Cell Cytotoxicity</article-title>.&#x0201d; <source>Blood</source>
+<volume>121</volume>, no. <issue>23</issue>: <fpage>4672</fpage>&#x02013;<lpage>4683</lpage>. <pub-id pub-id-type="doi">10.1182/blood-2012-08-453738</pub-id>.<pub-id pub-id-type="pmid">23632890</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0036"><mixed-citation publication-type="journal" id="acel70141-cit-0036">
+<string-name>
+<surname>Lai</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>I.</given-names>
+<surname>Ramirez&#x02010;Pardo</surname>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Isern</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Multimodal Cell Atlas of the Ageing Human Skeletal Muscle</article-title>.&#x0201d; <source>Nature</source>
+<volume>629</volume>, no. <issue>8010</issue>: <fpage>154</fpage>&#x02013;<lpage>164</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-024-07348-6</pub-id>.<pub-id pub-id-type="pmid">38649488</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0037"><mixed-citation publication-type="journal" id="acel70141-cit-0037">
+<string-name>
+<surname>Marin</surname>, <given-names>I.</given-names>
+</string-name>, <string-name>
+<given-names>O.</given-names>
+<surname>Boix</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Garcia&#x02010;Garijo</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Cellular Senescence Is Immunogenic and Promotes Antitumor Immunity</article-title>.&#x0201d; <source>Cancer Discovery</source>
+<volume>13</volume>, no. <issue>2</issue>: <fpage>410</fpage>&#x02013;<lpage>431</lpage>. <pub-id pub-id-type="doi">10.1158/2159-8290.CD-22-0523</pub-id>.<pub-id pub-id-type="pmid">36302218</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0038"><mixed-citation publication-type="journal" id="acel70141-cit-0038">
+<string-name>
+<surname>Miller</surname>, <given-names>H. E.</given-names>
+</string-name>, and <string-name>
+<given-names>A. J. R.</given-names>
+<surname>Bishop</surname>
+</string-name>. <year>2021</year>. &#x0201c;<article-title>Correlation AnalyzeR: Functional Predictions From Gene Co&#x02010;Expression Correlations</article-title>.&#x0201d; <source>BMC Bioinformatics</source>
+<volume>22</volume>, no. <issue>1</issue>: <fpage>206</fpage>. <pub-id pub-id-type="doi">10.1186/s12859-021-04130-7</pub-id>.<pub-id pub-id-type="pmid">33879054</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0039"><mixed-citation publication-type="journal" id="acel70141-cit-0039">
+<string-name>
+<surname>Mohammed</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name>
+<given-names>H. F. S.</given-names>
+<surname>Al&#x02010;Saedi</surname>
+</string-name>, <string-name>
+<given-names>A. Q.</given-names>
+<surname>Mohammed</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Mechanisms of Bleomycin&#x02010;Induced Lung Fibrosis: A Review of Therapeutic Targets and Approaches</article-title>.&#x0201d; <source>Cell Biochemistry and Biophysics</source>
+<volume>82</volume>, no. <issue>3</issue>: <fpage>1845</fpage>&#x02013;<lpage>1870</lpage>. <pub-id pub-id-type="doi">10.1007/s12013-024-01384-9</pub-id>.<pub-id pub-id-type="pmid">38955925</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0040"><mixed-citation publication-type="journal" id="acel70141-cit-0040">
+<string-name>
+<surname>Munoz&#x02010;Espin</surname>, <given-names>D.</given-names>
+</string-name>, and <string-name>
+<given-names>M.</given-names>
+<surname>Serrano</surname>
+</string-name>. <year>2014</year>. &#x0201c;<article-title>Cellular Senescence: From Physiology to Pathology</article-title>.&#x0201d; <source>Nature Reviews. Molecular Cell Biology</source>
+<volume>15</volume>, no. <issue>7</issue>: <fpage>482</fpage>&#x02013;<lpage>496</lpage>. <pub-id pub-id-type="doi">10.1038/nrm3823</pub-id>.<pub-id pub-id-type="pmid">24954210</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0041"><mixed-citation publication-type="journal" id="acel70141-cit-0041">
+<string-name>
+<surname>Nambiar</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Kellogg</surname>
+<suffix>3rd</suffix>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Justice</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Senolytics Dasatinib and Quercetin in Idiopathic Pulmonary Fibrosis: Results of a Phase I, Single&#x02010;Blind, Single&#x02010;Center, Randomized, Placebo&#x02010;Controlled Pilot Trial on Feasibility and Tolerability</article-title>.&#x0201d; <source>eBioMedicine</source>
+<volume>90</volume>: <elocation-id>104481</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.ebiom.2023.104481</pub-id>.<pub-id pub-id-type="pmid">36857968</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0042"><mixed-citation publication-type="journal" id="acel70141-cit-0042">
+<string-name>
+<surname>Ogrodnik</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Carlos Acosta</surname>
+</string-name>, <string-name>
+<given-names>P. D.</given-names>
+<surname>Adams</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Guidelines for Minimal Information on Cellular Senescence Experimentation In&#x000a0;Vivo</article-title>.&#x0201d; <source>Cell</source>
+<volume>187</volume>, no. <issue>16</issue>: <fpage>4150</fpage>&#x02013;<lpage>4175</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2024.05.059</pub-id>.<pub-id pub-id-type="pmid">39121846</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0043"><mixed-citation publication-type="journal" id="acel70141-cit-0043">
+<string-name>
+<surname>Ogrodnik</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Miwa</surname>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Tchkonia</surname>
+</string-name>, et&#x000a0;al. <year>2017</year>. &#x0201c;<article-title>Cellular Senescence Drives Age&#x02010;Dependent Hepatic Steatosis</article-title>.&#x0201d; <source>Nature Communications</source>
+<volume>8</volume>: <elocation-id>15691</elocation-id>. <pub-id pub-id-type="doi">10.1038/ncomms15691</pub-id>.</mixed-citation></ref><ref id="acel70141-bib-0044"><mixed-citation publication-type="journal" id="acel70141-cit-0044">
+<string-name>
+<surname>Parimon</surname>, <given-names>T.</given-names>
+</string-name>, <string-name>
+<given-names>M. S.</given-names>
+<surname>Hohmann</surname>
+</string-name>, and <string-name>
+<given-names>C.</given-names>
+<surname>Yao</surname>
+</string-name>. <year>2021</year>. &#x0201c;<article-title>Cellular Senescence: Pathogenic Mechanisms in Lung Fibrosis</article-title>.&#x0201d; <source>International Journal of Molecular Sciences</source>
+<volume>22</volume>, no. <issue>12</issue>: <elocation-id>6214</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijms22126214</pub-id>.<pub-id pub-id-type="pmid">34207528</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0045"><mixed-citation publication-type="journal" id="acel70141-cit-0045">
+<string-name>
+<surname>Pereira</surname>, <given-names>B. I.</given-names>
+</string-name>, <string-name>
+<given-names>O. P.</given-names>
+<surname>Devine</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Vukmanovic&#x02010;Stejic</surname>
+</string-name>, et&#x000a0;al. <year>2019</year>. &#x0201c;<article-title>Senescent Cells Evade Immune Clearance via HLA&#x02010;E&#x02010;Mediated NK and CD8(+) T Cell Inhibition</article-title>.&#x0201d; <source>Nature Communications</source>
+<volume>10</volume>, no. <issue>1</issue>: <fpage>2387</fpage>. <pub-id pub-id-type="doi">10.1038/s41467-019-10335-5</pub-id>.</mixed-citation></ref><ref id="acel70141-bib-0046"><mixed-citation publication-type="journal" id="acel70141-cit-0046">
+<string-name>
+<surname>Poblocka</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>A. L.</given-names>
+<surname>Bassey</surname>
+</string-name>, <string-name>
+<given-names>V. M.</given-names>
+<surname>Smith</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Targeted Clearance of Senescent Cells Using an Antibody&#x02010;Drug Conjugate Against a Specific Membrane Marker</article-title>.&#x0201d; <source>Scientific Reports</source>
+<volume>11</volume>, no. <issue>1</issue>: <fpage>20358</fpage>. <pub-id pub-id-type="doi">10.1038/s41598-021-99852-2</pub-id>.<pub-id pub-id-type="pmid">34645909</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0047"><mixed-citation publication-type="journal" id="acel70141-cit-0047">
+<string-name>
+<surname>Reddy</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>E. V.</given-names>
+<surname>Caler</surname>
+</string-name>, and <string-name>
+<given-names>N. W.</given-names>
+<surname>Andrews</surname>
+</string-name>. <year>2001</year>. &#x0201c;<article-title>Plasma Membrane Repair Is Mediated by Ca(2+)&#x02010;Regulated Exocytosis of Lysosomes</article-title>.&#x0201d; <source>Cell</source>
+<volume>106</volume>, no. <issue>2</issue>: <fpage>157</fpage>&#x02013;<lpage>169</lpage>. <pub-id pub-id-type="doi">10.1016/s0092-8674(01)00421-4</pub-id>.<pub-id pub-id-type="pmid">11511344</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0048"><mixed-citation publication-type="journal" id="acel70141-cit-0048">
+<string-name>
+<surname>Rohrer</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Schweizer</surname>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Russell</surname>
+</string-name>, and <string-name>
+<given-names>S.</given-names>
+<surname>Kornfeld</surname>
+</string-name>. <year>1996</year>. &#x0201c;<article-title>The Targeting of Lamp1 to Lysosomes Is Dependent on the Spacing of Its Cytoplasmic Tail Tyrosine Sorting Motif Relative to the Membrane</article-title>.&#x0201d; <source>Journal of Cell Biology</source>
+<volume>132</volume>, no. <issue>4</issue>: <fpage>565</fpage>&#x02013;<lpage>576</lpage>. <pub-id pub-id-type="doi">10.1083/jcb.132.4.565</pub-id>.<pub-id pub-id-type="pmid">8647888</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0049"><mixed-citation publication-type="journal" id="acel70141-cit-0049">
+<string-name>
+<surname>Rossi</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name>
+<given-names>K.</given-names>
+<surname>Abdelmohsen</surname>
+</string-name>. <year>2021</year>. &#x0201c;<article-title>The Emergence of Senescent Surface Biomarkers as Senotherapeutic Targets</article-title>.&#x0201d; <source>Cells</source>
+<volume>10</volume>, no. <issue>7</issue>: <elocation-id>1740</elocation-id>. <pub-id pub-id-type="doi">10.3390/cells10071740</pub-id>.<pub-id pub-id-type="pmid">34359910</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0050"><mixed-citation publication-type="journal" id="acel70141-cit-0050">
+<string-name>
+<surname>Rovira</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>R.</given-names>
+<surname>Sereda</surname>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Pladevall&#x02010;Morera</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>The Lysosomal Proteome of Senescent Cells Contributes to the Senescence Secretome</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>21</volume>, no. <issue>10</issue>: <elocation-id>e13707</elocation-id>. <pub-id pub-id-type="doi">10.1111/acel.13707</pub-id>.<pub-id pub-id-type="pmid">36087066</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0051"><mixed-citation publication-type="journal" id="acel70141-cit-0051">
+<string-name>
+<surname>Sagiv</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>D. G.</given-names>
+<surname>Burton</surname>
+</string-name>, <string-name>
+<given-names>Z.</given-names>
+<surname>Moshayev</surname>
+</string-name>, et&#x000a0;al. <year>2016</year>. &#x0201c;<article-title>NKG2D Ligands Mediate Immunosurveillance of Senescent Cells</article-title>.&#x0201d; <source>Aging (Albany NY)</source>
+<volume>8</volume>, no. <issue>2</issue>: <fpage>328</fpage>&#x02013;<lpage>344</lpage>. <pub-id pub-id-type="doi">10.18632/aging.100897</pub-id>.<pub-id pub-id-type="pmid">26878797</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0052"><mixed-citation publication-type="journal" id="acel70141-cit-0052">
+<string-name>
+<surname>Sarafian</surname>, <given-names>V.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Jadot</surname>
+</string-name>, <string-name>
+<given-names>J. M.</given-names>
+<surname>Foidart</surname>
+</string-name>, et&#x000a0;al. <year>1998</year>. &#x0201c;<article-title>Expression of Lamp&#x02010;1 and Lamp&#x02010;2 and Their Interactions With Galectin&#x02010;3 in Human Tumor Cells</article-title>.&#x0201d; <source>International Journal of Cancer</source>
+<volume>75</volume>, no. <issue>1</issue>: <fpage>105</fpage>&#x02013;<lpage>111</lpage>. <pub-id pub-id-type="doi">10.1002/(sici)1097-0215(19980105)75:1&#x0003c;105::aid-ijc16&#x0003e;3.0.co;2-f</pub-id>.<pub-id pub-id-type="pmid">9426697</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0053"><mixed-citation publication-type="journal" id="acel70141-cit-0053">
+<string-name>
+<surname>Saul</surname>, <given-names>D.</given-names>
+</string-name>, <string-name>
+<given-names>R. L.</given-names>
+<surname>Kosinsky</surname>
+</string-name>, <string-name>
+<given-names>E. J.</given-names>
+<surname>Atkinson</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>A New Gene Set Identifies Senescent Cells and Predicts Senescence&#x02010;Associated Pathways Across Tissues</article-title>.&#x0201d; <source>Nature Communications</source>
+<volume>13</volume>, no. <issue>1</issue>: <fpage>4827</fpage>. <pub-id pub-id-type="doi">10.1038/s41467-022-32552-1</pub-id>.</mixed-citation></ref><ref id="acel70141-bib-0054"><mixed-citation publication-type="journal" id="acel70141-cit-0054">
+<string-name>
+<surname>Schafer</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name>
+<given-names>T. A.</given-names>
+<surname>White</surname>
+</string-name>, <string-name>
+<given-names>K.</given-names>
+<surname>Iijima</surname>
+</string-name>, et&#x000a0;al. <year>2017</year>. &#x0201c;<article-title>Cellular Senescence Mediates Fibrotic Pulmonary Disease</article-title>.&#x0201d; <source>Nature Communications</source>
+<volume>8</volume>: <elocation-id>14532</elocation-id>. <pub-id pub-id-type="doi">10.1038/ncomms14532</pub-id>.</mixed-citation></ref><ref id="acel70141-bib-0055"><mixed-citation publication-type="journal" id="acel70141-cit-0055">
+<string-name>
+<surname>Selman</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>I.</given-names>
+<surname>Buendia&#x02010;Roldan</surname>
+</string-name>, and <string-name>
+<given-names>A.</given-names>
+<surname>Pardo</surname>
+</string-name>. <year>2016</year>. &#x0201c;<article-title>Aging and Pulmonary Fibrosis</article-title>.&#x0201d; <source>Revista de Investigaci&#x000f3;n Cl&#x000ed;nica</source>
+<volume>68</volume>, no. <issue>2</issue>: <fpage>75</fpage>&#x02013;<lpage>83</lpage>. <ext-link xlink:href="https://www.ncbi.nlm.nih.gov/pubmed/27103043" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/pubmed/27103043</ext-link>.<pub-id pub-id-type="pmid">27103043</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0056"><mixed-citation publication-type="journal" id="acel70141-cit-0056">
+<string-name>
+<surname>Takaya</surname>, <given-names>K.</given-names>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Asou</surname>
+</string-name>, and <string-name>
+<given-names>K.</given-names>
+<surname>Kishi</surname>
+</string-name>. <year>2023</year>. &#x0201c;<article-title>New Senolysis Approach via Antibody&#x02010;Drug Conjugate Targeting of the Senescent Cell Marker Apolipoprotein D for Skin Rejuvenation</article-title>.&#x0201d; <source>International Journal of Molecular Sciences</source>
+<volume>24</volume>, no. <issue>6</issue>: <elocation-id>5857</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijms24065857</pub-id>.<pub-id pub-id-type="pmid">36982931</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0057"><mixed-citation publication-type="journal" id="acel70141-cit-0057">
+<string-name>
+<surname>Tuttle</surname>, <given-names>C. S. L.</given-names>
+</string-name>, <string-name>
+<given-names>M. E. C.</given-names>
+<surname>Waaijer</surname>
+</string-name>, <string-name>
+<given-names>M. S.</given-names>
+<surname>Slee&#x02010;Valentijn</surname>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Stijnen</surname>
+</string-name>, <string-name>
+<given-names>R.</given-names>
+<surname>Westendorp</surname>
+</string-name>, and <string-name>
+<given-names>A. B.</given-names>
+<surname>Maier</surname>
+</string-name>. <year>2020</year>. &#x0201c;<article-title>Cellular Senescence and Chronological Age in Various Human Tissues: A Systematic Review and Meta&#x02010;Analysis</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>19</volume>, no. <issue>2</issue>: <elocation-id>e13083</elocation-id>. <pub-id pub-id-type="doi">10.1111/acel.13083</pub-id>.<pub-id pub-id-type="pmid">31808308</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0058"><mixed-citation publication-type="journal" id="acel70141-cit-0058">
+<string-name>
+<surname>Vogel</surname>, <given-names>B.</given-names>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Siebert</surname>
+</string-name>, <string-name>
+<given-names>U.</given-names>
+<surname>Hofmann</surname>
+</string-name>, and <string-name>
+<given-names>S.</given-names>
+<surname>Frantz</surname>
+</string-name>. <year>2015</year>. &#x0201c;<article-title>Determination of Collagen Content Within Picrosirius Red Stained Paraffin&#x02010;Embedded Tissue Sections Using Fluorescence Microscopy</article-title>.&#x0201d; <source>MethodsX</source>
+<volume>2</volume>: <fpage>124</fpage>&#x02013;<lpage>134</lpage>. <pub-id pub-id-type="doi">10.1016/j.mex.2015.02.007</pub-id>.<pub-id pub-id-type="pmid">26150980</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0060"><mixed-citation publication-type="journal" id="acel70141-cit-0060">
+<string-name>
+<surname>Wang</surname>, <given-names>B.</given-names>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name>
+<given-names>N. S.</given-names>
+<surname>Gasek</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>An Inducible p21&#x02010;Cre Mouse Model to Monitor and Manipulate p21&#x02010;Highly&#x02010;Expressing Senescent Cells In&#x000a0;Vivo</article-title>.&#x0201d; <source>Nature Aging</source>
+<volume>1</volume>, no. <issue>10</issue>: <fpage>962</fpage>&#x02013;<lpage>973</lpage>. <pub-id pub-id-type="doi">10.1038/s43587-021-00107-6</pub-id>.<pub-id pub-id-type="pmid">35024619</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0059"><mixed-citation publication-type="journal" id="acel70141-cit-0059">
+<string-name>
+<surname>Wang</surname>, <given-names>B.</given-names>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name>
+<given-names>N. S.</given-names>
+<surname>Gasek</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Intermittent Clearance of p21&#x02010;Highly&#x02010;Expressing Cells Extends Lifespan and Confers Sustained Benefits to Health and Physical Function</article-title>.&#x0201d; <source>Cell Metabolism</source>
+<volume>36</volume>, no. <issue>8</issue>: <fpage>1795</fpage>&#x02013;<lpage>1805.e6</lpage>. <pub-id pub-id-type="doi">10.1016/j.cmet.2024.07.006</pub-id>.<pub-id pub-id-type="pmid">39111286</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0061"><mixed-citation publication-type="journal" id="acel70141-cit-0061">
+<string-name>
+<surname>Wang</surname>, <given-names>C.</given-names>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Jurk</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Maddick</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Nelson</surname>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Martin&#x02010;Ruiz</surname>
+</string-name>, and <string-name>
+<given-names>T.</given-names>
+<surname>von Zglinicki</surname>
+</string-name>. <year>2009</year>. &#x0201c;<article-title>DNA Damage Response and Cellular Senescence in Tissues of Aging Mice</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>8</volume>, no. <issue>3</issue>: <fpage>311</fpage>&#x02013;<lpage>323</lpage>. <pub-id pub-id-type="doi">10.1111/j.1474-9726.2009.00481.x</pub-id>.<pub-id pub-id-type="pmid">19627270</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0062"><mixed-citation publication-type="journal" id="acel70141-cit-0062">
+<string-name>
+<surname>Xu</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name>
+<given-names>C. Y.</given-names>
+<surname>Hsu</surname>
+</string-name>, et&#x000a0;al. <year>2020</year>. &#x0201c;<article-title>Lysosomal Protein Surface Expression Discriminates Fat&#x02010; From Bone&#x02010;Forming Human Mesenchymal Precursor Cells</article-title>.&#x0201d; <source>eLife</source>
+<volume>9</volume>: <elocation-id>e58990</elocation-id>. <pub-id pub-id-type="doi">10.7554/eLife.58990</pub-id>.<pub-id pub-id-type="pmid">33044169</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0063"><mixed-citation publication-type="journal" id="acel70141-cit-0063">
+<string-name>
+<surname>Xu</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Pirtskhalava</surname>
+</string-name>, <string-name>
+<given-names>J. N.</given-names>
+<surname>Farr</surname>
+</string-name>, et&#x000a0;al. <year>2018</year>. &#x0201c;<article-title>Senolytics Improve Physical Function and Increase Lifespan in Old Age</article-title>.&#x0201d; <source>Nature Medicine</source>
+<volume>24</volume>, no. <issue>8</issue>: <fpage>1246</fpage>&#x02013;<lpage>1256</lpage>. <pub-id pub-id-type="doi">10.1038/s41591-018-0092-9</pub-id>.</mixed-citation></ref><ref id="acel70141-bib-0064"><mixed-citation publication-type="journal" id="acel70141-cit-0064">
+<string-name>
+<surname>Yang</surname>, <given-names>D.</given-names>
+</string-name>, <string-name>
+<given-names>B.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>NKG2D&#x02010;CAR T Cells Eliminate Senescent Cells in Aged Mice and Nonhuman Primates</article-title>.&#x0201d; <source>Science Translational Medicine</source>
+<volume>15</volume>, no. <issue>709</issue>: <elocation-id>eadd1951</elocation-id>. <pub-id pub-id-type="doi">10.1126/scitranslmed.add1951</pub-id>.<pub-id pub-id-type="pmid">37585504</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0065"><mixed-citation publication-type="journal" id="acel70141-cit-0065">
+<string-name>
+<surname>Yao</surname>, <given-names>C.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Guan</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Carraro</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Senescence of Alveolar Type 2 Cells Drives Progressive Pulmonary Fibrosis</article-title>.&#x0201d; <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>203</volume>, no. <issue>6</issue>: <fpage>707</fpage>&#x02013;<lpage>717</lpage>. <pub-id pub-id-type="doi">10.1164/rccm.202004-1274OC</pub-id>.<pub-id pub-id-type="pmid">32991815</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0066"><mixed-citation publication-type="journal" id="acel70141-cit-0066">
+<string-name>
+<surname>Yousefzadeh</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name>
+<given-names>S. J.</given-names>
+<surname>McGowan</surname>
+</string-name>, et&#x000a0;al. <year>2018</year>. &#x0201c;<article-title>Fisetin Is a Senotherapeutic That Extends Health and Lifespan</article-title>.&#x0201d; <source>eBioMedicine</source>
+<volume>36</volume>: <fpage>18</fpage>&#x02013;<lpage>28</lpage>. <pub-id pub-id-type="doi">10.1016/j.ebiom.2018.09.015</pub-id>.<pub-id pub-id-type="pmid">30279143</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0067"><mixed-citation publication-type="journal" id="acel70141-cit-0067">
+<string-name>
+<surname>Zhang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>R.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name>
+<given-names>B.</given-names>
+<surname>Xi</surname>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Nie</surname>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Xu</surname>
+</string-name>, and <string-name>
+<given-names>A.</given-names>
+<surname>Liu</surname>
+</string-name>. <year>2022</year>. &#x0201c;<article-title>Mechanisms of Senescence&#x02010;Related NKG2D Ligands Release and Immune Escape Induced by Chemotherapy in Neuroblastoma Cells</article-title>.&#x0201d; <source>Frontiers in Cell and Development Biology</source>
+<volume>10</volume>: <elocation-id>829404</elocation-id>. <pub-id pub-id-type="doi">10.3389/fcell.2022.829404</pub-id>.</mixed-citation></ref><ref id="acel70141-bib-0068"><mixed-citation publication-type="journal" id="acel70141-cit-0068">
+<string-name>
+<surname>Zhao</surname>, <given-names>H.</given-names>
+</string-name>, <string-name>
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Chen</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Identifying Specific Functional Roles for Senescence Across Cell Types</article-title>.&#x0201d; <source>Cell</source>
+<volume>187</volume>, no. <issue>25</issue>: <fpage>7314</fpage>&#x02013;<lpage>7334.e21</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2024.09.021</pub-id>.<pub-id pub-id-type="pmid">39368477</pub-id>
+</mixed-citation></ref><ref id="acel70141-bib-0069"><mixed-citation publication-type="journal" id="acel70141-cit-0069">
+<string-name>
+<surname>Zhu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Tchkonia</surname>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Pirtskhalava</surname>
+</string-name>, et&#x000a0;al. <year>2015</year>. &#x0201c;<article-title>The Achilles' Heel of Senescent Cells: From Transcriptome to Senolytic Drugs</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>14</volume>, no. <issue>4</issue>: <fpage>644</fpage>&#x02013;<lpage>658</lpage>. <pub-id pub-id-type="doi">10.1111/acel.12344</pub-id>.<pub-id pub-id-type="pmid">25754370</pub-id>
+</mixed-citation></ref></ref-list></back></article>

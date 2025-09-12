@@ -1,0 +1,705 @@
+<!DOCTYPE article
+PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.3 20210610//EN" "JATS-archivearticle1-3-mathml3.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" dtd-version="1.3" id="acel70140" xml:lang="en" article-type="research-article"><?properties open_access?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Aging Cell</journal-id><journal-id journal-id-type="iso-abbrev">Aging Cell</journal-id><journal-id journal-id-type="doi">10.1111/(ISSN)1474-9726</journal-id><journal-id journal-id-type="publisher-id">ACEL</journal-id><journal-title-group><journal-title>Aging Cell</journal-title></journal-title-group><issn pub-type="ppub">1474-9718</issn><issn pub-type="epub">1474-9726</issn><publisher><publisher-name>John Wiley and Sons Inc.</publisher-name><publisher-loc>Hoboken</publisher-loc></publisher></journal-meta>
+<article-meta><article-id pub-id-type="pmid">40541563</article-id><article-id pub-id-type="pmc">12419848</article-id>
+<article-id pub-id-type="doi">10.1111/acel.70140</article-id><article-id pub-id-type="publisher-id">ACEL70140</article-id><article-id pub-id-type="other">ACE-25-0555-RAr</article-id><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Virus&#x02010;Induced Cellular Senescence Causes Pulmonary Sequelae Post&#x02010;Influenza Infection</article-title></title-group><contrib-group><contrib id="acel70140-cr-0001" contrib-type="author"><name><surname>Lipskaia</surname><given-names>Larissa</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7998-8378</contrib-id><xref rid="acel70140-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="acel70140-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="acel70140-cr-0002" contrib-type="author"><name><surname>Delval</surname><given-names>Lou</given-names></name><xref rid="acel70140-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="acel70140-cr-0003" contrib-type="author"><name><surname>Sencio</surname><given-names>Valentin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6379-4317</contrib-id><xref rid="acel70140-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="acel70140-cr-0004" contrib-type="author"><name><surname>Born</surname><given-names>Emmanuelle</given-names></name><xref rid="acel70140-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70140-cr-0005" contrib-type="author"><name><surname>Heumel</surname><given-names>S&#x000e9;verine</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8649-5814</contrib-id><xref rid="acel70140-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="acel70140-cr-0006" contrib-type="author"><name><surname>Houssaini</surname><given-names>Amal</given-names></name><xref rid="acel70140-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70140-cr-0007" contrib-type="author"><name><surname>Valentin</surname><given-names>Clara</given-names></name><xref rid="acel70140-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="acel70140-cr-0008" contrib-type="author"><name><surname>Raviola</surname><given-names>Stefano</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7626-2934</contrib-id><xref rid="acel70140-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70140-cr-0009" contrib-type="author"><name><surname>Deruyter</surname><given-names>Lucie</given-names></name><xref rid="acel70140-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="acel70140-cr-0010" contrib-type="author"><name><surname>Angulo</surname><given-names>Fabiola Silva</given-names></name><xref rid="acel70140-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="acel70140-cr-0011" contrib-type="author"><name><surname>Gros</surname><given-names>Vincent</given-names></name><xref rid="acel70140-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70140-cr-0012" contrib-type="author"><name><surname>Marcos</surname><given-names>Elisabeth</given-names></name><xref rid="acel70140-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70140-cr-0013" contrib-type="author"><name><surname>Abid</surname><given-names>Shariq</given-names></name><xref rid="acel70140-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70140-cr-0014" contrib-type="author"><name><surname>Goekyildirim</surname><given-names>Mira</given-names></name><xref rid="acel70140-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="acel70140-cr-0015" contrib-type="author"><name><surname>Contreras</surname><given-names>Vanessa</given-names></name><xref rid="acel70140-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="acel70140-cr-0016" contrib-type="author"><name><surname>Flaman</surname><given-names>Jean Michel</given-names></name><xref rid="acel70140-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="acel70140-cr-0017" contrib-type="author"><name><surname>Le Grand</surname><given-names>Roger</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4928-4484</contrib-id><xref rid="acel70140-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="acel70140-cr-0018" contrib-type="author"><name><surname>Le Goffic</surname><given-names>Ronan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2012-0064</contrib-id><xref rid="acel70140-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="acel70140-cr-0019" contrib-type="author"><name><surname>Bernard</surname><given-names>David</given-names></name><xref rid="acel70140-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="acel70140-cr-0020" contrib-type="author" corresp="yes"><name><surname>Adnot</surname><given-names>Serge</given-names></name><xref rid="acel70140-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="acel70140-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>serge.adnot@inserm.fr</email></address></contrib><contrib id="acel70140-cr-0021" contrib-type="author" corresp="yes"><name><surname>Trottein</surname><given-names>Fran&#x000e7;ois</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3373-1814</contrib-id><xref rid="acel70140-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>francois.trottein@pasteur-lille.fr</email></address></contrib></contrib-group><aff id="acel70140-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Institut Mondor de Recherche Biom&#x000e9;dicale (IMRB), FHU SENEC</named-content>
+<institution>Univ. Paris&#x02010;Est Cr&#x000e9;teil, INSERM U955</institution>
+<city>Cr&#x000e9;teil</city>
+<country country="FR">France</country>
+</aff><aff id="acel70140-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">D&#x000e9;partement de Physiologie&#x02010;Explorations Fonctionnelles and FHU SENEC</named-content>
+<institution>H&#x000f4;pital Henri Mondor, AP&#x02010;HP</institution>
+<city>Cr&#x000e9;teil</city>
+<country country="FR">France</country>
+</aff><aff id="acel70140-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">U1019&#x02014;UMR 9017&#x02014;CIIL&#x02014;Center for Infection and Immunity of Lille</named-content>
+<institution>Univ. Lille, CNRS, INSERM, CHU Lille, Institut Pasteur de Lille</institution>
+<city>Lille</city>
+<country country="FR">France</country>
+</aff><aff id="acel70140-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Institute for Lung Health</named-content>
+<institution>Justus Liebig University</institution>
+<city>Giessen</city>
+<country country="DE">Germany</country>
+</aff><aff id="acel70140-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Center for Immunology of Viral, Auto&#x02010;Immune, Hematological and Bacterial Diseases (IMVA&#x02010;HB/IDMIT)</named-content>
+<institution>Universit&#x000e9; Paris&#x02010;Saclay, Inserm, CEA</institution>
+<city>Fontenay&#x02010;aux&#x02010;Roses</city>
+<country country="FR">France</country>
+</aff><aff id="acel70140-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Equipe Labellis&#x000e9;e la Ligue Contre le Cancer, Centre de Recherche en Canc&#x000e9;rologie de Lyon, Inserm U1052, CNRS UMR 5286, Centre L&#x000e9;on B&#x000e9;rard</named-content>
+<institution>Universit&#x000e9; de Lyon</institution>
+<city>Lyon</city>
+<country country="FR">France</country>
+</aff><aff id="acel70140-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Institut National de Recherche Pour l'Agriculture, l'Alimentation et l'Environnement UR892, UVSQ, VIM</named-content>
+<institution>Universit&#x000e9; Paris&#x02010;Saclay</institution>
+<city>Jouy&#x02010;en&#x02010;Josas</city>
+<country country="FR">France</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Serge Adnot (<email>serge.adnot@inserm.fr</email>)<break/>
+Fran&#x000e7;ois Trottein (<email>francois.trottein@pasteur-lille.fr</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>20</day><month>6</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>9</month><year>2025</year></pub-date><volume>24</volume><issue seq="80">9</issue><issue-id pub-id-type="doi">10.1111/acel.v24.9</issue-id><elocation-id>e70140</elocation-id><history>
+<date date-type="rev-recd"><day>30</day><month>5</month><year>2025</year></date>
+<date date-type="received"><day>16</day><month>4</month><year>2025</year></date>
+<date date-type="accepted"><day>06</day><month>6</month><year>2025</year></date>
+</history><permissions><!--Copyright &#x000a9; 2025 The Anatomical Society and John Wiley & Sons Ltd--><copyright-statement content-type="article-copyright">&#x000a9; 2025 The Author(s). <italic toggle="yes">Aging Cell</italic> published by Anatomical Society and John Wiley &#x00026; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pdf" xlink:href="file:ACEL-24-e70140.pdf"/><abstract><title>ABSTRACT</title><p>Influenza A virus (IAV) infection causes acute and long&#x02010;term lung damage. Here, we used immunostaining, genetic, and pharmacological approaches to determine whether IAV&#x02010;induced cellular senescence causes prolonged alterations in lungs. Mice infected with a sublethal dose of H1N1p2009 exhibited cellular senescence, as evidenced by increased pulmonary expression of p16, p21, &#x003b2;&#x02010;galactosidase and the DNA damage marker gamma&#x02010;H2A.X. Cellular senescence began 4&#x02009;days post&#x02010;infection (dpi) in the bronchial epithelium, then spread to the lung parenchyma by 7 and 28&#x02009;dpi (long after viral clearance), and then declined by 90&#x02009;dpi. At 28&#x02009;dpi, the lungs showed severe remodeling with structural bronchial and alveolar lesions, abrasion of the airway epithelium, and pulmonary emphysema and fibrotic lesions that persisted up to 90&#x02009;dpi. In mice and nonhuman primates, persistence of senescent cells in the bronchial wall on 28 dpi was associated with abrasion of the airway epithelium. In p16&#x02010;ATTAC mice, depletion of p16&#x02010;expressing cells with AP20187 reduced pulmonary emphysema and fibrosis and led to complete recovery of the airway epithelium at 28&#x02009;dpi, indicating a marked acceleration of the epithelial repair process. Treatment with the senolytic drug ABT&#x02010;263 also accelerated epithelial repair without affecting pulmonary fibrosis or emphysema. These positive effects occurred independently of viral clearance and lung inflammation at 7&#x02009;dpi. Finally, AP20187 treatment of p16&#x02010;ATTAC mice at 15&#x02009;dpi led to complete recovery of the airway epithelium at 28&#x02009;dpi. Thus, virus&#x02010;induced senescent cells contribute to the pulmonary sequelae of influenza; targeting senescent cells may represent a new preventive therapeutic option.</p></abstract><abstract abstract-type="graphical"><p>Genetic or pharmacological depletion of senescent cells during influenza A virus infection led to complete recovery of the airway epithelium, indicating a marked acceleration of the epithelial repair process. Targeting senescent cells may represent a new preventive therapeutic option to reduce post&#x02010;influenza chronic lung damage.<boxed-text position="anchor" content-type="graphic" id="acel70140-blkfxd-0001"><graphic xlink:href="ACEL-24-e70140-g001.jpg" position="anchor" id="jats-graphic-1"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="acel70140-kwd-0001">acute response</kwd><kwd id="acel70140-kwd-0002">cellular senescence</kwd><kwd id="acel70140-kwd-0003">chronic damage</kwd><kwd id="acel70140-kwd-0004">epithelial damage</kwd><kwd id="acel70140-kwd-0005">fibrosis</kwd><kwd id="acel70140-kwd-0006">genetic approach</kwd><kwd id="acel70140-kwd-0007">influenza</kwd><kwd id="acel70140-kwd-0008">senolysis</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Agence Nationale de la Recherche</institution><institution-id institution-id-type="doi">10.13039/501100001665</institution-id></institution-wrap>
+</funding-source><award-id>ANR&#x02010;17&#x02010;CE15&#x02010;0020&#x02010;01</award-id><award-id>ANR&#x02010;20&#x02010;CE14&#x02010;0023&#x02010;02</award-id><award-id>AAP&#x02010;R&#x02010;COVID19</award-id><award-id>ANR&#x02010;11&#x02010;INBS&#x02010;0008</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Institut National Du Cancer</institution><institution-id institution-id-type="doi">10.13039/501100006364</institution-id></institution-wrap>
+</funding-source><award-id>INCA&#x02010;IRESP 2019&#x02010;127</award-id></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>Fondation ARC pour la Recherche sur le Cancer</institution><institution-id institution-id-type="doi">10.13039/501100004097</institution-id></institution-wrap>
+</funding-source><award-id>PGA1 RF20190208666</award-id></award-group></funding-group><counts><fig-count count="8"/><table-count count="1"/><page-count count="16"/><word-count count="10800"/></counts><custom-meta-group><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.2 mode:remove_FC converted:09.09.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group id="acel70140-ntgp-0001"><fn fn-type="funding" id="acel70140-note-0001"><p>
+<bold>Funding:</bold> This work benefited support from the French National Research Agency (Agence Nationale de la Recherche, ANR): ANR&#x02010;17&#x02010;<sc>ce</sc>15&#x02010;0020&#x02010;01 (ACROBAT) (FT) (AAP g&#x000e9;n&#x000e9;rique 2017), ANR&#x02010;20&#x02010;<sc>ce</sc>14&#x02010;0023&#x02010;02 (INFLUENZAGING) (SA/FT/dB) (AAP g&#x000e9;n&#x000e9;rique 2020), RA&#x02010;COVID&#x02010;19 (SENOCOVID) (FT) (AAP&#x02010;R&#x02010;COVID19), the INCA&#x02010;IRESP 2019&#x02010;127 (SA), the Fondation ARC contre le Cancer PGA1 RF20190208666 (SA) and ANR&#x02010;11&#x02010;INBS&#x02010;0008 (IDMIT) (RLG).</p></fn><fn fn-type="equal" id="acel70140-note-0002"><p>Larissa Lipskaia and Lou Delval contributed equally to this study.</p></fn></fn-group></notes></front><body id="acel70140-body-0001"><def-list list-content="abbreviations" id="acel70140-dl-0001"><title>Abbreviations</title><def-item><term id="acel70140-li-0001">Bcl&#x02010;2</term><def id="acel70140-li-0002"><p>B cell lymphoma&#x02010;2</p></def></def-item><def-item><term id="acel70140-li-0003">COVID19</term><def id="acel70140-li-0004"><p>coronavirus disease 19</p></def></def-item><def-item><term id="acel70140-li-0005">dpi</term><def id="acel70140-li-0006"><p>day post&#x02010;infection</p></def></def-item><def-item><term id="acel70140-li-0007">IAV</term><def id="acel70140-li-0008"><p>influenza A virus</p></def></def-item><def-item><term id="acel70140-li-0009">SARS&#x02010;CoV&#x02010;2</term><def id="acel70140-li-0010"><p>severe acute respiratory syndrome coronavirus 2</p></def></def-item><def-item><term id="acel70140-li-0011">SASP</term><def id="acel70140-li-0012"><p>senescence&#x02010;associated secretory phenotype</p></def></def-item></def-list><sec id="acel70140-sec-0001"><label>1</label><title>Introduction</title><p>Respiratory viral infections raise serious health and economic issues worldwide, as exemplified by the recent coronavirus disease 2019 (COVID&#x02010;19) pandemics. Influenza A virus (IAV) infections also cause substantial morbidity and mortality worldwide, despite the implementation of vaccination programs and antiviral treatment (Dunning et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0009" ref-type="bibr">2020</xref>). Respiratory viruses replicate in the upper and lower respiratory tracts and thereby cause bronchitis and bronchiolitis, diffuse alveolar damage, and interstitial and airspace inflammation. Although the replication rate of RNA viruses like IAV peaks 2&#x02013;4&#x02009;days after infection and declines thereafter, damage to the respiratory epithelium and lung parenchyma persists longer and can result in major adverse events and sequelae (Umeda et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0046" ref-type="bibr">2010</xref>; Herold et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0014" ref-type="bibr">2015</xref>; Narasimhan et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0032" ref-type="bibr">2024</xref>). These events include an elevated risk of secondary infection with bacterial pathogens, exacerbations of chronic obstructive pulmonary disease in children and adults, and the development or worsening of idiopathic pulmonary fibrosis or lung emphysema in a substantial proportion of infected people (Sheng et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0040" ref-type="bibr">2020</xref>). Thus, by triggering the initiation, exacerbation or progression of chronic lung diseases, IAV infection exerts well&#x02010;characterized, long&#x02010;term, harmful effects. However, the details of the link between infection and chronic disease remain unclear. Here, we hypothesized that cellular senescence has a role in this setting.</p><p>Cellular senescence occurs when cells are exposed to an acute and/or chronic stressor (for review, see Gorgoulis et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0012" ref-type="bibr">2019</xref>). These stressors are very diverse and include DNA damage, replicative exhaustion, oxidative or metabolic stress, oncogene expression, and inflammation. Cellular senescence consists of (i) resistance to apoptosis and (ii) a stable arrest in proliferation. The key mediators of the cell cycle arrest include the cyclin&#x02010;dependent kinase inhibitors p21Cip1 (referred to hereafter as p21) and p16INK4A (hereafter p16) (He and Sharpless&#x000a0;<xref rid="acel70140-bib-0013" ref-type="bibr">2017</xref>). Another important feature of senescent cells is the acquisition of a specific senescence&#x02010;associated secretory phenotype (SASP), characterized by the release of inflammatory cytokines, immune modulators, proteases, and various effectors that reinforce senescent phenotypes and alter tissue microenvironments (He and Sharpless&#x000a0;<xref rid="acel70140-bib-0013" ref-type="bibr">2017</xref>; Gorgoulis et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0012" ref-type="bibr">2019</xref>; Childs et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0007" ref-type="bibr">2017</xref>). Senescent cells accumulate with age; this phenomenon is due in part to the failure of the immune system to remove them. The chronic accrual of senescent cells in tissues is a key process in age&#x02010;related diseases, including lung diseases such as pulmonary lung fibrosis and chronic pulmonary disease (Barnes et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0002" ref-type="bibr">2019</xref>; Yao et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0049" ref-type="bibr">2021</xref>). In recent years, the notions whereby (i) a (respiratory) viral infection can cause (lung) cell senescence and (ii) infection&#x02010; or aging&#x02010;induced cellular senescence has an impact on disease severity have emerged (Lee et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0026" ref-type="bibr">2021</xref>; Camell et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0005" ref-type="bibr">2021</xref>; Oikawa et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0033" ref-type="bibr">1987</xref>; Lipskaia et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0029" ref-type="bibr">2022</xref>; Evangelou et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0010" ref-type="bibr">2022</xref>; Tsuji et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0045" ref-type="bibr">2022</xref>; Delval et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0008" ref-type="bibr">2023a</xref>; Aguado et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0001" ref-type="bibr">2023</xref>). Although influenza is associated with the accumulation of senescent cells in lungs (Kulkarni et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0023" ref-type="bibr">2019</xref>; Lv et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0030" ref-type="bibr">2022</xref>; Schulz et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0039" ref-type="bibr">2023</xref>), the consequences on long&#x02010;term lung disease have not yet been studied. In the present study, we postulated that the persistence of lung senescent cells impedes lung repair and underlies the development of chronic impairments of the lung (e.g., fibrosis and emphysema). To this end, we first monitored the temporal and topographic relationships between senescent cell accumulation and pulmonary lesions within 3&#x02009;months of administration of a sublethal dose of IAV H1N1p2009 in mice. Next, we determined whether the removal of senescent cells would improve lung recovery following an IAV infection, accelerate the repair of the airway and alveolar epithelium, and thereby protect against the development of post&#x02010;viral lung diseases. Our study shows that cellular senescence contributes to long&#x02010;term pulmonary sequelae after primary influenza pneumonia thereby establishing a link between IAV&#x02010;induced prolonged pulmonary damage and cell senescence.</p></sec><sec sec-type="results" id="acel70140-sec-0002"><label>2</label><title>Results</title><sec id="acel70140-sec-0003"><label>2.1</label><title>Influenza Causes Long&#x02010;Lasting Lung Damage Concomitant With the Persistence of Senescent Cells</title><p>To assess the extent of IAV&#x02010;induced lung damage and the fate of senescent lung cells over time, we investigated mice exposed to a sublethal dose of H1N1p2009 until 90&#x02009;days post&#x02010;infection (dpi) (for the viral load in lungs and body weight loss and recovery, see Figure&#x000a0;<xref rid="acel70140-supitem-0001" ref-type="supplementary-material">S1A,B</xref>). A histochemical analysis (H&#x00026;E staining) of lung sections revealed pulmonary lesions at 4 dpi that predominated at 7 and 14&#x02009;dpi, including structural bronchial and alveolar lesions, inflammatory infiltrates, and airway epithelial abrasion that appeared complete in some areas (Figure&#x000a0;<xref rid="acel70140-fig-0001" ref-type="fig">1A</xref>). On 28&#x02009;dpi, the lungs appeared to have recovered partly from these structural changes, with a reduction in inflammatory infiltrates but persistence of abrasion of the airway epithelium (Figure&#x000a0;<xref rid="acel70140-fig-0001" ref-type="fig">1A</xref>, lower panels). Interestingly, lung emphysema lesions (assessed by measurement of the mean linear intercept, Figure&#x000a0;<xref rid="acel70140-fig-0001" ref-type="fig">1B</xref>) were observed at 28&#x02009;dpi, together with the appearance of fibrotic lesions (as assessed with the modified Ashcroft score, Figure&#x000a0;<xref rid="acel70140-fig-0001" ref-type="fig">1C</xref>). On 90&#x02009;dpi, the bronchial airway epithelium had recovered partly, although the persistence of lung emphysema and fibrotic lesions was consistent with the establishment of a chronic lung disease (Figure&#x000a0;<xref rid="acel70140-fig-0001" ref-type="fig">1A&#x02013;C</xref>).</p><fig position="float" fig-type="FIGURE" id="acel70140-fig-0001"><label>FIGURE 1</label><caption><p>Time course of pulmonary pathological manifestations and p16 and p21 expression following IAV infection. (A) Left panels. Representative micrographs of H&#x00026;E&#x02010;stained lung sections showing bronchi (upper panel) and bronchial wall (lower panel) of mock&#x02010;infected mice and IAV&#x02010;infected mice. The zoomed areas are indicated by rectangles. Right panel. Scatter&#x02010;plot graph showing bronchial wall thickness. (B) Left panels, Representative micrographs showing lung parenchyma. Right panel. Scatter plot showing mean liner intercept (MLI) measurements. (C) Left panels, Representative micrographs showing lung parenchyma stained with Sirius Red used to visualize collagen deposition (hallmark of lung fibrosis). Zoomed area are indicated by squares. Right panel, Scatter&#x02010;plot graph showing parenchymal fibrosis quantification according to Aschcroft score. (D) Left panel. Representative micrographs showing immunofluorescence of p16 (white) in lung cells. Blue&#x02014;DAPI nuclear staining, green&#x02014;elastin autofluorescence. The zoomed areas (lower panels) are indicated. (E) Left panel. Representative micrographs showing p21 expression by immunohistochemistry. (D, E) Right panel, Scatter&#x02010;plot graphs representing the percentage of p16&#x02010;positive (D) and p21&#x02010;positive (E) cells in the different groups of mice. (A&#x02013;E) Scales are indicated (bar&#x02009;=&#x02009;50 or 100&#x02009;&#x003bc;m). Graphs represent individual values per mice and the mean&#x02009;&#x000b1;&#x02009;SEM (<italic toggle="yes">n</italic>&#x02009;=&#x02009;3&#x02013;11). Significant differences were determined using a one&#x02010;way ANOVA followed by Bonferroni post hoc test (*<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05, **<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01, ***<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.001, ****<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.0001).</p></caption><graphic xlink:href="ACEL-24-e70140-g007" position="anchor" id="jats-graphic-3"/></fig><p>Alongside these structural changes, immunolabeling analyses revealed a massive accumulation of cells expressing the senescence markers p16 and p21 (Figure&#x000a0;<xref rid="acel70140-fig-0001" ref-type="fig">1D,E</xref>). Cells stained for p16 or p21 were detected as early as 4&#x02009;dpi in the airway epithelium, with a peak for p21&#x02010;positive cells at 7&#x02009;dpi and a peak for p16&#x02010;positive cells at 14 dpi. Lung cells stained for p16 or p21 were rarer but still present at 28 dpi, indicating that senescent lung cells persisted after the virus had been cleared. Consistent with these observations, thoracic bioluminescence was observed in p16luc/+ heterozygous mice at 7&#x02013;14 dpi (Figure&#x000a0;<xref rid="acel70140-supitem-0001" ref-type="supplementary-material">S1C</xref>). At 4&#x02009;dpi, almost all p16&#x02010;positive cells were bronchial epithelial cells that also expressed viral antigen (Figure&#x000a0;<xref rid="acel70140-fig-0002" ref-type="fig">2A</xref>). At 7&#x02009;dpi, an extension of p16 staining was observed in the lung parenchyma in cells not expressing the viral antigen, indicating the spreading of the senescence process. Beyond 14&#x02009;dpi, the expression of viral proteins became poorly detectable. At 90&#x02009;dpi, overexpression of p16 and p21 was no longer observed (Figure&#x000a0;<xref rid="acel70140-fig-0001" ref-type="fig">1D</xref> and not shown).</p><fig position="float" fig-type="FIGURE" id="acel70140-fig-0002"><label>FIGURE 2</label><caption><p>p16 and viral antigen and &#x000a9;H2AX and p21 co&#x02010;expression in lungs during influenza. (A) Representative micrograph showing immunofluorescence of viral hemagglutinin (IAV, red) and p16 (white) in lung sections collected from IAV&#x02010;infected mice at 4 and 7 dpi. Bleu&#x02014;DAPI nuclear staining, green, elastin autofluorescence). Scales are indicated. (B) Expression of gamma&#x02010;H2A.X and p21 protein in IAV&#x02010;infected whole lung homogenates as assessed by western blotting. The relative protein levels are normalized to &#x003b2; Actin. Graphs represent individual values per mice and the mean&#x02009;&#x000b1;&#x02009;SD (<italic toggle="yes">n</italic>&#x02009;=&#x02009;4&#x02013;7). Significant differences were determined using a one&#x02010;way ANOVA followed by Bonferroni post hoc test (**<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01, ****<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.0001). (C) Expression of gammaH2AX in the lungs from mock&#x02010;infected and IAV&#x02010;infected (7&#x02009;dpi) mice by immunohistochemistry. Blue&#x02013;Nuclear hematoxylin staining (bar&#x02009;=&#x02009;100&#x02009;&#x003bc;m).</p></caption><graphic xlink:href="ACEL-24-e70140-g006" position="anchor" id="jats-graphic-5"/></fig><p>Elevated expression of the galactosidase beta 1 (GLB1), the enzyme mediating the senescence&#x02010;associated&#x02010;&#x003b2;&#x02010;galactosidase activity, is observed during cellular senescence (Lee et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0025" ref-type="bibr">2006</xref>; Sun et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0044" ref-type="bibr">2022</xref>). Expression of GLB1 was enhanced in IAV&#x02010;infected lungs as assessed by Western blotting (7&#x02009;dpi, Figure&#x000a0;<xref rid="acel70140-supitem-0001" ref-type="supplementary-material">S1D</xref>). Histone H2A.X phosphorylated at serine 139 (gamma&#x02010;H2A.X) is a marker of the DNA damage response associated with cellular senescence. As shown in Figure&#x000a0;<xref rid="acel70140-fig-0002" ref-type="fig">2B</xref>, elevated levels of gamma&#x02010;H2A.X (and p21) were observed in the lungs of IAV&#x02010;infected mice with a peak at 14 dpi. Immunolabeling confirmed the enhanced expression of &#x003b3;&#x02010;H2A.X in lung tissue during infection (Figure&#x000a0;<xref rid="acel70140-fig-0002" ref-type="fig">2C</xref>). In contrast, the lung levels of the DNA damage marker 53BP1 decreased during IAV infection (Figure&#x000a0;<xref rid="acel70140-supitem-0001" ref-type="supplementary-material">S1E</xref>). Such opposing changes in lung gamma&#x02010;H2A.X and 53BP1 expression have been recently reported in response to a severe acute respiratory syndrome coronavirus 2 (SARS&#x02010;CoV&#x02010;2) infection (Gioia et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0011" ref-type="bibr">2023</xref>), supporting a common response elicited by IAV and SARS&#x02010;CoV&#x02010;2. Taken together, in agreement with other studies (Kulkarni et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0023" ref-type="bibr">2019</xref>; Lv et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0030" ref-type="bibr">2022</xref>; Schulz et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0039" ref-type="bibr">2023</xref>), IAV infection leads to cellular senescence in the lungs and this senescence associates with lasting damage to lung tissue.</p></sec><sec id="acel70140-sec-0004"><label>2.2</label><title>Delayed Recovery of the Bronchial Epithelium Is Related to the Persistence of Senescent Cells in the Peribronchial Area</title><p>To further identify the lung cell types that undergo senescence upon IAV infection, we performed co&#x02010;immunolabeling for p16 and specific cell markers on 14 dpi (the peak of p16 staining). Pulmonary vascular and microvascular endothelial cells, bronchial and alveolar epithelial cells, and macrophages expressed p16 protein, as shown by double&#x02010;immunofluorescence staining for p16 and CD31, Muc1, and CD68, respectively (Figure&#x000a0;<xref rid="acel70140-fig-0003" ref-type="fig">3</xref>). A significant proportion of endothelial cells (the frequency of which being decreased on 14 dpi) and macrophages (increased frequency) expressed p16 (Figure&#x000a0;<xref rid="acel70140-fig-0003" ref-type="fig">3A,B</xref>). Given the presence of bronchial epithelium abrasion on 14 dpi, only a few of the remaining bronchial epithelial cells were co&#x02010;stained for p16 and Muc1 at this time point (Figure&#x000a0;<xref rid="acel70140-fig-0003" ref-type="fig">3C</xref>). In fact, most of the p16&#x02010;positive cells in the surrounding bronchial walls were positive for CD68 (Figure&#x000a0;<xref rid="acel70140-fig-0003" ref-type="fig">3D</xref>). At 90 dpi, most of the bronchi had a normal epithelium (Figure&#x000a0;<xref rid="acel70140-fig-0003" ref-type="fig">3E</xref>). The bronchi that did not recover contained senescent cells in the vessel wall. Figure&#x000a0;<xref rid="acel70140-fig-0003" ref-type="fig">3E</xref> shows samples from the same mouse lung: the absence of p16&#x02010;positive cells and the complete airway epithelium repair in one bronchus (left panel) contrasts with the persistence of p16&#x02010;positive cells and only partial repair in a nearby bronchus (right panel).</p><fig position="float" fig-type="FIGURE" id="acel70140-fig-0003"><label>FIGURE 3</label><caption><p>Identification of pulmonary cell types becoming senescent on 14 and 90 dpi. Representative micrographs showing immunofluorescence of p16 (white) in pulmonary cells co&#x02010;stained with cell&#x02010;type specific markers. Blue&#x02013;DAPI nuclear staining, green&#x02013;elastin autofluorescence (14&#x02009;dpi). (A) Representative micrographs showing immunofluorescence of p16 (white) in microvascular endothelial cells (CD31), alveolar type II cells (Muc1) and macrophages (CD68). (B) The percentage of p16&#x02010;positive cells in each cell population is depicted (<italic toggle="yes">n</italic>&#x02009;=&#x02009;3). Significant differences were determined using the two&#x02010;tailed Mann&#x02013;Whitney <italic toggle="yes">U</italic> test (*<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05, **<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01). Of note, the total number of macrophages and parenchymal Muc1 stained cells were increased at 14 dpi, contrasting with a decreased number of lung endothelial cells (black asterisk). (C, D) Images showing p16 expression in peribronchial areas. Lung cells co&#x02010;stained either with (C) Muc1 (red, a marker of bronchial epithelial cells) or with (D) CD68 (red, a marker of macrophages). The zoomed areas (lower panels) are indicated by rectangles. (E) Micrographs showing immunofluorescence of p16 (white) in peribronchial area associated with the zone of defective epithelial layer (arrow, right images). Left image show normal bronchi on 90&#x02009;dpi.</p></caption><graphic xlink:href="ACEL-24-e70140-g008" position="anchor" id="jats-graphic-7"/></fig><p>To determine whether these phenomena occurred in non&#x02010;human primates, we examined the lungs of macaques infected with IAV and sacrificed on 28 dpi (Figure&#x000a0;<xref rid="acel70140-supitem-0002" ref-type="supplementary-material">S2</xref>). Immunohistochemical studies of lung sections revealed a large number of p16&#x02010;positive cells primarily at sites of persistent alveolar damage and in thrombotic pulmonary blood vessels, as we have described previously following a SARS&#x02010;CoV&#x02010;2 infection (Lipskaia et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0029" ref-type="bibr">2022</xref>). As we observed in mice, the airway epithelium had not recovered at 28 dpi, and this time point was associated with the persistence of p16&#x02010;positive cells in the bronchial wall (Figure&#x000a0;<xref rid="acel70140-supitem-0002" ref-type="supplementary-material">S2</xref>).</p><p>The epithelial cell is IAV's first target. To assess whether IAV could directly induce epithelial lung cell senescence, we analyzed publicly available datasets from human bronchial epithelial cells (GSE71766) (Kim et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0022" ref-type="bibr">2015</xref>) and mouse epithelial alveolar cells sorted from IAV&#x02010;infected mice (GSE57008) (Stegemann&#x02010;Koniszewski et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0042" ref-type="bibr">2016</xref>) on 3 dpi. Strikingly, IAV infection resulted in an enrichment in cell senescence&#x02010;related genes and aging&#x02010;related genes in both human and mouse lung epithelial cells (Figure&#x000a0;<xref rid="acel70140-supitem-0003" ref-type="supplementary-material">S3</xref>).</p></sec><sec id="acel70140-sec-0005"><label>2.3</label><title>The Genetic Elimination of p16&#x02010;Expressing Cells Protects Against the Chronic Lung Damage Induced by Influenza</title><p>We next assessed the effects of senescent cell elimination on post&#x02010;influenza chronic lung damage. To this end, we studied p16&#x02010;ATTAC mice expressing an inducible suicide gene (caspase 8) under the control of the p16 promoter and activated by the rapalog AP20187 (Born et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0003" ref-type="bibr">2023</xref>). It is noteworthy that IAV&#x02010;associated lung damage was similar in p16&#x02010;ATTAC mice and wild type mice, with the presence of lung emphysema and lung fibrosis on 28 and 90 dpi (Figure&#x000a0;<xref rid="acel70140-supitem-0004" ref-type="supplementary-material">S4A,B</xref>). Compared with vehicle, the initiation of AP20187 treatment at the time of the IAV infection effectively eliminated p16&#x02010;positive cells in the lung parenchyma and the airways (Figure&#x000a0;<xref rid="acel70140-fig-0004" ref-type="fig">4A</xref>). In particular, the CD68&#x02010;positive cells that accumulated in perivascular and peribronchial areas were eliminated upon AP20187 treatment (28 dpi, Figure&#x000a0;<xref rid="acel70140-fig-0004" ref-type="fig">4A,B</xref>). Accordingly, recurrent administration of AP20187 was associated with markedly lower lung p16, p21, and gamma&#x02010;H2A.X protein levels on 28 dpi (Figure&#x000a0;<xref rid="acel70140-fig-0004" ref-type="fig">4C</xref>, Figure&#x000a0;<xref rid="acel70140-supitem-0004" ref-type="supplementary-material">S4C</xref>). Although not significant, treatment with AP20187 ameliorated the time course of weight loss and recovery (Figure&#x000a0;<xref rid="acel70140-supitem-0004" ref-type="supplementary-material">S4D</xref>). Lung emphysema was less intense in p16&#x02010;ATTAC mice treated with AP20187 than in vehicle&#x02010;treated counterparts (Figure&#x000a0;<xref rid="acel70140-fig-0004" ref-type="fig">4D</xref>). Remarkably, the airway epithelium completely recovered in AP20187&#x02010;treated mice by 28 dpi; this indicated marked acceleration of the epithelial repair process (Figure&#x000a0;<xref rid="acel70140-fig-0004" ref-type="fig">4E</xref>). Lastly, pulmonary fibrosis was reduced in AP20187&#x02010;treated p16&#x02010;ATTAC mice (Figure&#x000a0;<xref rid="acel70140-fig-0004" ref-type="fig">4F</xref>). In line with these histological findings, treatment with AP20187 was associated with lower expression of collagen 1 alpha 1, collagen 3, and phospho&#x02010;SMAD proteins&#x02014;the main markers of pulmonary fibrosis (Figure&#x000a0;<xref rid="acel70140-fig-0004" ref-type="fig">4G</xref>, Figure&#x000a0;<xref rid="acel70140-supitem-0004" ref-type="supplementary-material">S4E</xref>). Hence, the genetic removal of p16&#x02010;expressing cells is associated with amelioration of chronic post&#x02010;influenza lung damage.</p><fig position="float" fig-type="FIGURE" id="acel70140-fig-0004"><label>FIGURE 4</label><caption><p>Consequences of genetic elimination of senescent cells on lung sequelae post&#x02010;influenza. p16&#x02010;ATTAC mice were intraperitoneally inoculated with AP20187 (0.5&#x02009;mg/kg, twice weekly) starting the day before infection. Lungs from vehicle&#x02010;treated and AP20187&#x02010;treated mice were collected on 28&#x02009;dpi. (A) Representative micrographs showing immunofluorescence of p16 (white) and CD68 (red) in lung cells. Blue&#x02013;DAPI nuclear staining, green&#x02013;Elastin autofluorescence. Bar&#x02014;100 or 25&#x02009;&#x003bc;m. (B) Effect of AP20187 treatment on macrophages infiltration in lung. Left panel, Representative whole lung scan showing CD68&#x02010;immunofluorescence (red). Blue&#x02013;Dapi nucler staining. Right panel: Scatter plot showing the abundance of CD68 positive cells (% from total). Graphs represent individual values per mice and the mean&#x02009;&#x000b1;&#x02009;SEM (<italic toggle="yes">n</italic>&#x02009;=&#x02009;6&#x02013;8). (C) Expression of p16, p21 protein and gammaH2AX in IAV&#x02010;infected whole lung homogenates as assessed by western blotting. The relative protein levels are normalized to &#x003b2;&#x02010;Actin (<italic toggle="yes">n</italic>&#x02009;=&#x02009;5&#x02013;8). (D) Effect of AP20187 treatment on lung emphysema. Left panel: Representative hematoxylin/eosin sections of lung from different group of mice. Bar&#x02009;=&#x02009;200&#x02009;&#x003bc;. Right panel. Scatter plot showing mean liner intercept (MLI). (E) Effect of AP treatment on bronchial regeneration. Left panel: Representative micrographs showing bronchial wall. Hematoxylin/eosin staining. Bar 25&#x02009;&#x003bc;. Right panel. Scatter&#x02010;plot graph showing bronchial wall thickness. (F) Effect of AP20187 treatment on pulmonary fibrosis. Left panel: Representative Sirus&#x02010;Red stained sections of lung from different group of mice. Bar&#x02009;=&#x02009;200&#x02009;&#x003bc;. Right panel. Scatter plot showing Ashcroft score. (G) Relative expression of the pulmonary fibrosis markers Coll3 and pSmad3 in whole lung homogenates as assessed by western blotting. The protein level of Coll3 was normalized to beta Actin and thatt of pSmad3 was normalized to Smad3. (B&#x02013;G) Graphs represent individual values per mice and the mean&#x02009;&#x000b1;&#x02009;SEM (<italic toggle="yes">n</italic>&#x02009;=&#x02009;7&#x02013;8). One of two representative experiments is shown. Significant differences was determined using the Mann&#x02013;Whitney <italic toggle="yes">U</italic> test (*<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05, **<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01, ***<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.001, ****<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.001).</p></caption><graphic xlink:href="ACEL-24-e70140-g005" position="anchor" id="jats-graphic-9"/></fig></sec><sec id="acel70140-sec-0006"><label>2.4</label><title>The Removal of p16&#x02010;Expressing Cells Does Not Alter the Early Lung Response to <styled-content style="fixed-case" toggle="no">IAV</styled-content> Infection</title><p>The ablation of virus&#x02010;induced senescent cells has been shown to decrease the pulmonary viral load and/or inflammatory marker expression soon after a SARS&#x02010;CoV&#x02010;2 infection (Lee et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0026" ref-type="bibr">2021</xref>; Tsuji et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0045" ref-type="bibr">2022</xref>; Aguado et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0001" ref-type="bibr">2023</xref>). To investigate whether the protection against the above&#x02010;described long&#x02010;term effects of IAV was due to an effect during the early phases of infection, AP20187&#x02010;treated p16&#x02010;ATTAC mice were analyzed on 7 dpi (the peak of the inflammatory response). Compared with vehicle&#x02010;treated mice, AP20187&#x02010;treated mice had a slightly but significantly higher pulmonary load of IAV (Figure&#x000a0;<xref rid="acel70140-fig-0005" ref-type="fig">5A</xref>, left panel, in a quantitative RT&#x02010;PCR). Expression of <italic toggle="yes">Isg15</italic> (but not <italic toggle="yes">Ifnb</italic> nor <italic toggle="yes">Oas3</italic>) was significantly elevated upon treatment with AP20187 (Figure&#x000a0;<xref rid="acel70140-fig-0005" ref-type="fig">5A</xref>, right panels). Furthermore, the depletion of p16&#x02010;expressing cells did not change the pulmonary expression of transcripts encoding inflammatory markers like interleukin (IL)&#x02010;6, IL&#x02010;1&#x003b2;, and CCL2 (Figure&#x000a0;<xref rid="acel70140-fig-0005" ref-type="fig">5B</xref>). It is well known that influenza disrupts the epithelial barrier (Short et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0041" ref-type="bibr">2016</xref>). The IAV&#x02010;induced reduction in the expression of epithelial cell markers (such as zonula occludens&#x02010;1 (encoded by <italic toggle="yes">Tjp1</italic>) and the tight junction protein occludin (encoded by <italic toggle="yes">Ocln</italic>) was not modified by AP20187 treatment (Figure&#x000a0;<xref rid="acel70140-fig-0005" ref-type="fig">5C</xref>)). Inflammatory monocytes play a key role in pulmonary pathogenesis during influenza (Schmit et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0038" ref-type="bibr">2022</xref>). As expected, the recruitment of inflammatory monocytes/macrophages to the lungs was intense on 7 dpi&#x02014;particularly in the perivascular and peribronchial areas (Figure&#x000a0;<xref rid="acel70140-fig-0005" ref-type="fig">5D,E</xref>). Most of these cells were p16&#x02010;negative at this time point. Accordingly, AP20187 treatment failed to significantly lower the number of inflammatory monocytes/macrophages (Figure&#x000a0;<xref rid="acel70140-fig-0005" ref-type="fig">5D,E</xref>). We conclude that the removal of p16&#x02010;expressing cells does not affect the early, acute response to influenza.</p><fig position="float" fig-type="FIGURE" id="acel70140-fig-0005"><label>FIGURE 5</label><caption><p>Consequences of senescent cells removal on the acute phase response of influenza. Lungs from vehicle&#x02010;treated and AP20187&#x02010;treated mice were collected on 7&#x02009;dpi. (A) Viral load (left panel) and the interferon&#x02010;stimulated genes <italic toggle="yes">Isg15</italic>, <italic toggle="yes">Oas3</italic> and <italic toggle="yes">Ifnb</italic> were quantified by quantitative RT&#x02010;qPCR. (B, C) mRNA copy numbers (for inflammatory genes in panel B and for genes related to barrier functions in panel C) were quantified by RT&#x02010;qPCR. (A&#x02013;C) The data are expressed as the mean&#x02009;&#x000b1;&#x02009;SD fold change relative to average gene expression in mock&#x02010;infected animals. (D Left panel, Representative micrographs showing CD68&#x02010;labeled lungs from mock&#x02010;infected and IAV&#x02010;infected (vehicle and AP20187&#x02010;treated) p16&#x02010;ATTAC mice (magnification: &#x000d7;2.5). Left panel, The percentage of CD68&#x02010;postive cells is indicated for each group. (E) Lungs were co&#x02010;labeled with anti&#x02010;CD68 and anti&#x02010;p16 antibodies. (A&#x02013;D) Graphs represent individual values per mice and the mean&#x02009;&#x000b1;&#x02009;SD (<italic toggle="yes">n</italic>&#x02009;=&#x02009;6&#x02013;8). One of two representative experiments is shown. Significant differences were determined using the two&#x02010;tailed Mann&#x02013;Whitney <italic toggle="yes">U</italic> test (A&#x02013;C) or using a one&#x02010;way ANOVA followed by Bonferroni post hoc test (D) (*<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05, **<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01, ****<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.0001).</p></caption><graphic xlink:href="ACEL-24-e70140-g002" position="anchor" id="jats-graphic-11"/></fig></sec><sec id="acel70140-sec-0007"><label>2.5</label><title>Pharmacological Elimination of Senescent Cells Favors Airway Epithelial Repair Post&#x02010;Influenza</title><p>The use of senolytic drugs is a potentially feasible clinical approach for reducing the harmful effects of senescent cells (Justice et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0019" ref-type="bibr">2019</xref>; Chaib et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0006" ref-type="bibr">2022</xref>). To determine whether the pharmacological elimination of senescent cells had much the same effects as genetic senolysis in p16&#x02010;ATTAC mice, wild type mice were treated with ABT&#x02010;263 (navitoclax). The latter drug induces senescent cell apoptosis by counteracting the anti&#x02010;apoptotic function of B cell lymphoma&#x02010;2 (Bcl&#x02010;2) family members (Zhu et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0050" ref-type="bibr">2016</xref>). The oral administration of ABT&#x02010;263 was initiated 24 h after the start of the IAV infection and continued until the end of the experiment (28 dpi). As assessed by Western blotting, ABT&#x02010;263 efficiently reverted the virus&#x02010;induced expression of the senescence markers p16, p21, and gamma&#x02010;H2A.X in lung extracts (Figure&#x000a0;<xref rid="acel70140-fig-0006" ref-type="fig">6A</xref>, Figure&#x000a0;<xref rid="acel70140-supitem-0005" ref-type="supplementary-material">S5A</xref>). In line with these data, immunofluorescence staining revealed a reduction (but not total abrogation) in the number of p16&#x02010; and p21&#x02010;positive cells in the lung parenchyma and bronchi (Figure&#x000a0;<xref rid="acel70140-supitem-0005" ref-type="supplementary-material">S5B,C</xref>). ABT&#x02010;263 treatment did not alter body weight loss and recovery (Figure&#x000a0;<xref rid="acel70140-supitem-0005" ref-type="supplementary-material">S5D</xref>), slightly reduced the viral load (Figure&#x000a0;<xref rid="acel70140-fig-0006" ref-type="fig">6B</xref>) but had no significant effects on the expression of transcripts encoding ISGs, inflammatory genes, and epithelial barrier markers (7 dpi, Figure&#x000a0;<xref rid="acel70140-supitem-0005" ref-type="supplementary-material">S5E</xref> and not shown). Quantification of IL&#x02010;6, IL&#x02010;1&#x003b2;, TNF&#x02010;&#x003b1; and IFN&#x02010;gamma proteins in lung extracts confirmed the lack of anti&#x02010;inflammatory effect of ABT&#x02010;263 (Figure&#x000a0;<xref rid="acel70140-supitem-0005" ref-type="supplementary-material">S5F</xref>).</p><fig position="float" fig-type="FIGURE" id="acel70140-fig-0006"><label>FIGURE 6</label><caption><p>Consequences of ABT&#x02010;263 treatment on lung sequelae post&#x02010;influenza. (A) Expression of p16, p21 protein and <bold>&#x02665;</bold>&#x02010;H2AX in IAV&#x02010;infected whole lung homogenates as assessed by western blotting (28&#x02009;dpi). The relative protein levels are normalized to beta&#x02010;Actin (<italic toggle="yes">n</italic>&#x02009;=&#x02009;5&#x02013;6). (B) Viral load as assessed by quantitative RT&#x02010;PCR (7&#x02009;dpi). (C, D) Left panel. Lung sections (28 dpi) were stained with hematoxylin/eosin (C) or Sirius red (D) (bar&#x02009;=&#x02009;200&#x02009;&#x003bc;). Right panel. Scatter plot showing mean liner intercept (MLI) and parenchymal fibrosis quantification. (E, F) Effect of senescent cells elimination on bronchial regeneration (bar&#x02009;=&#x02009;100&#x02009;&#x003bc;) (28&#x02009;dpi). (E) Representative micrographs showing immunofluorescence of p16 (white) in lung cells of vehicle&#x02010;treated and ABT&#x02010;263&#x02010;treated mice. Blue&#x02013;DAPI nuclear staining. The zoomed areas are indicated by rectangles. Bar&#x02014;100 &#x003bc;m. (F) Left panel, Representative micrographs of H&#x00026;E&#x02010;stained lung sections. Right panel, Scatter&#x02010;plot graph showing bronchial wall thickness. (A&#x02013;F) Graphs represent individual values per mice and the mean&#x02009;&#x000b1;&#x02009;SD (<italic toggle="yes">n</italic>&#x02009;=&#x02009;4&#x02013;8). Significant differences was determined using the Mann&#x02013;Whitney <italic toggle="yes">U</italic> test (*<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05, **<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01).</p></caption><graphic xlink:href="ACEL-24-e70140-g004" position="anchor" id="jats-graphic-13"/></fig><p>We then analyzed the potential effect of senolysis on long&#x02010;term pulmonary sequelae. In contrast to the p16&#x02010;ATTAC system, recurrent ABT&#x02010;263 treatment did not prevent the development of lung emphysema or lung fibrosis on 28&#x02009;dpi (Figure&#x000a0;<xref rid="acel70140-fig-0006" ref-type="fig">6C,D</xref>). We then investigated whether ABT&#x02010;263 inoculation impacts the airway epithelium repair. Interestingly, ABT&#x02010;263 treatment led to complete recovery of the airway epithelium on 28 dpi, together with the elimination of p16&#x02010;positive cells in the airway walls (Figure&#x000a0;<xref rid="acel70140-fig-0006" ref-type="fig">6E,F</xref>). We conclude that the pharmacological depletion of senescent cells by means of ABT&#x02010;263 favors airway epithelial repair during influenza.</p></sec><sec id="acel70140-sec-0008"><label>2.6</label><title>Elimination of p16&#x02010;Positive Cells During the Recovery Phase of Influenza Ameliorates Bronchial Epithelium Recovery</title><p>A question of clinical importance is whether early or late removal of senescent cells can improve pulmonary sequelae post&#x02010;influenza. As senescent (p16&#x02010;positive) cells persist after the clearance of the virus, we investigated the possibility that their genetic removal at late time points could have an impact on lung sequelae. To this end, p16&#x02010;ATTAC mice were treated with AP20187 from 15 dpi to the sacrifice at 28 dpi (AP D1&#x02010;15). Another group of mice was treated at the time of the IAV infection to 15&#x02009;dpi (AP D15&#x02010;28). Remarkably, both protocols led to a complete restoration of the bronchial epithelium (Figure&#x000a0;<xref rid="acel70140-fig-0007" ref-type="fig">7A</xref>) and to a trend towards improvement of pulmonary fibrosis (Figure&#x000a0;<xref rid="acel70140-fig-0007" ref-type="fig">7B</xref>). Protection against emphysema was only observed when treatment was initiated at the time of infection but not on 15&#x02009;dpi (Figure&#x000a0;<xref rid="acel70140-fig-0007" ref-type="fig">7C</xref>).</p><fig position="float" fig-type="FIGURE" id="acel70140-fig-0007"><label>FIGURE 7</label><caption><p>Consequences of senescent cells elimination during the early and recovery phases of influenza on lung sequelae post&#x02010;influenza. p16&#x02010;ATTAC mice were treated with AP20187 from 1 to 15&#x02009;dpi (D1&#x02010;15) or from 15 to 28&#x02009;dpi (D15&#x02010;28). Lungs from vehicle&#x02010;treated and AP20187&#x02010;treated mice were collected on 28&#x02009;dpi. (A) Left panel, Effect of AP treatment on bronchial regeneration. Representative micrographs showing bronchial wall (hematoxylin/eosin staining, bar&#x02009;=&#x02009;50&#x02009;&#x003bc;). (B) Left panel, Effect of AP treatment on pulmonary fibrosis. Representative Sirius&#x02010;Red stained sections of lung from different group of mice. Bar&#x02009;=&#x02009;50&#x02009;&#x003bc;. (C) Left panel, Effect of AP20187 treatment on lung emphysema (hematoxylin/eosin staining, bar&#x02009;=&#x02009;200&#x02009;&#x003bc;). (A&#x02013;C) Graphs represent individual values per mice and the mean&#x02009;&#x000b1;&#x02009;SEM (<italic toggle="yes">n</italic>&#x02009;=&#x02009;4&#x02013;9). Significant differences were determined using a one&#x02010;way ANOVA followed by Bonferroni post hoc test (*<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05, **<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01, ****<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.001).</p></caption><graphic xlink:href="ACEL-24-e70140-g003" position="anchor" id="jats-graphic-15"/></fig></sec></sec><sec sec-type="discussion" id="acel70140-sec-0009"><label>3</label><title>Discussion</title><p>Acute viral pneumonia leads to prolonged pulmonary damage as a result of excessive inflammation and/or defective repair processes (Herold et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0014" ref-type="bibr">2015</xref>; Narasimhan et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0032" ref-type="bibr">2024</xref>). The mechanisms underlying these defective repair processes remain to be fully determined. Our findings substantially expand the understanding of how respiratory viruses induce long&#x02010;term sequelae in lungs. In our preclinical model of influenza, lung emphysema and fibrotic lesions developed on 28&#x02009;dpi and then persisted until 90&#x02009;dpi. In parallel, the airways completely lacked epithelium on 28&#x02009;dpi, and some sites remained denuded at 90 dpi. Concomitantly with these structural changes, senescent cells accumulated in lungs. In line with other reports (Schulz et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0039" ref-type="bibr">2023</xref>; Lv et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0030" ref-type="bibr">2022</xref>; Kulkarni et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0023" ref-type="bibr">2019</xref>), p16&#x02010; and p21&#x02010;positive cells appeared at early time points. This occurred with the increase in gamma&#x02010;H2A.X, consistent with a DNA damage response considered a primary mechanism of virus&#x02010;induced lung cell senescence and known to be induced by IAV (Li et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0028" ref-type="bibr">2015</xref>). At 14&#x02009;dpi, p16&#x02010;positive cells, mostly endothelial cells and alveolar type II cells&#x02014;both of which are involved in the structural maintenance of the lung&#x02014;were distributed throughout the lung parenchyma. In parallel, senescent macrophages were present in the peribronchial and perivascular areas. Cellular senescence persisted after 28 dpi (when the virus was no longer detected) suggesting a paracrine effect of SASP on senescence (Schulz et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0039" ref-type="bibr">2023</xref>). The coincidence between the accumulation of senescent cells and the onset of the lung repair process suggested that the two phenomena are functionally connected. Interestingly, the bronchial walls at the denuded sites stained positive for p16, which suggests that persistent p16&#x02010;expressing cells have a negative effect on the epithelial repair process. Consistent with these observations, mice in which senescent cells had been eliminated (using a suicide gene strategy in p16&#x02010;ATTAC mice or treatment with the senolytic drug ABT263 in wild&#x02010;type mice) showed almost complete recovery of the airway epithelium on 28 dpi. This observation indicates that the clearance of senescent cells accelerated the airway epithelium repair process. This is of major importance, given the role of airway epithelial cells as a barrier to secondary bacterial or fungal infections&#x02014;a major cause of death in patients admitted for acute respiratory failure (McCullers&#x000a0;<xref rid="acel70140-bib-0031" ref-type="bibr">2014</xref>). Moreover, delayed repair of the bronchial epithelium may favor the induction of chronic bronchitis, with persistent coughing and a potential exacerbation of asthma (particularly in children). It is well known that macrophages can alter repair processes (Su et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0043" ref-type="bibr">2021</xref>; Pervizaj&#x02010;Oruqaj et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0035" ref-type="bibr">2024</xref>). In our system, p16&#x02010;positive peribronchial macrophages were depleted by AP20187; this suggests that senescent macrophages might have a role in limiting the physiological re&#x02010;epithelization process. The mechanisms underlying this potential negative influence of senescent macrophages remain to be identified.</p><p>Previous studies have shown that the elimination of senescent cells can protect against lung emphysema or pulmonary fibrosis in relevant (non&#x02010;infectious) animal models (Lehmann et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0027" ref-type="bibr">2017</xref>; Schafer et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0037" ref-type="bibr">2017</xref>; Kaur et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0021" ref-type="bibr">2023</xref>). In the p16&#x02010;ATTAC mice genetic model, the elimination of p16&#x02010;expressing cells prevented the development of both pulmonary emphysema and fibrosis post&#x02010;influenza. This dual effect is suggestive of a common disease mechanism. Several mechanisms might contribute to reducing these long&#x02010;term sequelae in our setting. One might involve the attenuated effect of senescent cell clearance on the early (acute) phase of IAV infection. In our setting, and in line with a previous report (Kakkola et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0020" ref-type="bibr">2013</xref>), the genetic or pharmacological depletion of senescent cells did not strongly affect the viral load (with opposite effect of AP20187 and ABT&#x02010;263). Furthermore, the depletion of senescent cells failed to reduce local inflammation and epithelial damage early after infection. These data suggest that the beneficial role of senescent cell depletion in our setting is not due to inhibition of detrimental inflammatory responses early after infection. Thus, the most likely mechanistic explanation of our present findings involves a dampening effect of senescent cells on lung repair processes. In line, elimination of senescent cells after the acute phase period (from 15&#x02009;dpi to the sacrifice) ameliorated epithelium structures post&#x02010;influenza. As discussed above, senescent macrophages are likely to be important in this setting. Idiopathic pulmonary fibrosis is thought to result from inadequate repair of sustained alveolar epithelial injury by alveolar type II cells. Furthermore, pulmonary emphysema can be induced by the senescence of alveolar type II cells or endothelial cells (Sarker et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0036" ref-type="bibr">2015</xref>; Houssaini et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0017" ref-type="bibr">2018</xref>; Hu et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0018" ref-type="bibr">2024</xref>). Thus, impairment of the repair function of senescent alveolar type II cells and endothelial cells might account for the pulmonary emphysema and fibrosis observed in IAV&#x02010;infected mice. An additional mechanism potentially involved in fibrosis and emphysema might involve senescent macrophages. Macrophages can undergo cellular senescence during a SARS&#x02010;CoV&#x02010;2 infection (Lee et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0026" ref-type="bibr">2021</xref>) and a recent study reported a significant similarity between COVID&#x02010;19&#x02010;associated macrophages and profibrotic macrophage populations identified in idiopathic pulmonary fibrosis (Wendisch et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0048" ref-type="bibr">2021</xref>). IL&#x02010;1&#x003b2; production by (senescent) macrophages might play a role in driving pulmonary fibrotic sequelae post&#x02010;influenza (Narasimhan et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0032" ref-type="bibr">2024</xref>).</p><p>Our results in p16&#x02010;ATTAC mice differed somewhat from those obtained after ABT&#x02010;263 treatment. Indeed, the latter effectively enhanced the bronchial epithelium's recovery but did not reduce lung emphysema or fibrosis. ABT&#x02010;263 targets cells overexpressing the anti&#x02010;apoptotic marker Bcl&#x02010;2. The harmful effects of apoptosis of Bcl&#x02010;2&#x02010;expressing cells and other unexpected effects might mask the potentially beneficial effect of senolysis in our experimental setting. Indeed, it was recently shown that ABT&#x02010;263 favors the development of fibrotic lesions and/or long&#x02010;term SASP production in some situations (Victorelli et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0047" ref-type="bibr">2023</xref>). The development of more targeted senolytics is essential to control pulmonary sequelae post&#x02010;influenza.</p><p>To the best of our knowledge, the present study is the first to have shown that the depletion of senescent cells in young individuals counters the long&#x02010;term sequelae of influenza. This might also be true for infections with other respiratory viruses. The finding that IAV infection can cause long&#x02010;term effects via the persistence of senescent cells is of major clinical importance for both adults and children; IAV infection is common in young infants whose lungs are still maturing. Indeed, it now appears that lung emphysema or chronic obstructive pulmonary disease in many adult patients is the end result of lung function impairments established in young adulthood and that are not greatly accentuated thereafter (Lange et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0024" ref-type="bibr">2015</xref>). The negative effect of senescent cells on the lung repair process might contribute significantly to these impairments in early adulthood. The present study had some limitations. The mouse data should be interpreted with caution. Although post&#x02010;acute sequelae clearly persist, this preclinical model does not replicate all the features of influenza in humans. However, our observations in macaques are consistent with those in mice and thus are more likely to have clinical relevance. It remains to be seen whether the harmful effect of senescent cells on long&#x02010;term lung disorders during influenza translates into worse pulmonary function. Another limitation of the present study relates to our focus on ABT&#x02010;263&#x02014;a drug that targets Bcl&#x02010;2 family proteins. The specific targeting of senescent cells should now be studied using other classes of senolytics. It would be interesting to investigate the senotherapeutic potential of dasatinib (a tyrosine kinase inhibitor) and quercetin (a kinase&#x02010;inhibiting flavonoid) shown to alleviate cellular senescence&#x02010;associated (lung) diseases in humans (Hickson et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0016" ref-type="bibr">2019</xref>; Justice et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0019" ref-type="bibr">2019</xref>). It is noteworthy that the combination of dasatinib and quercetin reduced acute&#x02010;phase lung disease in preclinical models of COVID&#x02010;19 (Lee et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0026" ref-type="bibr">2021</xref>; Pastor&#x02010;Fern&#x000e1;ndez et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0034" ref-type="bibr">2023</xref>). The long&#x02010;term effect of this treatment remains to be determined. In conclusion, our findings suggest that cellular senescence is a potential new target for controlling the long&#x02010;term consequences of influenza virus and potentially other viruses known to induce lung disease post&#x02010;infection. One striking observation was the accelerated recovery of the airway epithelium following the elimination of senescent cells, the role of which is crucial for patient outcomes and the occurrence of pulmonary complications during severe influenza. Therapeutic applications could be expected from these data.</p></sec><sec id="acel70140-sec-0010"><label>4</label><title>Experimental Procedures</title><sec id="acel70140-sec-0011"><label>4.1</label><title>Animal and Ethics</title><p>Specific pathogen&#x02010;free C57BL/6J mice (8&#x02010;10&#x02010;week&#x02010;old, male) were purchased from Janvier (Le Genest&#x02010;St&#x02010;Isle, France). Mice expressing luciferase under the control of the p16 promoter (heterozygous p16LUC/+) mice were obtained from Dr. N. Sharpless (University of North Carolina School of Medicine, Chapel Hill, NC) (Burd et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0004" ref-type="bibr">2013</xref>). Mice expressing a killer gene construct driven by the p16 promoter (p16&#x02010;ATTAC mice) have been described (Born et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0003" ref-type="bibr">2023</xref>). Mice were maintained in a biosafety level 2 facility at the Animal Resource Center at the Institut Pasteur de Lille for at least 1&#x02009;week prior to use to allow appropriate acclimatization. Mice were fed standard rodent chow (SAFE A04) (SAFE, Augy, France) and water <italic toggle="yes">ad libitum</italic>. Experiments in mice complied with current national and institutional regulations and ethical guidelines (Institut Pasteur de Lille/B59&#x02010;350009). Protocols were approved by the regional Animal Experimentation Ethics Committee (Comit&#x000e9; d'Ethique en Exp&#x000e9;rimentation Animale, Hauts de France, CEEA 75) and the French Ministry of Higher Education and Research (Minist&#x000e8;re de l'Education Nationale, de l'Enseignement Sup&#x000e9;rieur et de la Recherche) (authorization numbers: APAFIS#27417&#x02010;2020093019014739 v3). Cynomolgus macaques (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Macaca fascicularis</italic>
+</styled-content>) originating from Mauritian AAALAC certified breeding centers were used in this study. All animals were housed in IDMIT infrastructure facilities (CEA, Fontenay&#x02010;aux&#x02010;roses), under BSL&#x02010;2 and BSL&#x02010;3 containment when necessary (Animal facility authorization #D92&#x02010;032&#x02010;02, Pr&#x000e9;fecture des Hauts de Seine, France) and in compliance with European Directive 2010/63/EU, the French regulations and the Standards for Human Care and Use of Laboratory Animals, of the Office for Laboratory Animal Welfare (OLAW, assurance number #A5826&#x02010;01, US). The protocols were approved by the institutional ethical committee &#x0201c;Comit&#x000e9; d'Ethique en Exp&#x000e9;rimentation Animale du Commissariat &#x000e0; l'Energie Atomique et aux Energies Alternatives&#x0201d; (CEtEA #44) under statement number A18_025. The study was authorized by the &#x0201c;Research, Innovation and Education Ministry&#x0201d; under registration number APAFIS# 17836&#x02010;2018112716574241 v1.</p></sec><sec id="acel70140-sec-0012"><label>4.2</label><title>Reagents</title><p>AP20187 (HY&#x02010;13992, Cliniscience, Nanterre, France) was dissolved in ethanol, then diluted in 10% polyethylene glycol 400% and 0.2% Tween 20. ABT&#x02010;263 (Cliniscience) was dissolved in dimethyl sulfoxide, then diluted in 10% PEG400 and 60% Phosal 50 PG.</p></sec><sec id="acel70140-sec-0013"><label>4.3</label><title>
+<styled-content style="fixed-case" toggle="no">IAV</styled-content> Infection, Bioluminescence Imaging, and Depletion of Senescent Cells</title><p>For infection, mice were anesthetized by intraperitoneal administration of 1.25 mg of ketamine and 0.25 mg of xylazine in 100&#x02009;&#x003bc;L of phosphate buffered saline (PBS), and then intranasally (i.n.) infected with 50&#x02009;&#x003bc;L of PBS containing 100 pfu of H1N1 A/California/04/2009 (pdm09) strain. Mice treated i.n. with PBS served as controls (non&#x02010;infected mice). The appearance of senescent lung cells was detected by bioluminescence tissue imaging using IAV&#x02010;infected heterozygous p16LUC/+ mice. Isoflurane&#x02010;anesthetized mice were injected intravenously with D&#x02010;luciferin substrate (L6882, Sigma, St Quentin Fallavier, France). The bioluminescence signal was acquired during 10&#x02009;min with Photon Imager Optima (Biospace Lab, Paris, France). Results were analyzed using PhotoAcquisition software (Biospace Lab). To genetically eliminate senescent cells, p16&#x02010;ATTAC mice were treated intraperitoneally with AP20187 at 0.5 mg/kg three times a week starting the day before infection until the sacrifice. Mice were also treated between 1 and 15 dpi or between 15 and 28 dpi. To pharmacologically eliminate senescent (Bcl2&#x02010;expressing) cells, mice were administered in a daily manner by oral gavage with ABT&#x02010;263 (50 mg/kg) starting 1&#x02009;day before infection until the sacrifice. Vehicle served as controls. Mice in both groups were sacrificed at different time points post&#x02010;infection. The right lung was quickly removed and immediately snap&#x02010;frozen in liquid nitrogen and then stored at &#x02212;80&#x000b0;C until total RNA extraction for real&#x02010;time polymerase chain reaction analysis. The left lung was fixed by intratracheal infusion of 4% paraformaldehyde aqueous solution at a transpleural pressure of 30&#x02009;cm&#x02009;H<sub>2</sub>O for histological or immunofluorescence studies.</p><p>Adults, female cynomolgus macaques (macaca fascicularis) aged 2&#x02013;3&#x02009;years were exposed to a total dose of 2.1&#x02009;&#x000d7;&#x02009;10<sup>6</sup> pfu of H1N1/2009/Cal07 via the combination of intranasal, oropharyngeal, and intratracheal routes, using atropine (0.04&#x02009;mg&#x02009;kg<sup>&#x02212;1</sup>) for pre&#x02010;medication and ketamine (5&#x02009;mg&#x02009;kg<sup>&#x02212;1</sup>) with medetomidine (0.05&#x02009;mg&#x02009;kg<sup>&#x02212;1</sup>) for anesthesia. Animals were observed daily and clinical exams were performed at baseline and twice weekly on anesthetized animals using ketamine (5&#x02009;mg&#x02009;kg<sup>&#x02212;1</sup>) and medetomidine (0.05&#x02009;mg&#x02009;kg<sup>&#x02212;1</sup>). Body weight was recorded daily Animals were euthanized on 28&#x02009;dpi. PBS&#x02010;treated macaques served as controls. Lung tissues were fixed in 4% PBS buffered formaldehyde for 2&#x02009;days, rinsed in PBS, transferred to ethanol (70%) and then processed into paraffin&#x02010;embedded tissue blocks.</p></sec><sec id="acel70140-sec-0014"><label>4.4</label><title>Transcriptomic Analysis</title><p>For transcriptomic analyses of datasets from IAV&#x02010;infected human bronchial epithelial cells and mouse lungs, data were extracted from the GEO dataset public database, and Gene Set Enrichment Analysis (GSEA) was performed using GSEA v2.0.13 software with default parameters (<ext-link xlink:href="http://www.broadinstitute.org/gsea/" ext-link-type="uri">www.broadinstitute.org/gsea/</ext-link>). GSEA analyses were done on the datasets corresponding to human bronchial epithelial cells (BEAS&#x02010;2B) (GSE71766) and sorted type II alveolar epithelial cells after mouse infection (GSE57008), 3&#x02009;days after IAV infection in both cases.</p></sec><sec id="acel70140-sec-0015"><label>4.5</label><title>Immunofluorescence</title><p>Paraffin&#x02010;embedded sections of lung were deparaffinized using xylene and a graded series of ethanol di&#x02010;lutions then processed for epitope retrieval using Antigen retrieval buffer (100X Tris&#x02010;EDTA buffer, pH 9.0, ab93684, Abcam) according to the manufacturer's instructions. For nuclear immunolabeling, tissues were permeabilized with 0.1% Triton X&#x02010;100 in PBS for 10&#x02009;min. Saturation was achieved using Dako antibody diluents with 10% goat serum. For immunolabeling with primary antibody produced in mouse we used the M.O.M. (mouse on mouse) immunodetection kit, basic (ref. BMK&#x02010;2202, Vector Lab) according to manufacturer instructions. For double staining, first and second primary antibodies were diluted in Dako antibody diluents with 3% goat serum then incubated for 1&#x02009;h at 37&#x000b0;C in a humidified chamber. After PBS washes, the sections were covered with secondary antibody (Dako antibody diluents with 3% of goat serum mixed with mouse or rabbit Alexa Fluor 555 or Alexa Fluor 660 [Thermofisher]) for 40&#x02009;min at 37&#x000b0;C in a humidified chamber. The sections were secured with fluorescent mounting medium containing DAPI and protected with coverslips. Double&#x02010;immunolabeling for p16 and H1N1 HA was performed by using Tyramide SuperBoost Kits with Alexa Fluor Tyramides (B400923 and B40916, Invitrogen) according to manufacturer instructions. Fluorescence was recorded using an Axio Imager M2 imaging microscope (Zeiss, Oberkochen, Germany) and analyzed on digital photographs using Image J software (<ext-link xlink:href="http://imagej.nih.gov/ij" ext-link-type="uri">imagej.nih.gov/ij</ext-link>/). The following primary antibodies were used for immunofluorescence: anti&#x02010;CDKN2A/p16INK4a (1:200 for common immunolabeling and 1:1000 for labelling using tyramide, ab54210, Abcam); anti&#x02010;CD31 (PECAM [platelet endothelial cell adhesion molecule]; 1:1000, ab182981, Abcam); anti&#x02010;CD68 (1:100, ab 283,654, Abcam); anti&#x02010;MUC1(1:200, ab109185, Abcam); anti&#x02010;H1N1 HA (1:1000, PA5&#x02010;34929, Invitrogen). To quantify p16, CD31, Muc1 and CD68&#x02010;positive cells, the entire tissue sections were scanned using Axioscan Z1 (Zeiss, Germany) and then subjected to digital image analysis using QuPath open software for bioimage analysis (<ext-link xlink:href="https://qupath.github.io" ext-link-type="uri">https://qupath.github.io</ext-link>). Cells were identified and counted by DAPI nuclear staining. Cells were classified as either p16 positive or negative based on the average intensity of nuclear Alexa 630 staining, then classified as either CD31, Muc1, CD68 positive or negative based on the average intensity of cytosolic Alexa 555 staining. Double&#x02010;labeled cells were identified by nuclear 630 and cytosolic 555 average intensity.</p></sec><sec id="acel70140-sec-0016"><label>4.6</label><title>Immunohistochemistry</title><p>Briefly, paraffin&#x02010;embedded lung sections were deparaffinized using the PT Module (Epredia) and Dewax and HIER Buffer H, pH 9.0 (TA&#x02010;999&#x02010;DHBH, Epredia) according to the manufacturer's instructions. Immunohistochemical labelling was performed on the Autostainer 360&#x02010;2D (Epredia). After PBS&#x02010;Tween 20 buffer (PBT010, SkyTek Laboratories) washed, slides were treated with Peroxide Block solution (ACA500, SkyTek Laboratories). The nuclei were then permeabilized with 0.1% Triton X&#x02010;100 in PBS for 10&#x02009;min. SkyTek Laboratories' EZ Block solution (EZB125) was used to reach saturation. For immunolabeling, sections were incubated with the primary antibody diluted in Normal Antibody Diluent (ABB 500, EZB 125, SkyTek Laboratories). The following primary antibodies were used: rabbit anti&#x02010;p21 polyclonal antibody (28248&#x02010;1&#x02010;AP, Proteintech, 1:200), rabbit anti&#x02010;53BP1 polyclonal antibody (NB100&#x02010;304, Novusbio, 1:200) and rabbit monoclonal anti&#x02010;phospho&#x02010;Histone H2A.X antibody (20E3, #9718, 1:500, Cell signaling Technology). The sections were then washed with PBST buffer and incubated with the anti&#x02010;rabbit HRP&#x02010;labeled polymer (K4003, Dako). The sections were then washed, incubated with DAB working solution (ImmPACT DAB EqV, Peroxidase substrate, SK&#x02010;4103, Vector Laboratories), and rinsed twice with distilled water. The nuclei were stained using hematoxylin (HAQ500, SkyTek Laboratories). The sections were then rinsed twice with water and a bluing solution (0.1%) of sodium bicarbonate. The slides were then dehydrated, cleared, secured with a permanent, non&#x02010;aqueous medium, and covered with coverslips for protection. To quantify p21&#x02010; and 53BP1&#x02010;positive cells, the entire tissue sections were scanned using Axioscan Z1 (Zeiss, Germany) and then subjected to digital image analysis using QuPath open software for bioimage analysis (<ext-link xlink:href="https://qupath.github.io" ext-link-type="uri">https://qupath.github.io</ext-link>). Cells were classified as either positive or negative based on the average intensity of nuclear DAB staining.</p></sec><sec id="acel70140-sec-0017"><label>4.7</label><title>Histological Analysis</title><p>For morphometry studies, 5 &#x003bc;m&#x02010;thick sagittal sections along the greatest axis of the left lung were cut in a systematic manner. Lung emphysema was measured using mean linear intercept methods on hematoxylin&#x02013;eosin (H&#x00026;E) coloration. Briefly, 20 fields/animal light microscope fields at an overall magnification of 500 were overlapped with a 42&#x02010;point, 21&#x02010;line eyepiece according to a systematic sampling method from a random starting point. MLI measurement was performed by an independent operator using semi&#x02010;automated measurement of MLI. Both methods (manual and semi&#x02010;automated) performed by two independent observers provided the same results. To measure bronchial epithelial thickness, the entire tissue sections were scanned using Axioscan Z1 (Zeiss, Germany) and then epithelial thickness was measured using ZEN 3.0 software (ZEISS, Rueil Malmaisson, France) for bioimage analysis. The samples were examined microscopically and morphometrically by two investigators who were unaware of the origin of the material. For each animal, at least 10 transversally cut terminal bronchioles with an adequate cross&#x02010;sectional profile (less than 10% of variation in maximal and minimal diameter) were measured, and only airways with a visible full perimeter were analyzed. The average epithelium thickness was determined by measuring the distance between the basal membrane limit and the apical membrane limit in at least 10 regions of bronchia. Values measured for each of the 10 airways were averaged to provide a single data point for each animal. Lung fibrosis was quantified on lung sections stained with Sirius Red (Picro Sirius Red Stain Kit, ab150681, Abcam, Cambridge, UK) using the modified Ashcroft scale. Briefly, the lungs were scanned microscopically with a 20&#x02010;fold objective, which allowed the evaluation of fine structures while also providing a sufficiently broad view. The entire section was examined by inspecting each field in a raster pattern. Areas with dominating tracheal or bronchial tissue were omitted. The grades were summarized and divided by the number of fields to obtain a fibrotic index for the lung.</p></sec><sec id="acel70140-sec-0018"><label>4.8</label><title>Western Blotting</title><p>Lung extracts were prepared as described (Delval et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0008" ref-type="bibr">2023</xref>). Proteins were then separated using 12 or 15% SDS&#x02010;PAGE and then transferred from the gel to a PVDF membrane. The antibodies used are as follows: anti&#x02010;&#x003b2;&#x02010;actin (A1978, Sigma Aldrich); anti&#x02010;&#x003b3;&#x02010;H2AX (Ser139; #9718, Cell Signaling Technology); anti&#x02010;CDKN2A/p16INK4a (#PA5&#x02010;20379, Thermo Fisher Scientific); anti&#x02010;CDKN1A/p21 (#ab 8224, Abcam); anti&#x02010;collagen I (Col1A1) (#ab260043, Abcam); anti&#x02010;collagen III (#ab184993, Abcam); anti&#x02010;phospho&#x02010;Smad3 (Ser423/425) (#9520, Cell Signaling); and anti&#x02010;Smad3 (#9523, Cell Signaling). The detection was made by using the appropriate horseradish peroxidase&#x02010;conjugated secondary antibody (Sigma Merck). The signal was detected using an enhanced chemiluminescence detection system (GE Healthcare). The unsaturated images were acquired using a ChemiDoc MP imaging system (Bio&#x02010;Rad), and the signal densities were quantified using Image Studio Lite ver 5.2 (LI&#x02010;COR). To normalize, an antibody directed against &#x003b2; actin (#4970, Cell Signaling) was used.</p></sec><sec id="acel70140-sec-0019"><label>4.9</label><title>Quantification of Viral Load and Determination of Gene Expression by Quantitative <styled-content style="fixed-case" toggle="no">RT</styled-content>&#x02010;<styled-content style="fixed-case" toggle="no">PCR</styled-content>
+</title><p>Viral load in the lungs was determined by quantifying viral RNA encoding the M1 protein (segment 7) (Heumel et&#x000a0;al.&#x000a0;<xref rid="acel70140-bib-0015" ref-type="bibr">2024</xref>). RNA was reverse&#x02010;transcribed with SuperScript II Reverse Transcriptase (Invitrogen, Waltham, MA) using primers specific for M1 (5&#x02032;&#x02010;TCTAACCGAGGTCGAAACGTA&#x02010;3&#x02032;). Quantitative PCR was performed using TaqMan Universal PCR Master Mix (Applied Biosystems, Waltham, MA), using primers for M1 (Table&#x000a0;<xref rid="acel70140-tbl-0001" ref-type="table">1</xref>) and M1&#x02010;specific TaqMan probe (FAM) 5&#x02032;&#x02010;TTTGTGTTCACGCTCACCGTGCC&#x02010;3&#x02032; (TAMRA). Amplification was performed using the QuantStudio 5 K Flex Real&#x02010;Time PCR System (Applied Biosystems). Assessment of gene expression was performed by quantitative RT&#x02010;PCR using standard procedures. RNA was reverse&#x02010;transcribed using a High&#x02010;Capacity cDNA Archive Kit (Life Technologies, Carlsbad, CA, USA). The resulting cDNA was amplified using SYBR Green&#x02010;based real&#x02010;time PCR and the QuantStudio 5 K Flex Real&#x02010;Time PCR System (Applied Biosystems). The primers used are listed in Table&#x000a0;<xref rid="acel70140-tbl-0001" ref-type="table">1</xref>. Relative mRNA levels were determined according to the 2<sup>&#x02212;&#x00394;&#x00394;</sup>Ct (cycle thresholds) method by comparing (i) the PCR Ct for the gene of interest and the housekeeping gene (&#x00394;Ct) and (ii) the &#x00394;Ct values for the treated and control groups (&#x00394;&#x00394;Ct). Data were normalized against the expression of the <italic toggle="yes">Gapdh g</italic>ene and expressed as fold&#x02010;change over the mean gene expression level in mock&#x02010;treated mice.</p><table-wrap position="float" id="acel70140-tbl-0001" content-type="TABLE"><label>TABLE 1</label><caption><p>Sequences of oligonucleotides used in this study.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><tbody valign="top"><tr><td align="left" rowspan="2" valign="top" colspan="1">
+<italic toggle="yes">Gapdh</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Forward 5&#x02032;&#x02010;GCAAAGTGGAGATTGTTGCCA&#x02010;3&#x02032;</td><td align="center" rowspan="2" valign="top" colspan="1">
+<italic toggle="yes">Oas3</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Forward 5&#x02032;&#x02010;GTGGCACCGATGTCGAACTC&#x02010;3&#x02032;</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Reverse 5&#x02032;&#x02010;GCCTTGACTGTGCCGTTGA&#x02010;3&#x02032;</td><td align="center" valign="top" rowspan="1" colspan="1">Reverse 5&#x02019;&#x02010;AGCAACATTCGCATGGCA&#x02010;3&#x02032;</td></tr><tr><td align="left" rowspan="2" valign="top" colspan="1">
+<italic toggle="yes">Ccl2</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Forward 5&#x02032;&#x02010;GCAGCAGGTGTCCCAAAGAA&#x02010;3&#x02032;</td><td align="center" rowspan="2" valign="top" colspan="1">
+<italic toggle="yes">Ifnb</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Forward 5&#x02032;&#x02010;TGGGTGGAATGAGACTATTGTTG&#x02010;3&#x02032;</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Reverse 5&#x02032;&#x02010;TCATTTGGTTCCGATCCAGGT&#x02010;3&#x02032;</td><td align="center" valign="top" rowspan="1" colspan="1">Reverse 5&#x02032;&#x02010;CTCCCACGTCAATCTTTCCTC&#x02010;3&#x02032;</td></tr><tr><td align="left" rowspan="2" valign="top" colspan="1">
+<italic toggle="yes">Il1b</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Forward 5&#x02032;&#x02010;TCGTGCTGTCGGACCCATA&#x02010;3&#x02032;</td><td align="center" rowspan="2" valign="top" colspan="1">
+<italic toggle="yes">Ocln</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Forward 5&#x02032;&#x02010;AGCAGCCCTCAGGTGACTGTTATT&#x02010;3&#x02032;</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Reverse 5&#x02032;&#x02010;GTCGTTGCTTGGTTCTCCTTGT&#x02010;3&#x02032;</td><td align="center" valign="top" rowspan="1" colspan="1">Reverse 5&#x02032;&#x02010;ACGACGTTAACTCCTGAACAAGCA&#x02010;3&#x02032;</td></tr><tr><td align="left" rowspan="2" valign="top" colspan="1">
+<italic toggle="yes">Il6</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Forward 5&#x02032;&#x02010;CAACCACGGCCTTCCCTACT&#x02010;3&#x02032;</td><td align="center" rowspan="2" valign="top" colspan="1">
+<italic toggle="yes">Tpj1</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Forward 5&#x02032;&#x02010;AGGTCTTCGCAGCTCCAAGAGAAA&#x02010;3&#x02032;</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Reverse 5&#x02032;&#x02010;CCACGATTTCCCAGAGAACATG&#x02010;3&#x02032;</td><td align="center" valign="top" rowspan="1" colspan="1">Reverse 5&#x02032;&#x02010;ATCTGGCTCCTCTCTTGCCAACTT&#x02010;3&#x02032;</td></tr><tr><td align="left" rowspan="2" valign="top" colspan="1">
+<italic toggle="yes">Isg15</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Reverse 5&#x02032;&#x02010;GGCCACAGCAACATCTATGAGG&#x02010;3&#x02032;</td><td align="center" rowspan="2" valign="top" colspan="1">
+<italic toggle="yes">IAV</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Forward 5&#x02032;&#x02010;AAGAACAATCCTGTCACCTCTGA&#x02010;3&#x02032;</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Reverse 5&#x02032;&#x02010;CTCGAAGCTCAGCCAGAACTG&#x02010;3&#x02032;</td><td align="center" valign="top" rowspan="1" colspan="1">Reverse 5&#x02032;&#x02010;CAAAGCGTCTACGCTGCAGTCC&#x02010;3&#x02032;</td></tr></tbody></table></table-wrap></sec><sec id="acel70140-sec-0020"><label>4.10</label><title>Quantification of Cytokines in Lungs</title><p>Lung extracts were lysed in cold RIPA buffer (50&#x02009;mM Tris&#x02013;HCl pH 7.4, 150&#x02009;mM NaCl, 1&#x02009;mM EDTA, 1% Triton X&#x02010;100), 0.1% sodium deoxycholate supplemented with 1&#x02009;mM PMSF and protease inhibitors (Roche Diagnostics, Basel, Switzerland), and centrifuged at 10000<italic toggle="yes">g</italic> for 5&#x02009;min at 4&#x000b0;C to remove debris. The protein concentrations of clarified lysates were quantified using the PierceTM BCA protein assay kit (ThermoFisher Scientific). Samples were normalized to a single protein concentration (1&#x02009;mg/mL) using the same lysis buffer. Cytokines were quantified as the Olink<sup>R</sup> target 48 mouse cytokine kit exactly as described by the manufacturer (Olink Proteomics AB, Upssala, Sweden).</p></sec><sec id="acel70140-sec-0021"><label>4.11</label><title>Statistical Analysis</title><p>Statistical analyses were performed using GraphPad Prism 9 software (San Diego, CA). One&#x02010;way or two&#x02010;way ANOVA followed by Bonferroni post hoc test were used to compare the means of more than two independent groups. Comparison between two groups was performed by using the Mann&#x02013;Whitney <italic toggle="yes">U</italic> test. Unless otherwise stated, data are expressed as individual values and mean&#x02009;&#x000b1;&#x02009;SEM or &#x000b1;SD.</p></sec></sec><sec id="acel70140-sec-0023"><title>Author Contributions</title><p>Serge Adnot and Fran&#x000e7;ois Trottein conceived and supervised the study. Larissa Lipskaia, Lou Delval, Valentin Sencio, Serge Adnot, and Fran&#x000e7;ois Trottein designed the experiments, and Lou Delval, Valentin Sencio, and Fabiola Silva Angulo performed the animal experiments. Larissa Lipskaia, Lou Delval, and Vincent Gros performed immunohistochemistry and immunofluorescence. Larissa Lipskaia, Amal Houssaini, Emmanuelle Born, Elisabeth Marcos, Shariq Abid, and Mira Goekyildirim managed the lung preparations, interpretation of lung structure, and assessment of pulmonary biological parameters. Amal Houssaini performed the western blotting; Lou Delval and S&#x000e9;verine Heumel performed the RT&#x02010;PCR. Jean Michel Flaman and David Bernard analyzed the transcriptomic data. Vanessa Contreras and Roger Le Grand performed the experiments in macaques. Larissa Lipskaia, Lou Delval, Valentin Sencio, David Bernard, Fran&#x000e7;ois Trottein, and Serge Adnot analyzed the resulting data. Larissa Lipskaia designed the figures, and Fran&#x000e7;ois Trottein and Serge Adnot drafted the manuscript. All the authors revised the manuscript and provided critical comments. Fran&#x000e7;ois Trottein and Serge Adnot obtained funding.</p></sec><sec sec-type="COI-statement" id="acel70140-sec-0024"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="acel70140-supitem-0001" position="float" content-type="local-data"><caption><p>
+<bold>Figure S1.</bold> Induction of lung cell senescence following IAV infection in mice. Mice were intranasally (i.n.) infected with 50&#x02009;&#x003bc;L of PBS containing (or not, in a mock sample) 100 p.f.u. of H1N1 A/California/04/2009 (pdm09). (A) Infected mice were sacrificed at different time points and viral load was measured in the whole lungs by quantitative RT&#x02010;PCR. Graphs represent individual values per mice and the mean &#x000b1; SD (<italic toggle="yes">n</italic>&#x02009;=&#x02009;5&#x02013;6). The dashed line indicates the limit of detection. On 28&#x02009;dpi, no viral transcript was detected (not shown). Significant differences were determined using a one&#x02010;way ANOVA followed by Bonferroni post hoc test. (B) Body weight loss and body weight regain during the course of infection (mean &#x000b1; SD) (<italic toggle="yes">n</italic>&#x02009;=&#x02009;8/group). (C) Thoracic bioluminescence of IAV&#x02010;infected p16luc/+ heterozygous mice. (D) Expression of Glb1 protein in IAV&#x02010;infected whole lung homogenates as assessed by western blotting. Representative western blottings are shown. The relative protein levels are normalized to &#x003b2; actin (mean&#x02009;&#x000b1;&#x02009;SEM, <italic toggle="yes">n</italic>&#x02009;=&#x02009;4&#x02013;7). (E) Representative micrographs showing 53BP1 expression by immunohistochemistry. Right panels, Scatter&#x02010;plot graphs representing the percentage of p53BP1&#x02010;positive cells (mean&#x02009;&#x000b1;&#x02009;SEM, <italic toggle="yes">n</italic>&#x02009;=&#x02009;3&#x02013;9). Significant differences were determined using a one&#x02010;way ANOVA followed by Bonferroni post hoc test (*<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05, **<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01, ***<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.001, ****<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.0001).</p></caption><media xlink:href="ACEL-24-e70140-s005.pdf"/></supplementary-material><supplementary-material id="acel70140-supitem-0002" position="float" content-type="local-data"><caption><p>
+<bold>Figure S2.</bold> Pathological manifestations in the lungs of cynomolgus macaques following an IAV infection. (A) Histological (H&#x00026;E staining) analysis (mock and 28&#x02009;dpi). (B) Identification of senescent cells by immunofluorescence with p16 (red) (mock and 28&#x02009;dpi). Blue&#x02014;DAPI nuclear staining, green&#x02014;elastin autofluorescence. Scales are indicated. Senescent cells were identified in the area of fibrosis and alveolar enlargement (upper panel, A and B), in the zone of bronchial epithelium destruction (middle panel A and B), and around damaged pulmonary vessels (lower panel, A and B). EpC&#x02014;bronchial epithelial cells; EC&#x02014;vascular endothelial cells.</p></caption><media xlink:href="ACEL-24-e70140-s001.pdf"/></supplementary-material><supplementary-material id="acel70140-supitem-0003" position="float" content-type="local-data"><caption><p>
+<bold>Figure S3.</bold> Enrichment in expression of genes involved in cellular senescence and aging in human bronchial epithelial cells and mouse lungs infected by IAV. Data were extracted from public database and GSEA were performed using the GSEA v2.0.13 software using default parameters. All gene set files for this analysis were obtained from GSEA website (<ext-link xlink:href="http://www.broadinstitute.org/gsea/" ext-link-type="uri">www.broadinstitute.org/gsea/</ext-link>). (A, B) Human bronchial epithelial cells (BEAS&#x02010;2B) were infected with IAV. Data were extracted from the public transcriptomic dataset GSE71766. GSEA analysis displayed expression enrichment in cellular senescence (A) and aging (B) signatures in influenza infected human bronchial epithelial cells 3&#x02009;days post&#x02010;infection. (C, D) Mice were infected with IAV. Three days later, type II alveolar epithelial cells were collected and transcriptome analysis was performed. Data were extracted from public transcriptomic dataset GSE57008. GSEA analysis also displayed expression enrichment in cellular senescence (C) and aging (D) signatures in influenza infected lung mouse cells.</p></caption><media xlink:href="ACEL-24-e70140-s003.pdf"/></supplementary-material><supplementary-material id="acel70140-supitem-0004" position="float" content-type="local-data"><caption><p>
+<bold>Figure S4.</bold> Analysis of lung emphysema and pulmonary fibrosis in IAV&#x02010;infected p16&#x02010;ATTAC mice. (A, B) Lungs were collected on 28 and 90 dpi. Lung sections were stained with hematoxylin/eosin (A) or Sirius red (B) (bar&#x02009;=&#x02009;200&#x02009;&#x003bc;). Left panels, Representative micrographs. Right panels, scatter plot showing mean linear intercept (MLI) and parenchymal fibrosis quantification. (C) Representative western blotting showing the expression of p16, p21, &#x003b3;&#x02010;H2A.X, and beta actin in vehicle and AP20187&#x02010;treated IAV&#x02010;infected mice (28&#x02009;dpi) (whole lung homogenates). (D) Effect of AP20187 treatment on body weight loss and body weight regain during the course of infection (<italic toggle="yes">n</italic>&#x02009;=&#x02009;8/group). (E) Left panel, representative western blotting showing the expression of collagen 1 alpha 1 (Coll1A1), collagen 3 (Coll3), and unphosphorylated and phosphorylated Smad3 (whole lung homogenates). Right panel, Scatter&#x02010;plot graphs representing the relative expression of (<italic toggle="yes">n</italic>&#x02009;=&#x02009;7&#x02010;8/group). Significant differences were determined using a one&#x02010;way ANOVA followed by Bonferroni post hoc test (A, B) or the two&#x02010;tailed Mann&#x02013;Whitney <italic toggle="yes">U&#x02010;</italic>test (E) (*<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05, ***<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.001).</p></caption><media xlink:href="ACEL-24-e70140-s002.pdf"/></supplementary-material><supplementary-material id="acel70140-supitem-0005" position="float" content-type="local-data"><caption><p>
+<bold>Figure S5.</bold> Effect of ABT&#x02010;263 on senescent cell marker expression and on influenza outcomes. (A) Western blotting showing the expression of p16, p21, and &#x003b3;H2AX and &#x003b2;&#x02010;actin in vehicle&#x02010; and ABT&#x02010;263&#x02010;treated mice (28&#x02009;dpi) (whole lung homogenates). (B, C) Elimination of p16&#x02010;positive cells (white) and p21&#x02010;positive cells (brown) by ABT&#x02010;263 as assessed by immunohistochemistry (28 and 7&#x02009;dpi, respectively). Bar&#x02009;=&#x02009;50&#x02009;&#x003bc;. (D) Effect of ABT&#x02010;263 treatment on the kinetics of body weight loss and body weight regain. (E) Expression of ISGs and inflammatory genes by quantitative RT&#x02010;PCR (7 dpi). (F) Quantification of inflammatory cytokines in lung extracts. (D&#x02013;F) <italic toggle="yes">n</italic>&#x02009;=&#x02009;7&#x02010;8/group.</p></caption><media xlink:href="ACEL-24-e70140-s004.pdf"/></supplementary-material></sec></body><back><ack id="acel70140-sec-0022"><title>Acknowledgments</title><p>We thank members of the animal facility of the Institut Pasteur de Lille and from the IDMIT center in CEA (Fontenay&#x02010;aux&#x02010;Roses) for technical assistance. We thank Benoit Delache, Sebastien Langlois, Maxime Potier, and Jean&#x02010;Marie Robert for help with the NHP experiments. Olivia Beseme and Florence Pinet are acknowledged for cytokine quantification (Olink). The authors are grateful to X. Decrouy, L. Wingertsmann, and W. Verbecq&#x02010;Morlot from the Imaging Facility of the IMRB Institute.</p></ack><sec sec-type="data-availability" id="acel70140-sec-0026"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="acel70140-bibl-0001"><title>References</title><ref id="acel70140-bib-0001"><mixed-citation publication-type="journal" id="acel70140-cit-0001">
+<string-name>
+<surname>Aguado</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>A. A.</given-names>
+<surname>Amarilla</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Taherian Fard</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Senolytic Therapy Alleviates Physiological Human Brain Aging and COVID&#x02010;19 Neuropathology</article-title>.&#x0201d; <source>Nature Aging</source>
+<volume>3</volume>: <fpage>1561</fpage>&#x02013;<lpage>1575</lpage>.<pub-id pub-id-type="pmid">37957361</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0002"><mixed-citation publication-type="journal" id="acel70140-cit-0002">
+<string-name>
+<surname>Barnes</surname>, <given-names>P. J.</given-names>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Baker</surname>
+</string-name>, and <string-name>
+<given-names>L. E.</given-names>
+<surname>Donnelly</surname>
+</string-name>. <year>2019</year>. &#x0201c;<article-title>Cellular Senescence as a Mechanism and Target in Chronic Lung Diseases</article-title>.&#x0201d; <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>200</volume>: <fpage>556</fpage>&#x02013;<lpage>564</lpage>.<pub-id pub-id-type="pmid">30860857</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0003"><mixed-citation publication-type="journal" id="acel70140-cit-0003">
+<string-name>
+<surname>Born</surname>, <given-names>E.</given-names>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Lipskaia</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Breau</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Eliminating Senescent Cells Can Promote Pulmonary Hypertension Development and Progression</article-title>.&#x0201d; <source>Circulation</source>
+<volume>147</volume>: <fpage>650</fpage>&#x02013;<lpage>666</lpage>.<pub-id pub-id-type="pmid">36515093</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0004"><mixed-citation publication-type="journal" id="acel70140-cit-0004">
+<string-name>
+<surname>Burd</surname>, <given-names>C. E.</given-names>
+</string-name>, <string-name>
+<given-names>J. A.</given-names>
+<surname>Sorrentino</surname>
+</string-name>, <string-name>
+<given-names>K. S.</given-names>
+<surname>Clark</surname>
+</string-name>, et&#x000a0;al. <year>2013</year>. &#x0201c;<article-title>Monitoring Tumorigenesis and Senescence In&#x000a0;Vivo With a p16(INK4a)&#x02010;Luciferase Model</article-title>.&#x0201d; <source>Cell</source>
+<volume>152</volume>: <fpage>340</fpage>&#x02013;<lpage>351</lpage>.<pub-id pub-id-type="pmid">23332765</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0005"><mixed-citation publication-type="journal" id="acel70140-cit-0005">
+<string-name>
+<surname>Camell</surname>, <given-names>C. D.</given-names>
+</string-name>, <string-name>
+<given-names>M. J.</given-names>
+<surname>Yousefzadeh</surname>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Zhu</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Senolytics Reduce Coronavirus&#x02010;Related Mortality in Old Mice</article-title>.&#x0201d; <source>Science</source>
+<volume>373</volume>: <elocation-id>eabe4832</elocation-id>.<pub-id pub-id-type="pmid">34103349</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0006"><mixed-citation publication-type="journal" id="acel70140-cit-0006">
+<string-name>
+<surname>Chaib</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Tchkonia</surname>
+</string-name>, and <string-name>
+<given-names>J. L.</given-names>
+<surname>Kirkland</surname>
+</string-name>. <year>2022</year>. &#x0201c;<article-title>Cellular Senescence and Senolytics: The Path to the Clinic</article-title>.&#x0201d; <source>Nature Medicine</source>
+<volume>28</volume>: <fpage>1556</fpage>&#x02013;<lpage>1568</lpage>.</mixed-citation></ref><ref id="acel70140-bib-0007"><mixed-citation publication-type="journal" id="acel70140-cit-0007">
+<string-name>
+<surname>Childs</surname>, <given-names>B. G.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Gluscevic</surname>
+</string-name>, <string-name>
+<given-names>D. J.</given-names>
+<surname>Baker</surname>
+</string-name>, et&#x000a0;al. <year>2017</year>. &#x0201c;<article-title>Senescent Cells: An Emerging Target for Diseases of Ageing</article-title>.&#x0201d; <source>Nature Reviews. Drug Discovery</source>
+<volume>16</volume>: <fpage>718</fpage>&#x02013;<lpage>735</lpage>.<pub-id pub-id-type="pmid">28729727</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0008"><mixed-citation publication-type="journal" id="acel70140-cit-0008">
+<string-name>
+<surname>Delval</surname>, <given-names>L.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Hantute&#x02010;Ghesquier</surname>
+</string-name>, <string-name>
+<given-names>V.</given-names>
+<surname>Sencio</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Removal of Senescent Cells Reduces the Viral Load and Attenuates Pulmonary and Systemic Inflammation in SARS&#x02010;CoV&#x02010;2&#x02010;Infected, Aged Hamsters</article-title>.&#x0201d; <source>Nature Aging</source>
+<volume>3</volume>: <fpage>829</fpage>&#x02013;<lpage>845</lpage>.<pub-id pub-id-type="pmid">37414987</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0009"><mixed-citation publication-type="journal" id="acel70140-cit-0009">
+<string-name>
+<surname>Dunning</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>R. S.</given-names>
+<surname>Thwaites</surname>
+</string-name>, and <string-name>
+<given-names>P. J. M.</given-names>
+<surname>Openshaw</surname>
+</string-name>. <year>2020</year>. &#x0201c;<article-title>Seasonal and Pandemic Influenza: 100&#x02009;Years of Progress, Still Much to Learn</article-title>.&#x0201d; <source>Mucosal Immunology</source>
+<volume>13</volume>: <fpage>566</fpage>&#x02013;<lpage>573</lpage>.<pub-id pub-id-type="pmid">32317736</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0010"><mixed-citation publication-type="journal" id="acel70140-cit-0010">
+<string-name>
+<surname>Evangelou</surname>, <given-names>K.</given-names>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Veroutis</surname>
+</string-name>, <string-name>
+<given-names>K.</given-names>
+<surname>Paschalaki</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>Pulmonary Infection by SARS&#x02010;CoV&#x02010;2 Induces Senescence Accompanied by an Inflammatory Phenotype in Severe COVID&#x02010;19: Possible Implications for Viral Mutagenesis</article-title>.&#x0201d; <source>European Respiratory Journal</source>
+<volume>60</volume>, no. <issue>2</issue>: <elocation-id>2102951</elocation-id>.<pub-id pub-id-type="pmid">35086840</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0011"><mixed-citation publication-type="journal" id="acel70140-cit-0011">
+<string-name>
+<surname>Gioia</surname>, <given-names>U.</given-names>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Tavella</surname>
+</string-name>, <string-name>
+<given-names>P.</given-names>
+<surname>Mart&#x000ed;nez&#x02010;Orellana</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>SARS&#x02010;CoV&#x02010;2 Infection Induces DNA Damage, Through CHK1 Degradation and Impaired 53BP1 Recruitment, and Cellular Senescence</article-title>.&#x0201d; <source>Nature Cell Biology</source>
+<volume>25</volume>: <fpage>550</fpage>&#x02013;<lpage>564</lpage>.<pub-id pub-id-type="pmid">36894671</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0012"><mixed-citation publication-type="journal" id="acel70140-cit-0012">
+<string-name>
+<surname>Gorgoulis</surname>, <given-names>V.</given-names>
+</string-name>, <string-name>
+<given-names>P. D.</given-names>
+<surname>Adams</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Alimonti</surname>
+</string-name>, et&#x000a0;al. <year>2019</year>. &#x0201c;<article-title>Cellular Senescence: Defining a Path Forward</article-title>.&#x0201d; <source>Cell</source>
+<volume>179</volume>: <fpage>813</fpage>&#x02013;<lpage>827</lpage>.<pub-id pub-id-type="pmid">31675495</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0013"><mixed-citation publication-type="journal" id="acel70140-cit-0013">
+<string-name>
+<surname>He</surname>, <given-names>S.</given-names>
+</string-name>, and <string-name>
+<given-names>N. E.</given-names>
+<surname>Sharpless</surname>
+</string-name>. <year>2017</year>. &#x0201c;<article-title>Senescence in Health and Disease</article-title>.&#x0201d; <source>Cell</source>
+<volume>169</volume>: <fpage>1000</fpage>&#x02013;<lpage>1011</lpage>.<pub-id pub-id-type="pmid">28575665</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0014"><mixed-citation publication-type="journal" id="acel70140-cit-0014">
+<string-name>
+<surname>Herold</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Becker</surname>
+</string-name>, <string-name>
+<given-names>K. M.</given-names>
+<surname>Ridge</surname>
+</string-name>, and <string-name>
+<given-names>G. R. S.</given-names>
+<surname>Budinger</surname>
+</string-name>. <year>2015</year>. &#x0201c;<article-title>Influenza Virus&#x02010;Induced Lung Injury: Pathogenesis and Implications for Treatment</article-title>.&#x0201d; <source>European Respiratory Journal</source>
+<volume>45</volume>: <fpage>1463</fpage>&#x02013;<lpage>1478</lpage>.<pub-id pub-id-type="pmid">25792631</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0015"><mixed-citation publication-type="journal" id="acel70140-cit-0015">
+<string-name>
+<surname>Heumel</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>R. V.</given-names>
+<surname>de Rezende</surname>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Urien</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Shotgun Metagenomics and Systemic Targeted Metabolomics Highlight Indole&#x02010;3&#x02010;Propionic Acid as a Protective Gut Microbial Metabolite Against Influenza Infection</article-title>.&#x0201d; <source>Gut Microbes</source>
+<volume>16</volume>: <elocation-id>2325067</elocation-id>.<pub-id pub-id-type="pmid">38445660</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0016"><mixed-citation publication-type="journal" id="acel70140-cit-0016">
+<string-name>
+<surname>Hickson</surname>, <given-names>L. J.</given-names>
+</string-name>, <string-name>
+<given-names>L. G. P.</given-names>
+<surname>Langhi Prata</surname>
+</string-name>, <string-name>
+<given-names>S. A.</given-names>
+<surname>Bobart</surname>
+</string-name>, et&#x000a0;al. <year>2019</year>. &#x0201c;<article-title>Senolytics Decrease Senescent Cells in Humans: Preliminary Report From a Clinical Trial of Dasatinib Plus Quercetin in Individuals With Diabetic Kidney Disease</article-title>.&#x0201d; <source>eBioMedicine</source>
+<volume>47</volume>: <fpage>446</fpage>&#x02013;<lpage>456</lpage>.<pub-id pub-id-type="pmid">31542391</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0017"><mixed-citation publication-type="journal" id="acel70140-cit-0017">
+<string-name>
+<surname>Houssaini</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Breau</surname>
+</string-name>, <string-name>
+<given-names>K.</given-names>
+<surname>Kebe</surname>
+</string-name>, et&#x000a0;al. <year>2018</year>. &#x0201c;<article-title>mTOR Pathway Activation Drives Lung Cell Senescence and Emphysema</article-title>.&#x0201d; <source>JCI Insight</source>
+<volume>3</volume>: <elocation-id>e93203</elocation-id>.<pub-id pub-id-type="pmid">29415880</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0018"><mixed-citation publication-type="journal" id="acel70140-cit-0018">
+<string-name>
+<surname>Hu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>Q.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Ansari</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Airway&#x02010;Derived Emphysema&#x02010;Specific Alveolar Type II Cells Exhibit Impaired Regenerative Potential in COPD</article-title>.&#x0201d; <source>European Respiratory Journal</source>
+<volume>64</volume>, no. <issue>2</issue>: <elocation-id>2302071</elocation-id>.<pub-id pub-id-type="pmid">39147413</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0019"><mixed-citation publication-type="journal" id="acel70140-cit-0019">
+<string-name>
+<surname>Justice</surname>, <given-names>J. N.</given-names>
+</string-name>, <string-name>
+<given-names>A. M.</given-names>
+<surname>Nambiar</surname>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Tchkonia</surname>
+</string-name>, et&#x000a0;al. <year>2019</year>. &#x0201c;<article-title>Senolytics in Idiopathic Pulmonary Fibrosis: Results From a First&#x02010;In&#x02010;Human, Open&#x02010;Label, Pilot Study</article-title>.&#x0201d; <source>eBioMedicine</source>
+<volume>40</volume>: <fpage>554</fpage>&#x02013;<lpage>563</lpage>.<pub-id pub-id-type="pmid">30616998</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0020"><mixed-citation publication-type="journal" id="acel70140-cit-0020">
+<string-name>
+<surname>Kakkola</surname>, <given-names>L.</given-names>
+</string-name>, <string-name>
+<given-names>O. V.</given-names>
+<surname>Denisova</surname>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Tynell</surname>
+</string-name>, et&#x000a0;al. <year>2013</year>. &#x0201c;<article-title>Anticancer Compound ABT&#x02010;263 Accelerates Apoptosis in Virus&#x02010;Infected Cells and Imbalances Cytokine Production and Lowers Survival Rates of Infected Mice</article-title>.&#x0201d; <source>Cell Death &#x00026; Disease</source>
+<volume>4</volume>: <elocation-id>e742</elocation-id>.<pub-id pub-id-type="pmid">23887633</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0021"><mixed-citation publication-type="journal" id="acel70140-cit-0021">
+<string-name>
+<surname>Kaur</surname>, <given-names>G.</given-names>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Muthumalage</surname>
+</string-name>, and <string-name>
+<given-names>I.</given-names>
+<surname>Rahman</surname>
+</string-name>. <year>2023</year>. &#x0201c;<article-title>Clearance of Senescent Cells Reverts the Cigarette Smoke&#x02010;Induced Lung Senescence and Airspace Enlargement in p16&#x02010;3MR Mice</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>22</volume>: <elocation-id>e13850</elocation-id>.<pub-id pub-id-type="pmid">37078230</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0022"><mixed-citation publication-type="journal" id="acel70140-cit-0022">
+<string-name>
+<surname>Kim</surname>, <given-names>T.&#x02010;K.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Bheda&#x02010;Malge</surname>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Lin</surname>
+</string-name>, et&#x000a0;al. <year>2015</year>. &#x0201c;<article-title>A Systems Approach to Understanding Human Rhinovirus and Influenza Virus Infection</article-title>.&#x0201d; <source>Virology</source>
+<volume>486</volume>: <fpage>146</fpage>&#x02013;<lpage>157</lpage>.<pub-id pub-id-type="pmid">26437235</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0023"><mixed-citation publication-type="journal" id="acel70140-cit-0023">
+<string-name>
+<surname>Kulkarni</surname>, <given-names>U.</given-names>
+</string-name>, <string-name>
+<given-names>R. L.</given-names>
+<surname>Zemans</surname>
+</string-name>, <string-name>
+<given-names>C. A.</given-names>
+<surname>Smith</surname>
+</string-name>, <string-name>
+<given-names>S. C.</given-names>
+<surname>Wood</surname>
+</string-name>, <string-name>
+<given-names>J. C.</given-names>
+<surname>Deng</surname>
+</string-name>, and <string-name>
+<given-names>D. R.</given-names>
+<surname>Goldstein</surname>
+</string-name>. <year>2019</year>. &#x0201c;<article-title>Excessive Neutrophil Levels in the Lung Underlie the Age&#x02010;Associated Increase in Influenza Mortality</article-title>.&#x0201d; <source>Mucosal Immunology</source>
+<volume>12</volume>: <fpage>545</fpage>&#x02013;<lpage>554</lpage>.<pub-id pub-id-type="pmid">30617300</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0024"><mixed-citation publication-type="journal" id="acel70140-cit-0024">
+<string-name>
+<surname>Lange</surname>, <given-names>P.</given-names>
+</string-name>, <string-name>
+<given-names>B.</given-names>
+<surname>Celli</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Agust&#x000ed;</surname>
+</string-name>, et&#x000a0;al. <year>2015</year>. &#x0201c;<article-title>Lung&#x02010;Function Trajectories Leading to Chronic Obstructive Pulmonary Disease</article-title>.&#x0201d; <source>New England Journal of Medicine</source>
+<volume>373</volume>: <fpage>111</fpage>&#x02013;<lpage>122</lpage>.<pub-id pub-id-type="pmid">26154786</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0025"><mixed-citation publication-type="journal" id="acel70140-cit-0025">
+<string-name>
+<surname>Lee</surname>, <given-names>B. Y.</given-names>
+</string-name>, <string-name>
+<given-names>J. A.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name>
+<given-names>J. S.</given-names>
+<surname>Im</surname>
+</string-name>, et&#x000a0;al. <year>2006</year>. &#x0201c;<article-title>Senescence&#x02010;Associated Beta&#x02010;Galactosidase Is Lysosomal Beta&#x02010;Galactosidase</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>5</volume>: <fpage>187</fpage>&#x02013;<lpage>195</lpage>.<pub-id pub-id-type="pmid">16626397</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0026"><mixed-citation publication-type="journal" id="acel70140-cit-0026">
+<string-name>
+<surname>Lee</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Trimpert</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Virus&#x02010;Induced Senescence Is a Driver and Therapeutic Target in COVID&#x02010;19</article-title>.&#x0201d; <source>Nature</source>
+<volume>599</volume>: <fpage>283</fpage>&#x02013;<lpage>289</lpage>.<pub-id pub-id-type="pmid">34517409</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0027"><mixed-citation publication-type="journal" id="acel70140-cit-0027">
+<string-name>
+<surname>Lehmann</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Korfei</surname>
+</string-name>, <string-name>
+<given-names>K.</given-names>
+<surname>Mutze</surname>
+</string-name>, et&#x000a0;al. <year>2017</year>. &#x0201c;<article-title>Senolytic Drugs Target Alveolar Epithelial Cell Function and Attenuate Experimental Lung Fibrosis Ex&#x000a0;Vivo</article-title>.&#x0201d; <source>European Respiratory Journal</source>
+<volume>50</volume>, no. <issue>1</issue>: <fpage>602</fpage>.</mixed-citation></ref><ref id="acel70140-bib-0028"><mixed-citation publication-type="journal" id="acel70140-cit-0028">
+<string-name>
+<surname>Li</surname>, <given-names>N.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Parrish</surname>
+</string-name>, <string-name>
+<given-names>T. K.</given-names>
+<surname>Chan</surname>
+</string-name>, et&#x000a0;al. <year>2015</year>. &#x0201c;<article-title>Influenza Infection Induces Host DNA Damage and Dynamic DNA Damage Responses During Tissue Regeneration</article-title>.&#x0201d; <source>Cellular and Molecular Life Sciences</source>
+<volume>72</volume>: <fpage>2973</fpage>&#x02013;<lpage>2988</lpage>.<pub-id pub-id-type="pmid">25809161</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0029"><mixed-citation publication-type="journal" id="acel70140-cit-0029">
+<string-name>
+<surname>Lipskaia</surname>, <given-names>L.</given-names>
+</string-name>, <string-name>
+<given-names>P.</given-names>
+<surname>Maisonnasse</surname>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Fouillade</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>Evidence That SARS&#x02010;CoV&#x02010;2 Induces Lung Cell Senescence: Potential Impact on COVID&#x02010;19 Lung Disease</article-title>.&#x0201d; <source>American Journal of Respiratory Cell and Molecular Biology</source>
+<volume>66</volume>: <fpage>107</fpage>&#x02013;<lpage>111</lpage>.<pub-id pub-id-type="pmid">34648725</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0030"><mixed-citation publication-type="journal" id="acel70140-cit-0030">
+<string-name>
+<surname>Lv</surname>, <given-names>N.</given-names>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Liu</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>Dysfunctional Telomeres Through Mitostress&#x02010;Induced cGAS/STING Activation to Aggravate Immune Senescence and Viral Pneumonia</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>21</volume>: <elocation-id>e13594</elocation-id>.<pub-id pub-id-type="pmid">35313074</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0031"><mixed-citation publication-type="journal" id="acel70140-cit-0031">
+<string-name>
+<surname>McCullers</surname>, <given-names>J. A.</given-names>
+</string-name>
+<year>2014</year>. &#x0201c;<article-title>The Co&#x02010;Pathogenesis of Influenza Viruses With Bacteria in the Lung</article-title>.&#x0201d; <source>Nature Reviews. Microbiology</source>
+<volume>12</volume>: <fpage>252</fpage>&#x02013;<lpage>262</lpage>.<pub-id pub-id-type="pmid">24590244</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0032"><mixed-citation publication-type="journal" id="acel70140-cit-0032">
+<string-name>
+<surname>Narasimhan</surname>, <given-names>H.</given-names>
+</string-name>, <string-name>
+<given-names>I. S.</given-names>
+<surname>Cheon</surname>
+</string-name>, <string-name>
+<given-names>W.</given-names>
+<surname>Qian</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>An Aberrant Immune&#x02010;Epithelial Progenitor Niche Drives Viral Lung Sequelae</article-title>.&#x0201d; <source>Nature</source>
+<volume>634</volume>: <fpage>961</fpage>&#x02013;<lpage>969</lpage>.<pub-id pub-id-type="pmid">39232171</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0033"><mixed-citation publication-type="journal" id="acel70140-cit-0033">
+<string-name>
+<surname>Oikawa</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Kosaki</surname>
+</string-name>, and <string-name>
+<given-names>H.</given-names>
+<surname>Nakazato</surname>
+</string-name>. <year>1987</year>. &#x0201c;<article-title>Molecular Cloning of a Gene for a Member of Carcinoembryonic Antigen (CEA) Gene Family; Signal Peptide and N&#x02010;Terminal Domain Sequences of Nonspecific Crossreacting Antigen (NCA)</article-title>.&#x0201d; <source>Biochemical and Biophysical Research Communications</source>
+<volume>146</volume>: <fpage>464</fpage>&#x02013;<lpage>469</lpage>.<pub-id pub-id-type="pmid">3619891</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0034"><mixed-citation publication-type="journal" id="acel70140-cit-0034">
+<string-name>
+<surname>Pastor&#x02010;Fern&#x000e1;ndez</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>A. R.</given-names>
+<surname>Bertos</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Sierra&#x02010;Ram&#x000ed;rez</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Treatment With the Senolytics Dasatinib/Quercetin Reduces SARS&#x02010;CoV&#x02010;2&#x02010;Related Mortality in Mice</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>22</volume>: <elocation-id>e13771</elocation-id>.<pub-id pub-id-type="pmid">36704839</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0035"><mixed-citation publication-type="journal" id="acel70140-cit-0035">
+<string-name>
+<surname>Pervizaj&#x02010;Oruqaj</surname>, <given-names>L.</given-names>
+</string-name>, <string-name>
+<given-names>M. R.</given-names>
+<surname>Ferrero</surname>
+</string-name>, <string-name>
+<given-names>U.</given-names>
+<surname>Matt</surname>
+</string-name>, and <string-name>
+<given-names>S.</given-names>
+<surname>Herold</surname>
+</string-name>. <year>2024</year>. &#x0201c;<article-title>The Guardians of Pulmonary Harmony: Alveolar Macrophages Orchestrating the Symphony of Lung Inflammation and Tissue Homeostasis</article-title>.&#x0201d; <source>European Respiratory Review</source>
+<volume>33</volume>: <fpage>230</fpage>&#x02013;<lpage>263</lpage>.</mixed-citation></ref><ref id="acel70140-bib-0036"><mixed-citation publication-type="journal" id="acel70140-cit-0036">
+<string-name>
+<surname>Sarker</surname>, <given-names>R. S. J.</given-names>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>John&#x02010;Schuster</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Bohla</surname>
+</string-name>, et&#x000a0;al. <year>2015</year>. &#x0201c;<article-title>Coactivator&#x02010;Associated Arginine Methyltransferase&#x02010;1 Function in Alveolar Epithelial Senescence and Elastase&#x02010;Induced Emphysema Susceptibility</article-title>.&#x0201d; <source>American Journal of Respiratory Cell and Molecular Biology</source>
+<volume>53</volume>: <fpage>769</fpage>&#x02013;<lpage>781</lpage>.<pub-id pub-id-type="pmid">25906418</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0037"><mixed-citation publication-type="journal" id="acel70140-cit-0037">
+<string-name>
+<surname>Schafer</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name>
+<given-names>T. A.</given-names>
+<surname>White</surname>
+</string-name>, <string-name>
+<given-names>K.</given-names>
+<surname>Iijima</surname>
+</string-name>, et&#x000a0;al. <year>2017</year>. &#x0201c;<article-title>Cellular Senescence Mediates Fibrotic Pulmonary Disease</article-title>.&#x0201d; <source>Nature Communications</source>
+<volume>8</volume>: <fpage>14</fpage>&#x02013;<lpage>532</lpage>.</mixed-citation></ref><ref id="acel70140-bib-0038"><mixed-citation publication-type="journal" id="acel70140-cit-0038">
+<string-name>
+<surname>Schmit</surname>, <given-names>T.</given-names>
+</string-name>, <string-name>
+<given-names>K.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name>
+<given-names>J. K.</given-names>
+<surname>Tripathi</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>Interferon&#x02010;&#x003b3; Promotes Monocyte&#x02010;Mediated Lung Injury During Influenza Infection</article-title>.&#x0201d; <source>Cell Reports</source>
+<volume>38</volume>: <fpage>110</fpage>&#x02013;<lpage>456</lpage>.</mixed-citation></ref><ref id="acel70140-bib-0039"><mixed-citation publication-type="journal" id="acel70140-cit-0039">
+<string-name>
+<surname>Schulz</surname>, <given-names>L.</given-names>
+</string-name>, <string-name>
+<given-names>F.</given-names>
+<surname>Hornung</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>H&#x000e4;der</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Influenza Virus&#x02010;Induced Paracrine Cellular Senescence of the Lung Contributes to Enhanced Viral Load</article-title>.&#x0201d; <source>Aging and Disease</source>
+<volume>14</volume>: <fpage>1331</fpage>&#x02013;<lpage>1348</lpage>.<pub-id pub-id-type="pmid">37163429</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0040"><mixed-citation publication-type="journal" id="acel70140-cit-0040">
+<string-name>
+<surname>Sheng</surname>, <given-names>G.</given-names>
+</string-name>, <string-name>
+<given-names>P.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Wei</surname>
+</string-name>, et&#x000a0;al. <year>2020</year>. &#x0201c;<article-title>Viral Infection Increases the Risk of Idiopathic Pulmonary Fibrosis: A Meta&#x02010;Analysis</article-title>.&#x0201d; <source>Chest</source>
+<volume>157</volume>: <fpage>1175</fpage>&#x02013;<lpage>1187</lpage>.<pub-id pub-id-type="pmid">31730835</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0041"><mixed-citation publication-type="journal" id="acel70140-cit-0041">
+<string-name>
+<surname>Short</surname>, <given-names>K. R.</given-names>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Kasper</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>van der Aa</surname>
+</string-name>, et&#x000a0;al. <year>2016</year>. &#x0201c;<article-title>Influenza Virus Damages the Alveolar Barrier by Disrupting Epithelial Cell Tight Junctions</article-title>.&#x0201d; <source>European Respiratory Journal</source>
+<volume>47</volume>: <fpage>954</fpage>&#x02013;<lpage>966</lpage>.<pub-id pub-id-type="pmid">26743480</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0042"><mixed-citation publication-type="journal" id="acel70140-cit-0042">
+<string-name>
+<surname>Stegemann&#x02010;Koniszewski</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Jeron</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Gereke</surname>
+</string-name>, et&#x000a0;al. <year>2016</year>. &#x0201c;<article-title>Alveolar Type II Epithelial Cells Contribute to the Anti&#x02010;Influenza A Virus Response in the Lung by Integrating Pathogen&#x02010; and Microenvironment&#x02010;Derived Signals</article-title>.&#x0201d; <source>MBio</source>
+<volume>7</volume>: <elocation-id>e00276&#x02010;16</elocation-id>.<pub-id pub-id-type="pmid">27143386</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0043"><mixed-citation publication-type="journal" id="acel70140-cit-0043">
+<string-name>
+<surname>Su</surname>, <given-names>L.</given-names>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Dong</surname>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Potential Role of Senescent Macrophages in Radiation&#x02010;Induced Pulmonary Fibrosis</article-title>.&#x0201d; <source>Cell Death &#x00026; Disease</source>
+<volume>12</volume>: <fpage>527</fpage>.<pub-id pub-id-type="pmid">34023858</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0044"><mixed-citation publication-type="journal" id="acel70140-cit-0044">
+<string-name>
+<surname>Sun</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Zhong</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>A Glb1&#x02010;2A&#x02010;mCherry Reporter Monitors Systemic Aging and Predicts Lifespan in Middle&#x02010;Aged Mice</article-title>.&#x0201d; <source>Nature Communications</source>
+<volume>13</volume>: <fpage>7028</fpage>.</mixed-citation></ref><ref id="acel70140-bib-0045"><mixed-citation publication-type="journal" id="acel70140-cit-0045">
+<string-name>
+<surname>Tsuji</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Minami</surname>
+</string-name>, <string-name>
+<given-names>R.</given-names>
+<surname>Hashimoto</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>SARS&#x02010;CoV&#x02010;2 Infection Triggers Paracrine Senescence and Leads to a Sustained Senescence&#x02010;Associated Inflammatory Response</article-title>.&#x0201d; <source>Nature Aging</source>
+<volume>2</volume>: <fpage>115</fpage>&#x02013;<lpage>124</lpage>.<pub-id pub-id-type="pmid">37117754</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0046"><mixed-citation publication-type="journal" id="acel70140-cit-0046">
+<string-name>
+<surname>Umeda</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Morikawa</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Anzai</surname>
+</string-name>, et&#x000a0;al. <year>2010</year>. &#x0201c;<article-title>Acute Exacerbation of Idiopathic Pulmonary Fibrosis After Pandemic Influenza A (H1N1) Vaccination</article-title>.&#x0201d; <source>Internal Medicine</source>
+<volume>49</volume>: <fpage>2333</fpage>&#x02013;<lpage>2336</lpage>.<pub-id pub-id-type="pmid">21048370</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0047"><mixed-citation publication-type="journal" id="acel70140-cit-0047">
+<string-name>
+<surname>Victorelli</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Salmonowicz</surname>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Chapman</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Apoptotic Stress Causes mtDNA Release During Senescence and Drives the SASP</article-title>.&#x0201d; <source>Nature</source>
+<volume>622</volume>: <fpage>627</fpage>&#x02013;<lpage>636</lpage>.<pub-id pub-id-type="pmid">37821702</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0048"><mixed-citation publication-type="journal" id="acel70140-cit-0048">
+<string-name>
+<surname>Wendisch</surname>, <given-names>D.</given-names>
+</string-name>, <string-name>
+<given-names>O.</given-names>
+<surname>Dietrich</surname>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Mari</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>SARS&#x02010;CoV&#x02010;2 Infection Triggers Profibrotic Macrophage Responses and Lung Fibrosis</article-title>.&#x0201d; <source>Cell</source>
+<volume>184</volume>: <fpage>6243</fpage>&#x02013;<lpage>6261</lpage>.<pub-id pub-id-type="pmid">34914922</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0049"><mixed-citation publication-type="journal" id="acel70140-cit-0049">
+<string-name>
+<surname>Yao</surname>, <given-names>C.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Guan</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Carraro</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Senescence of Alveolar Type 2 Cells Drives Progressive Pulmonary Fibrosis</article-title>.&#x0201d; <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>203</volume>: <fpage>707</fpage>&#x02013;<lpage>717</lpage>.<pub-id pub-id-type="pmid">32991815</pub-id>
+</mixed-citation></ref><ref id="acel70140-bib-0050"><mixed-citation publication-type="journal" id="acel70140-cit-0050">
+<string-name>
+<surname>Zhu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Tchkonia</surname>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Fuhrmann&#x02010;Stroissnigg</surname>
+</string-name>, et&#x000a0;al. <year>2016</year>. &#x0201c;<article-title>Identification of a Novel Senolytic Agent, Navitoclax, Targeting the Bcl&#x02010;2 Family of Anti&#x02010;Apoptotic Factors</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>15</volume>: <fpage>428</fpage>&#x02013;<lpage>435</lpage>.<pub-id pub-id-type="pmid">26711051</pub-id>
+</mixed-citation></ref></ref-list></back></article>

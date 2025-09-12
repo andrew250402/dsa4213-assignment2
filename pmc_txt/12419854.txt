@@ -1,0 +1,999 @@
+<!DOCTYPE article
+PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.3 20210610//EN" "JATS-archivearticle1-3-mathml3.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" dtd-version="1.3" id="acel70166" xml:lang="en" article-type="research-article"><?properties open_access?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Aging Cell</journal-id><journal-id journal-id-type="iso-abbrev">Aging Cell</journal-id><journal-id journal-id-type="doi">10.1111/(ISSN)1474-9726</journal-id><journal-id journal-id-type="publisher-id">ACEL</journal-id><journal-title-group><journal-title>Aging Cell</journal-title></journal-title-group><issn pub-type="ppub">1474-9718</issn><issn pub-type="epub">1474-9726</issn><publisher><publisher-name>John Wiley and Sons Inc.</publisher-name><publisher-loc>Hoboken</publisher-loc></publisher></journal-meta>
+<article-meta><article-id pub-id-type="pmid">40643197</article-id><article-id pub-id-type="pmc">12419854</article-id>
+<article-id pub-id-type="doi">10.1111/acel.70166</article-id><article-id pub-id-type="publisher-id">ACEL70166</article-id><article-id pub-id-type="other">ACE-25-0448-RAr</article-id><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>L&#x02010;Tryptophan Produced by <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bifidobacterium pseudocatenulatum</italic> NCU</styled-content>&#x02010;08 Delays Aging in <styled-content style="fixed-case" toggle="no">SAMP8</styled-content> Mice by Activating the Sirt1/<styled-content style="fixed-case" toggle="no">P53</styled-content>/<styled-content style="fixed-case" toggle="no">P21</styled-content>/Rb Signaling Pathway</article-title></title-group><contrib-group><contrib id="acel70166-cr-0001" contrib-type="author"><name><surname>Xu</surname><given-names>Tangchang</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-0710-0052</contrib-id><xref rid="acel70166-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70166-cr-0002" contrib-type="author"><name><surname>Wu</surname><given-names>Xiaoyun</given-names></name><xref rid="acel70166-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="acel70166-cr-0003" contrib-type="author"><name><surname>Zhang</surname><given-names>Yifei</given-names></name><xref rid="acel70166-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="acel70166-cr-0004" contrib-type="author"><name><surname>Cai</surname><given-names>Yujie</given-names></name><xref rid="acel70166-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="acel70166-cr-0005" contrib-type="author"><name><surname>Zhang</surname><given-names>Xinfeng</given-names></name><xref rid="acel70166-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="acel70166-cr-0006" contrib-type="author"><name><surname>Zeng</surname><given-names>Qingwei</given-names></name><xref rid="acel70166-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="acel70166-cr-0007" contrib-type="author"><name><surname>Luo</surname><given-names>Jie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1501-9922</contrib-id><xref rid="acel70166-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="acel70166-cr-0008" contrib-type="author"><name><surname>Wei</surname><given-names>Jing</given-names></name><xref rid="acel70166-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="acel70166-cr-0009" contrib-type="author" corresp="yes"><name><surname>Chen</surname><given-names>Tingtao</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0506-8536</contrib-id><xref rid="acel70166-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="acel70166-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="acel70166-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><address><email>chentingtao1984@163.com</email></address></contrib></contrib-group><aff id="acel70166-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">School of Life Sciences</named-content>
+<institution>Nanchang University</institution>
+<city>Nanchang</city>
+<country country="CN">China</country>
+</aff><aff id="acel70166-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Second College of Clinical Medicine</named-content>
+<institution>Jiangxi Medical College, Nanchang University</institution>
+<city>Nanchang</city>
+<country country="CN">China</country>
+</aff><aff id="acel70166-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Jiangxi Province Key Laboratory of Bioengineering Drugs</named-content>
+<institution>School of Pharmacy, Jiangxi Medical College, Nanchang University</institution>
+<city>Nanchang</city>
+<country country="CN">China</country>
+</aff><aff id="acel70166-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">School of Public Health</named-content>
+<institution>Jiangxi Medical College, Nanchang University</institution>
+<city>Nanchang</city>
+<country country="CN">China</country>
+</aff><aff id="acel70166-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">China National Engineering Research Center for Bioengineering Drugs and the Technologies</named-content>
+<institution>Institute of Translational Medicine, Jiangxi Medical College, Nanchang University</institution>
+<city>Nanchang</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Tingtao Chen (<email>chentingtao1984@163.com</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>11</day><month>7</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>9</month><year>2025</year></pub-date><volume>24</volume><issue seq="280">9</issue><issue-id pub-id-type="doi">10.1111/acel.v24.9</issue-id><elocation-id>e70166</elocation-id><history>
+<date date-type="rev-recd"><day>11</day><month>6</month><year>2025</year></date>
+<date date-type="received"><day>28</day><month>3</month><year>2025</year></date>
+<date date-type="accepted"><day>30</day><month>6</month><year>2025</year></date>
+</history><permissions><!--Copyright &#x000a9; 2025 The Anatomical Society and John Wiley & Sons Ltd--><copyright-statement content-type="article-copyright">&#x000a9; 2025 The Author(s). <italic toggle="yes">Aging Cell</italic> published by the Anatomical Society and John Wiley &#x00026; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pdf" xlink:href="file:ACEL-24-e70166.pdf"/><abstract><title>ABSTRACT</title><p>Gut microbiota delays aging by regulating the immune, metabolic, and neurological functions of the host. However, current research on novel probiotics with antiaging properties significantly lags, impacting their application in clinical treatments. In this study, metagenomics, culturomics, and probiotic property screening were used to identify <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bifidobacterium pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 as a potential probiotic with anti&#x02010;aging properties. In addition, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 effectively improved the behavioral characteristics, significantly reduced the levels of the age&#x02010;related protein &#x003b2;&#x02010;galactosidase (&#x003b2;&#x02010;gal) (BP: M&#x02009;=&#x02009;0.81 vs. 1.13, <italic toggle="no">p</italic>&#x02009;&#x0003c;&#x02009;0.05), attenuated neuronal damage in the hippocampus, and improved the composition of the gut microbiota of senescence&#x02010;accelerated mouse tendency&#x02010;8 (SAMP8) mice. The targeted metabolomics suggested that L&#x02010;tryptophan (L&#x02010;Trp) may be a key substance for <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 to exert anti&#x02010;aging effects (BP: M&#x02009;=&#x02009;14878.6&#x02009;ng/mL vs. 5464.99&#x02009;ng/mL, <italic toggle="no">p</italic>&#x02009;&#x0003c;&#x02009;0.01). Mechanistically, using the aging model of SAMP8 mice and HT22 mouse hippocampal neuronal cells, it was found that <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 might enter the intestine to regulate L&#x02010;Trp, and then transport it to the brain. In the brain, L&#x02010;Trp was metabolized to NAD<sup>+</sup>, which activated the Sirt1/P53/P21/Rb signaling pathway, thereby exerting antiaging effects. Interestingly, this antiaging effect was inhibited after the intervention of the Sirt1 inhibitor EX&#x02010;527. This study is the first to confirm the antiaging properties of NCU&#x02010;08 isolated from the fecal samples of seven centenarians in Jiangxi Province, providing data support for the future development of probiotic preparations with antiaging effects.</p></abstract><abstract abstract-type="graphical"><p>Bifidobacterium pseudocatenulatum NCU&#x02010;08, isolated from the feces of centenarians, facilitated the entry of L&#x02010;tryptophan into hippocampal neurons of SAMP8 mice, where it was metabolized into NAD+. The increased NAD+ levels activated Sirt1 protein, thereby suppressing the expression of senescence&#x02010;associated proteins P53, P21, and Rb, ultimately delaying aging.<boxed-text position="anchor" content-type="graphic" id="acel70166-blkfxd-0001"><graphic xlink:href="ACEL-24-e70166-g003.jpg" position="anchor" id="jats-graphic-1"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="acel70166-kwd-0001">aging</kwd><kwd id="acel70166-kwd-0002">
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bifidobacterium pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08</kwd><kwd id="acel70166-kwd-0003">gut microbiota</kwd><kwd id="acel70166-kwd-0004">L&#x02010;tryptophan</kwd><kwd id="acel70166-kwd-0005">seven centenarians</kwd><kwd id="acel70166-kwd-0006">Sirt1/P53/P21/Rb signaling pathway</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>National Natural Science Foundation of China</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap>
+</funding-source><award-id>32201250</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>National Key R&#x00026;D Program of China</institution><institution-id institution-id-type="doi">10.13039/501100012166</institution-id></institution-wrap>
+</funding-source><award-id>2024YFA1307103</award-id></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>Jiangxi Province Key Laboratory of bioengineering drugs</institution></institution-wrap>
+</funding-source><award-id>2024SSY07061</award-id></award-group><award-group id="funding-0004"><funding-source>
+<institution-wrap><institution>Jiangxi Provincial Natural Science Foundation</institution><institution-id institution-id-type="doi">10.13039/501100004479</institution-id></institution-wrap>
+</funding-source><award-id>20242BAB25464</award-id></award-group></funding-group><counts><fig-count count="8"/><table-count count="1"/><page-count count="19"/><word-count count="12000"/></counts><custom-meta-group><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.2 mode:remove_FC converted:09.09.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group id="acel70166-ntgp-0001"><fn fn-type="funding" id="acel70166-note-0001"><p>
+<bold>Funding:</bold> This work was supported by National Natural Science Foundation of China (32201250), National Key R&#x00026;D Program of China (2024YFA1307103), Jiangxi Province Key Laboratory of bioengineering drugs (2024SSY07061), and Jiangxi Provincial Natural Science Foundation (20242BAB25464).</p></fn></fn-group></notes></front><body id="acel70166-body-0001"><sec id="acel70166-sec-0001"><label>1</label><title>Introduction</title><p>Aging is an irreversible process primarily characterized by a decline in the functions of tissues and organs, which severely impacts the health of older adults (Guo et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0020" ref-type="bibr">2022</xref>). Currently, global population aging is intensifying, with an anticipated population of over 1.4 billion individuals aged 60 and above by 2030 (Stewart and Sharples&#x000a0;<xref rid="acel70166-bib-0043" ref-type="bibr">2022</xref>). As the incidence and mortality rates of age&#x02010;related diseases such as cancer, cardiovascular disease, diabetes, and neurodegenerative disorders continue to rise, many countries and regions are facing significant economic pressures and social burdens (Ni et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0036" ref-type="bibr">2023</xref>). Despite the promising results shown by antiaging drugs like metformin, rapamycin, and resveratrol in various animal models, their adverse effects, unclear antiaging mechanisms, and lack of effective clinical trial data hinder their clinical application (Sorrenti et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0042" ref-type="bibr">2022</xref>; Zhao et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0058" ref-type="bibr">2017</xref>). Therefore, actively pursuing safer and more effective antiaging strategies is crucial for enhancing the lifespan and quality of life of older adults.</p><p>The mechanisms of aging are highly complex, involving multiple factors such as oxidative stress, genetic mutations, and inflammatory responses (Wang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0048" ref-type="bibr">2021</xref>, <xref rid="acel70166-bib-0050" ref-type="bibr">2024</xref>). Recent evidence suggests that the gut microbiota plays an active role in the aging process and is a key factor in healthy aging (DeJong et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0013" ref-type="bibr">2020</xref>). Studies have found significant differences in the gut microbial composition between centenarians and young adults, as evidenced by increased abundance of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Escherichia coli</italic>
+</styled-content>, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Clostridium perfringens</italic>
+</styled-content>, and <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Clostridium difficile</italic>
+</styled-content>, and decreased abundance of <italic toggle="yes">Bacteroides</italic>, <italic toggle="yes">Lactobacillus</italic>, and <italic toggle="yes">Bifidobacterium</italic> (Pang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0039" ref-type="bibr">2023</xref>). Additionally, it has been reported that transplanting the fecal microbiota from young mice to old mice can reverse age&#x02010;related cognitive dysfunction in those older mice (Pan et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0038" ref-type="bibr">2023</xref>). Conversely, transferring the fecal microbiota from older mice to younger ones exacerbates aging in the young (D'Amato et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0011" ref-type="bibr">2020</xref>), indicating that fecal microbiota transplantation (FMT) could be a potential effective intervention against aging. Moreover, the tea polyphenols improved behavioral deficits in aging mice by reshaping the gut microbiota and altering the metabolism of core microbial metabolites, thereby maintaining gut homeostasis via the gut&#x02013;brain axis (Li, Zhang, et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0028" ref-type="bibr">2023</xref>). Consequently, targeting the gut microbiota may be an important means of improving the lifespan and quality of life for the elderly.</p><p>Probiotics are live microorganisms that confer health benefits to the host when administered in adequate amounts. In recent years, a substantial body of evidence has indicated that probiotics may play a significant role in delaying aging by maintaining the balance of the gut microbiota (Choudhary et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0010" ref-type="bibr">2023</xref>). Research has found that supplementation with a mixed probiotic (probiotic&#x02010;4) significantly improved cognitive deficits, neuronal and synaptic damage, glial activation, and microbial composition in the mouse model of senescence accelerated mouse&#x02010;prone 8 (SAMP8) (Yang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0052" ref-type="bibr">2019</xref>). Additionally, our research group has confirmed that probiotic combinations (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Lactobacillus fermentum</italic>
+</styled-content> SX&#x02010;0718, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Lactobacillus casei</italic>
+</styled-content> SX&#x02010;1107, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bifidobacterium longum</italic>
+</styled-content> SX&#x02010;1326, and <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bifidobacterium animalis</italic>
+</styled-content> SX&#x02010;0582) have been demonstrated to be effective in improving the impaired spatial memory, motor dysfunction, and reduced exploratory behavior of aging SAMP8 mice (Fang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0016" ref-type="bibr">2021</xref>). Furthermore, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Lactobacillus plantarum</italic>
+</styled-content> TY&#x02010;Y10 reduced oxidative stress levels in D&#x02010;galactose (D&#x02010;gal)&#x02010;induced aging mice by regulating the gut microbiota and activating hepatic antioxidant pathways via the gut&#x02013;liver axis (Shi et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0041" ref-type="bibr">2024</xref>). Thus, probiotic interventions may represent a safe and effective antiaging strategy.</p><p>Currently, next&#x02010;generation probiotics (NGPs) have emerged as a cutting&#x02010;edge research focus in global microbiome studies, demonstrating the potential to overcome the broad&#x02010;spectrum limitations of traditional probiotics and achieve precise disease intervention. Among them, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bifidobacterium pseudocatenulatum</italic>
+</styled-content>, as a next&#x02010;generation probiotic strain, has not yet been included in China's &#x0201c;List of Strains Permitted for Use in Food&#x0201d;. However, it holds significant scientific value and strategic importance in both fundamental research and applied development. It is expected to break through the current limitations of probiotics and open new frontiers for precise nutritional intervention. Notably, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> has shown remarkable efficacy in modulating gut microbiota and immune responses (Chen et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0008" ref-type="bibr">2021</xref>; Moratalla et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0033" ref-type="bibr">2016</xref>). Wang et&#x000a0;al., found that <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> may be particularly advantageous for improving impaired neural and immune functions identified through gut microbiota analysis in 32 longevity families (Wang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0047" ref-type="bibr">2022</xref>). However, the relationship between <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> and longevity or aging amelioration remains unclear. In this study, we utilized metagenomics, culturomics, and screening for probiotic properties to obtain a potential antiaging strain (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08) from the feces of centenarians. Additionally, at the animal level, we demonstrated that NCU&#x02010;08 improved the behavioral characteristics of aged SAMP8 mice, reduced the content of &#x003b2;&#x02010;galactosidase in the brain, and altered the composition of the gut microbiota. Meanwhile, NCU&#x02010;08 had antiaging effects by producing L&#x02010;tryptophan (L&#x02010;Trp). Furthermore, we discovered that L&#x02010;Trp activated the Sirt1/P53/P21/Rb signaling pathway to delay aging in SAMP8 mice. In summary, our findings provide a theoretical basis and in&#x02010;depth insights for the development of clinical antiaging microbial preparations.</p></sec><sec sec-type="results" id="acel70166-sec-0002"><label>2</label><title>Results</title><sec id="acel70166-sec-0003"><label>2.1</label><title>The Probiotic Characteristics of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic> NCU</styled-content>&#x02010;08 in the Feces of Centenarians</title><p>First, seven centenarians (Zhanggong District, Ganzhou City, Jiangxi Province, China) were recruited and performed metagenomic sequencing on their fecal samples (Figure&#x000a0;<xref rid="acel70166-fig-0001" ref-type="fig">1A</xref>). The participants had an average age of 102.3&#x02009;years old, an average height of 1.55&#x02009;m, an average weight of 44.0&#x02009;kg, and an average BMI of 18.23 (Table&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S1</xref>). Firmicutes and Bacteroidetes were predominant in the gut microbiota of these participants at the phylum level (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S1A,B</xref>). There were significant variations in the gut microbiota of the seven centenarians, with <italic toggle="yes">Bifidobacterium</italic> being highly enriched in the feces of the Fb1 and Fb4 at the genus level (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S1C,D</xref>). Notably, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> exhibited the most pronounced enrichment at the species level (Figure&#x000a0;<xref rid="acel70166-fig-0001" ref-type="fig">1B,C</xref>). To verify the prominence of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> in the intestines of centenarians, the microorganisms from their feces were isolated. In total, the 21 genera and 38 species, yielding 1508 strains, were isolated (including duplicate strains) (Table&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S2</xref>). Among these, the isolated <italic toggle="yes">Lactobacillus</italic> and <italic toggle="yes">Bifidobacterium</italic> constituted approximately 44% of the total, with <italic toggle="yes">Bifidobacterium</italic> being particularly prominent (Figure&#x000a0;<xref rid="acel70166-fig-0001" ref-type="fig">1D</xref>). Additionally, the commonly isolated probiotics were analyzed and found that <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> accounted for 109 strains, or 12%, all sourced from the feces of the seven centenarians (Figure&#x000a0;<xref rid="acel70166-fig-0001" ref-type="fig">1E</xref>), indicating its high enrichment in the gut of these centenarians.</p><fig position="float" fig-type="FIGURE" id="acel70166-fig-0001"><label>FIGURE 1</label><caption><p>Metagenomics and culturomics were used to identify <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B. pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 as a potential anti&#x02010;aging strain in seven centenarians. (A) Flowchart of experimental design. (B) Taxonomic composition of fecal microbiota at the species level. (C) Heatmap of clustering for differential species at the species level. (D) Isolated microbiota at the genus level. (E) Isolation status of common probiotics. (F) Acid resistance (<italic toggle="yes">n</italic>&#x02009;=&#x02009;3). (G) Bile salt resistance (<italic toggle="yes">n</italic>&#x02009;=&#x02009;3). Fb1: Fbkuang; Fb2: Fblai; Fb3: Fblei; Fb4: Fblin; Fb5: Fbliu; Fb6: Fbwang; Fb7: Fbzhao. Data were presented as mean&#x02009;&#x000b1;&#x02009;SD.</p></caption><graphic xlink:href="ACEL-24-e70166-g008" position="anchor" id="jats-graphic-3"/></fig><p>Subsequently, in order to identify an excellent strain of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> for antiaging research in animals, we screened the 109 strains based on their growth performance, acid resistance, and bile salt resistance. The growth performance assessment revealed that the OD<sub>600</sub> nm for the 109 strains after 48&#x02009;h of growth ranged from 1.477 to 2.236 (Table&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S3</xref>). The top five strains with growth performance (kuang&#x02010;46, NCU&#x02010;08, lin&#x02010;153, lin&#x02010;257, and zhao&#x02010;10) were selected for acid resistance and bile salt tolerance, which indicated that NCU&#x02010;08 exhibited superior tolerance compared to the other four strains (Figure&#x000a0;<xref rid="acel70166-fig-0001" ref-type="fig">1F,G</xref>). At the same time, the morphological characteristics of NCU&#x02010;08 were observed, which appeared as pale white, raised granules on the agar plates with smooth edges (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S2A</xref>). Gram staining results revealed that it exhibited bifidobacterial morphology and was gram&#x02010;positive (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S2B</xref>). The sequence alignment with 16S rRNA sequences from the database (Table&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S4</xref>) was predominantly identified as <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S2C</xref>). In the Neighbor&#x02010;Joining phylogenetic tree, the Bootstrap values revealed that NCU&#x02010;08 strain clustered with <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> B1279 on the same branch, with a sequence similarity of 100% and a confidence level of 52% after 1000 repetitions (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S2D</xref>). Based on morphological and phylogenetic analysis results, the NCU&#x02010;08 strain was identified as <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content>. Additionally, probiotic properties showed that NCU&#x02010;08 exhibited good acid production, salt tolerance, and high&#x02010;temperature resistance (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S2E&#x02212;G</xref>).</p></sec><sec id="acel70166-sec-0004"><label>2.2</label><title>The Probiotic <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic> NCU</styled-content>&#x02010;08 Effectively Ameliorated Aging in <styled-content style="fixed-case" toggle="no">SAMP8</styled-content> Mice</title><p>To evaluate the antiaging effects of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08, a 12&#x02010;week intervention study utilizing SAMP8 mice was conducted (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2A</xref>). Results from the pole test indicated that <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 significantly improved the motor abilities of SAMP8 mice (BP: M&#x02009;=&#x02009;14.84&#x02009;s vs. 20.05&#x02009;s, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05) (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2B</xref>), enhanced muscle strength and balance (BP: M&#x02009;=&#x02009;20.27&#x02009;s vs. 9.44&#x02009;s, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05) (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2C</xref>), increased both the distance traveled to enter the central zone (BP: M&#x02009;=&#x02009;1.01&#x02009;m vs. 0.51&#x02009;m), and total traveled distance (BP: M&#x02009;=&#x02009;13.14&#x02009;m vs. 6.14&#x02009;m, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05), and boosted the exploratory abilities of the mice (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2D&#x02212;F</xref>). These findings suggest that <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 can effectively improve the motor dysfunction in SAMP8 mice. Meanwhile, H&#x00026;E staining results revealed severe neuronal damage in the hippocampal region from the mice of the M group, which was mitigated by <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 treatment (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2G</xref>). Previous studies have indicated that &#x003b2;&#x02010;galactosidase (&#x003b2;&#x02010;gal) is a commonly used aging biomarker to assess the degree of aging in animals and cells (Rojas&#x02010;V&#x000e1;zquez et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0040" ref-type="bibr">2024</xref>). Western blot results demonstrated that <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 significantly reduced the expression of &#x003b2;&#x02010;gal (BP: M&#x02009;=&#x02009;0.81 vs. 1.13, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05) (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2H&#x02212;I</xref>). Collectively, these results indicate that <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 effectively improves aging in SAMP8 mice.</p><fig position="float" fig-type="FIGURE" id="acel70166-fig-0002"><label>FIGURE 2</label><caption><p>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 significantly delayed aging in SAMP8 mice. (A) Flowchart of experimental animals. (B) Pole test (s). (C) Hanging wire test (s). (D) The distance to move into the central area in 5&#x02009;min (m). (E) The total distance to move in 5&#x02009;min (m). (F) The trajectories of movement by mice. (G) H&#x00026;E staining of the hippocampus region (50&#x02009;&#x003bc;m). (H) Western blot analysis of the protein of &#x003b2;&#x02010;gal. (I) Quantification of &#x003b2;&#x02010;gal. (J) Principal Coordinate Analysis (PCoA). (K) Linear Discriminant Analysis (LEFSe) analysis. (L) Taxonomic composition at the phylum level. (M) Relative abundance of Bacteroidetes. (N) Relative abundance of Firmicutes. (O) Microbial taxonomic composition at the genus level. (P) Relative abundance of <italic toggle="yes">Bifidobacterium</italic>. (Q) RT&#x02010;qPCR detection of <italic toggle="yes">Bif</italic> (<italic toggle="yes">Bifidobacterium</italic>) expression in feces. &#x003b2;&#x02010;gal: &#x003b2;&#x02010;galactosidase. C: Control group. M: Model group. BP: <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B. pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 group. Data were presented as mean&#x02009;&#x000b1;&#x02009;SD or median (interquartile range), and analyzed using one&#x02010;way repeated measures ANOVA, followed by Tukey's test for multiple comparisons. Significance levels are indicated as *<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05 and **<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01.</p></caption><graphic xlink:href="ACEL-24-e70166-g005" position="anchor" id="jats-graphic-5"/></fig><p>In recent years, gut microbiota has been identified as a key factor in the antiaging process, with imbalances potentially leading to various age&#x02010;related degenerative diseases (Du et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0014" ref-type="bibr">2021</xref>). The high&#x02010;throughput sequencing was utilized to analyze the gut microbial composition in mice feces following <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 intervention. Results showed that compared to the C group, the &#x003b1;&#x02010;diversity (Chao1 index and Simpson index) in the M group was increased. However, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 treatment resulted in a decrease in Simpson index (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S3A</xref>). Venn diagram analysis revealed that all groups shared 377 common operational taxonomic units (OTUs), while the unique OTUs were 273 for the C group, 301 for the M group, and 325 for the BP group (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S3B</xref>). Principal coordinates analysis (PCoA) showed no overlap between the sample points of the M group and C group, whereas the BP group samples intersected with both, indicating that <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 altered the &#x003b2;&#x02010;diversity to some extent (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2J</xref>). Furthermore, LEFSe analysis emphasized that distinct differential species existed only among the C group, M group, and BP group (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2K</xref>). At the phylum level, Bacteroidetes and Firmicutes dominated the microbiota, with a relative abundance decrease of Bacteroidetes in the BP group compared to the M group, while Firmicutes showed the opposite trend (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2L&#x02212;N</xref>). Similarly, <italic toggle="yes">Lactobacillus</italic> was notably predominant at the genus level. In comparison to the M group, the relative abundance of <italic toggle="yes">Lactobacillus</italic> and <italic toggle="yes">Bifidobacterium</italic> was higher in the BP group, although the difference was not statistically significant (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2O&#x02212;P</xref>). Additionally, to further assess <italic toggle="yes">Bifidobacterium</italic> levels, a significant increase was found by RT&#x02010;qPCR in the BP group compared to the M group (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2Q</xref>). Thus, these results indicate that <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 can partially ameliorate the gut microbial composition of aging SAMP8 mice.</p><p>Numerous studies have indicated that abnormal tryptophan metabolism can lead to various age&#x02010;related diseases during normal aging, including chronic inflammation, atherosclerosis, neurodegeneration, and cancer (Dang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0012" ref-type="bibr">2023</xref>). Through metabolomic analysis of tryptophan in mice feces, a total of 31 tryptophan metabolites were detected, with six metabolites not being detected (Table&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S5</xref>). A clustering heatmap revealed that the majority of metabolites in the M group exhibited a decreasing trend compared to the C group, while the BP group showed increased metabolite levels (Figure&#x000a0;<xref rid="acel70166-fig-0003" ref-type="fig">3A</xref>). PCA analysis indicated no significant difference between the two groups (Figure&#x000a0;<xref rid="acel70166-fig-0003" ref-type="fig">3B</xref>). Quantitative analysis of the six major metabolites (xanthurenic acid, quinolinic acid, picolinic acid, L&#x02010;Trp, nicotinic acid, and &#x003b2;&#x02010;indole&#x02010;3&#x02010;acetic acid) revealed that only the level of tryptophan significantly increased following <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 intervention (BP: M&#x02009;=&#x02009;14878.6&#x02009;ng/mL vs. 5464.99&#x02009;ng/mL, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01), suggesting that L&#x02010;Trp might be a potential key substance exerting anti&#x02010;aging functions (Figure&#x000a0;<xref rid="acel70166-fig-0003" ref-type="fig">3C&#x02212;H</xref>). Additionally, correlation heatmap analysis illustrated a negative correlation between L&#x02010;Trp and some aging&#x02010;related phenotypes (Figure&#x000a0;<xref rid="acel70166-fig-0003" ref-type="fig">3I</xref>), indicating the involvement of L&#x02010;Trp in the antiaging process. Interestingly, the content of L&#x02010;Trp in the feces of centenarians was notably high, reaching 8.49&#x02009;&#x003bc;g/mL (Figure&#x000a0;<xref rid="acel70166-fig-0003" ref-type="fig">3J&#x02212;K</xref>), and the content of L&#x02010;Trp is most significant in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 (Figure&#x000a0;<xref rid="acel70166-fig-0003" ref-type="fig">3L</xref>). In addition, in order to explore the antiaging effects of three significantly altered metabolites, including L&#x02010;Trp, xanthurenic acid (XA), and indole&#x02010;3&#x02010;lactic acid (ILA), D&#x02010;galactose was used to construct a cellular senescence model. The results showed that compared with the D&#x02010;gal group, L&#x02010;Trp alone significantly increased the activity of cells (<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01) and decreased the expression of <italic toggle="yes">&#x003b2;&#x02010;galactosidase</italic> gene (<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01) (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S3C,D</xref>). In summary, L&#x02010;Trp may be the critical substance that <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 shows antiaging effects.</p><fig position="float" fig-type="FIGURE" id="acel70166-fig-0003"><label>FIGURE 3</label><caption><p>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B. pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 may delay aging by L&#x02010;tryptophan. (A) Clustered heatmap of tryptophan metabolism in feces. (B) PCA analysis. (C&#x02013;H) Levels of the top six substances in tryptophan metabolism in feces. (I) Correlation heat map of senescent phenotype and microbiota, metabolites. (J) Schematic diagram of L&#x02010;tryptophan detection. (K) Levels of L&#x02010;tryptophan in feces of seven centenarians. (L) Levels of L&#x02010;tryptophan in the fermentation supernatant of five strains from <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B. pseudocatenulatum</italic>
+</styled-content> after 48&#x02009;h of growth. MRS: De Man, Rogosa and Sharpe (MRS) broth. C: Control group. M: Model group. BP: <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B. pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 group. Data were presented as mean&#x02009;&#x000b1;&#x02009;SD or median (interquartile range), and analyzed using one&#x02010;way ANOVA for statistical significance, followed by Tukey's test for multiple comparisons. Significance levels were indicated as *<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05, **<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01, and ***<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.001.</p></caption><graphic xlink:href="ACEL-24-e70166-g006" position="anchor" id="jats-graphic-7"/></fig></sec><sec id="acel70166-sec-0005"><label>2.3</label><title>L&#x02010;Trp Improved Aging in <styled-content style="fixed-case" toggle="no">SAMP8</styled-content> Mice</title><p>To investigate the anti&#x02010;aging effects of L&#x02010;Trp, the L&#x02010;Trp intervention for 12&#x02009;weeks to mice was administered (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4A</xref>). Following the L&#x02010;Trp intervention, we examined relevant aging phenotypes similar to those assessed for <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08, including the behavioral characteristics, the aging&#x02010;related protein &#x003b2;&#x02010;gal, neuronal damage in the hippocampus, and the composition of gut microbiota. The results showed that L&#x02010;Trp significantly improved the motor abilities of SAMP8 mice (L&#x02010;Trp: M&#x02009;=&#x02009;15.06&#x02009;s vs. 21.89&#x02009;s, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01) (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4B</xref>) and enhanced muscle strength and balance (L&#x02010;Trp: M&#x02009;=&#x02009;17.29&#x02009;s vs. 8.41&#x02009;s, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01) (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4C</xref>). L&#x02010;Trp also increased the distance traveled to enter the central zone (L&#x02010;Trp: M&#x02009;=&#x02009;1.18&#x02009;m vs. 0.47&#x02009;m, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01) (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4D</xref>) and total traveled distance (L&#x02010;Trp: M&#x02009;=&#x02009;12.36&#x02009;m vs. 4.99&#x02009;m, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01) (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4E</xref>). Moreover, compared to the M group, L&#x02010;Trp exhibited significantly increased movement trajectories (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4F</xref>), reduced neuronal damage in the hippocampus (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4G</xref>), and a significant decline in the aging protein &#x003b2;&#x02010;gal (L&#x02010;Trp: M&#x02009;=&#x02009;0.65 vs. 1.14, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01) (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4H,I</xref>). Notably, the therapeutic effects of L&#x02010;Trp were comparable to those of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08, with no statistical significance between the two. The impact of L&#x02010;Trp on gut microbial composition was evaluated. The results indicated that compared to the M and BP groups, L&#x02010;Trp did not alter the Simpson index (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S4A</xref>) or &#x003b2;&#x02010;diversity (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S4B</xref>). Additionally, the Venn diagram revealed that all groups shared 408 common OTUs, while the M, BP, and L&#x02010;Trp groups had unique OTUs of 314, 230, and 187, respectively (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S4C</xref>). LEFSe analysis highlighted that the number of differential species in the BP and L&#x02010;Trp groups was lower than that in the M group (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S4D</xref>). The microbiota was primarily composed of Bacteroidetes and Firmicutes, with a significant decrease in Firmicutes observed at the phylum level (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S4E,F</xref>). At the genus level, both the BP and L&#x02010;Trp groups showed an increase in <italic toggle="yes">Lactobacillus</italic> compared to the C group, and a significant increase in the relative abundance of <italic toggle="yes">Bifidobacterium</italic> was observed in both L&#x02010;Trp and <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 treatment (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4J&#x02013;L</xref>). These findings suggest that L&#x02010;Trp alters the gut microbial composition in SAMP8 mice. Moreover, to explore whether L&#x02010;Trp modulates aging, the indicators were assessed related to intestinal barrier function and the distribution of L&#x02010;Trp in the gut, serum, and brain tissues. Results indicated that both L&#x02010;Trp and <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 increased tight junction genes (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4M,N</xref>), and L&#x02010;Trp levels in the gut, serum, and brain were significantly higher than those in the M group (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4O&#x02013;Q</xref>). In conclusion, these results indicate that L&#x02010;Trp improves aging in SAMP8 mice.</p><fig position="float" fig-type="FIGURE" id="acel70166-fig-0004"><label>FIGURE 4</label><caption><p>The L&#x02010;tryptophan significantly improved the aging characteristics of SAMP8 mice. (A) Flowchart of experimental animals. (B) Pole test (s). (C) Hanging wire test (s). (D) The distance to move into the central area in 5&#x02009;min (m). (E) The total distance to move in 5&#x02009;min (m). (F) The trajectories of movement by mice. (G) H&#x00026;E staining of the hippocampus region (50&#x02009;&#x003bc;m). (H) Western blot analysis of the protein of &#x003b2;&#x02010;gal. (I) Quantification of &#x003b2;&#x02010;gal. (J) Microbial taxonomic composition at the genus level. (K) Relative abundance of <italic toggle="yes">Lactobacillus</italic>. (L) RT&#x02010;qPCR detection of <italic toggle="yes">Bif</italic> (<italic toggle="yes">Bifidobacterium</italic>) expression in feces. (M) The mRNA level of <italic toggle="yes">ZO&#x02010;1</italic> in intestinal tissue. (N) The mRNA level of <italic toggle="yes">Occludin</italic> in intestinal tissue. (O) The content of L&#x02010;tryptophan in feces (<italic toggle="yes">n</italic>&#x02009;=&#x02009;5). (P) The content of L&#x02010;tryptophan in serum (<italic toggle="yes">n</italic>&#x02009;=&#x02009;5). (Q) The content of L&#x02010;tryptophan in brain tissue (<italic toggle="yes">n</italic>&#x02009;=&#x02009;5). M: Model group. BP: <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B. pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 group. L&#x02010;Trp: L&#x02010;tryptophan group. Data were presented as mean&#x02009;&#x000b1;&#x02009;SD, and analyzed using one&#x02010;way ANOVA for statistical significance, followed by Tukey's test for multiple comparisons. Significance levels were indicated as **<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01.</p></caption><graphic xlink:href="ACEL-24-e70166-g004" position="anchor" id="jats-graphic-9"/></fig></sec><sec id="acel70166-sec-0006"><label>2.4</label><title>L&#x02010;Trp Alleviated D&#x02010;Galactose&#x02010;Induced Aging of <styled-content style="fixed-case" toggle="no">HT22</styled-content> Cells In&#x000a0;Vitro</title><p>To explore the mechanism of L&#x02010;Trp in improving aging, the preliminary explorations at the cellular level were conducted. Based on previous studies (Kwon et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0026" ref-type="bibr">2023</xref>), D&#x02010;gal to induce senescence in HT22 mouse hippocampal neuronal cells was used (Figure&#x000a0;<xref rid="acel70166-fig-0005" ref-type="fig">5A</xref>). Following L&#x02010;Trp treatment, cell viability was significantly improved (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp: D&#x02010;gal&#x02009;=&#x02009;89.43% vs. 46.44%, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01) (Figure&#x000a0;<xref rid="acel70166-fig-0005" ref-type="fig">5B</xref>), and the &#x003b2;&#x02010;gal protein showed a significant decline (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp: D&#x02010;gal&#x02009;=&#x02009;0.75 vs. 1.24, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05) (Figure&#x000a0;<xref rid="acel70166-fig-0005" ref-type="fig">5C,D</xref>). By investigating the existing literature, several common genes closely related to aging were selected, such as the Sirtuin family, <italic toggle="yes">P16</italic>, <italic toggle="yes">P53</italic>, <italic toggle="yes">CD38</italic>, <italic toggle="yes">Klotho</italic>, and <italic toggle="yes">ATF4</italic>, to assess their expression. Clustering heatmap and RT&#x02010;qPCR indicated that <italic toggle="yes">P53</italic> gene expression significantly decreased following L&#x02010;Trp treatment compared to the D&#x02010;gal group (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp: D&#x02010;gal&#x02009;=&#x02009;1.73 vs. 2.41, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05), while <italic toggle="yes">Sirt1</italic> gene expression significantly increased (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp: D&#x02010;gal&#x02009;=&#x02009;0.74 vs. 0.34, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05) (Figure&#x000a0;<xref rid="acel70166-fig-0005" ref-type="fig">5E,F</xref>). Previous research has shown that L&#x02010;Trp can be converted to NAD<sup>+</sup> through the kynurenine pathway (Figure&#x000a0;<xref rid="acel70166-fig-0005" ref-type="fig">5G</xref>), thereby activating <italic toggle="yes">Sirt1</italic> expression, which in turn modulates the P53/P21/Rb signaling pathway to delay aging (Lei et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0027" ref-type="bibr">2024</xref>; Szot et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0044" ref-type="bibr">2021</xref>). Consequently, the key enzymes (IDO, TDO, KMO, and NADS) and NAD<sup>+</sup> were examined in the tryptophan metabolic pathway, revealing that their levels significantly increased following L&#x02010;Trp intervention compared to the D&#x02010;gal group (Figure&#x000a0;<xref rid="acel70166-fig-0005" ref-type="fig">5H&#x02013;L</xref>). Moreover, the expression of key proteins within the Sirt1/P53/P21/Rb signaling pathway was assessed, finding a significant increase in Sirt1 protein levels following L&#x02010;Trp treatment (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp: D&#x02010;gal&#x02009;=&#x02009;0.93 vs. 0.54, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05), alongside significant decreases in the aging protein of P53 (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp: D&#x02010;gal&#x02009;=&#x02009;0.77 vs. 1.01, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05), P21 (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp: D&#x02010;gal =0.69 vs. 1.05, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05), and Rb (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp: D&#x02010;gal =0.74 vs. 1.00, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05) (Figure&#x000a0;<xref rid="acel70166-fig-0005" ref-type="fig">5M&#x02013;Q</xref>). These results suggest that L&#x02010;Trp may exert its antiaging effects by generating NAD<sup>+</sup> through catabolism to regulate the Sirt1/P53/P21/Rb signaling pathway.</p><fig position="float" fig-type="FIGURE" id="acel70166-fig-0005"><label>FIGURE 5</label><caption><p>L&#x02010;Trp may improve the aging HT22 cell model by regulating the Sirt1/P53/P21/Rb signaling pathway. (A) Flowchart of the cellular experiment. (B) Cell viability test. (C) Western blot analysis of &#x003b2;&#x02010;gal. (D) Quantification of &#x003b2;&#x02010;gal. (E) Heat map of the relative expression of senescence&#x02010;related genes (<italic toggle="yes">ATF4</italic>, <italic toggle="yes">Klotho</italic>, <italic toggle="yes">CD38</italic>, <italic toggle="yes">P16</italic>, <italic toggle="yes">P53</italic>, <italic toggle="yes">Sirt1</italic>, <italic toggle="yes">Sirt3</italic>, and <italic toggle="yes">Sirt6</italic>) in cells by RT&#x02010;qPCR. (F) Quantification of relative expression of aging&#x02010;related genes (<italic toggle="yes">n</italic>&#x02009;=&#x02009;6). (G) Schematic diagram of L&#x02010;Trp being catabolized by a series of enzymes to produce NAD<sup>+</sup>. (H&#x02013;K) Levels of key enzymes IDO, TDO, KMO, and NADS in the tryptophan metabolism pathway (<italic toggle="yes">n</italic>&#x02009;=&#x02009;4). (L) The content of NAD<sup>+</sup> (<italic toggle="yes">n</italic>&#x02009;=&#x02009;4). (M) Western blot of key protein in the Sirt1/P53/P21/Rb signaling pathway. (N&#x02013;Q) Quantifications of key proteins (<italic toggle="yes">n</italic>&#x02009;=&#x02009;5). L&#x02010;Trp: L&#x02010;Tryptophan. IDO: Indoleamine 2,3&#x02010;dioxygenase. TDO: Tryptophan 2,3&#x02010;dioxygenase. KMO: Kynurenine 3&#x02010;monooxygenase. NADS: NAD synthetase. NAD<sup>+</sup>: Nicotinamide adenine dinucleotide. PBS: Control group. D&#x02010;gal: D&#x02010;gal group. D&#x02010;gal+ L&#x02010;Trp: D&#x02010;gal+ L&#x02010;tryptophan group. Data were presented as mean&#x02009;&#x000b1;&#x02009;SD, and analyzed using one&#x02010;way ANOVA for statistical significance, followed by Tukey's test for multiple comparisons. Significance levels were indicated as *<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05 and **<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01.</p></caption><graphic xlink:href="ACEL-24-e70166-g001" position="anchor" id="jats-graphic-11"/></fig></sec><sec id="acel70166-sec-0007"><label>2.5</label><title>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic> NCU</styled-content>&#x02010;08 and L&#x02010;Trp Delayed Aging by Regulating the Sirt1/<styled-content style="fixed-case" toggle="no">P53</styled-content>/<styled-content style="fixed-case" toggle="no">P21</styled-content>/Rb Signaling Pathway</title><p>To further validate the role of the Sirt1/P53/P21/Rb signaling pathway in the antiaging effects of L&#x02010;Trp, the Sirt1 inhibitor EX&#x02010;527 was utilized to intervene in the cells (Figure&#x000a0;<xref rid="acel70166-fig-0006" ref-type="fig">6A</xref>). The results indicated that compared to the D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp, EX&#x02010;527 significantly reduced the expression of &#x003b2;&#x02010;gal protein (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp&#x02009;+&#x02009;EX&#x02010;527: D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp&#x02009;=&#x02009;0.87 vs. 0.62, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05) (Figure&#x000a0;<xref rid="acel70166-fig-0006" ref-type="fig">6B,C</xref>). Meanwhile, significant changes were found in the expression of key proteins within the Sirt1/P53/P21/Rb signaling pathway following EX&#x02010;527 intervention compared to the D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp group, such as a significant decrease in Sirt1 protein (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp&#x02009;+&#x02009;EX&#x02010;527: D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp&#x02009;=&#x02009;0.74 vs. 1.08, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05), alongside significant increases in P53 (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp&#x02009;+&#x02009;EX&#x02010;527: D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp&#x02009;=&#x02009;0.77 vs. 0.56, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05), P21 (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp&#x02009;+&#x02009;EX&#x02010;527: D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp =0.86 vs. 0.61, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05), and Rb (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp&#x02009;+&#x02009;EX&#x02010;527: D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp =0.87 vs. 0.64, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05) (Figure&#x000a0;<xref rid="acel70166-fig-0006" ref-type="fig">6D&#x02013;H</xref>). Furthermore, as previously assessed, EX&#x02010;527 effectively inhibited cell viability (D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp&#x02009;+&#x02009;EX&#x02010;527: D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp&#x02009;=&#x02009;113.20% vs. 191.2%, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01) (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S5A</xref>), but did not significantly affect the expression of the four enzymes (IDO, TDO, KMO, and NADS) compared to the D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp group, nor did it influence NAD<sup>+</sup> synthesis (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S5B&#x02212;F</xref>). Notably, EX&#x02010;527 significantly impacted the transcription levels of Sirt1/P53/P21/Rb signaling pathway&#x02010;related factors (Sirt1, P53, P21, and Rb) to varying extents (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S5G&#x02212;J</xref>). Thus, the antiaging effect exhibited by L&#x02010;Trp at the cellular level through modulation of the Sirt1/P53/P21/Rb signaling pathway is attenuated after the use of EX&#x02010;527.</p><fig position="float" fig-type="FIGURE" id="acel70166-fig-0006"><label>FIGURE 6</label><caption><p>The inhibitor of EX&#x02010;527 confirmed that L&#x02010;tryptophan can ameliorate cellular senescence by regulating the Sirt1/P53/P21/Rb signaling pathway at the cellular and animal level. (A) Flowchart of the cellular experiment. (B) Western blot analysis of &#x003b2;&#x02010;gal. (C) Quantification of &#x003b2;&#x02010;gal. (D) Western blot of Sirt1, P53, P21 and Rb protein. (E&#x02013;H) Quantification of Sirt1, P53, P21 and Rb (<italic toggle="yes">n</italic>&#x02009;=&#x02009;5). (I) Flowchart of experimental animals. (J) Western blot analysis of the protein of &#x003b2;&#x02010;gal. (K) Quantification of &#x003b2;&#x02010;gal. (L&#x02013;O) Levels of key enzymes IDO, TDO, KMO, and NADS in the tryptophan metabolism pathway (<italic toggle="yes">n</italic>&#x02009;=&#x02009;4). (P) The content of NAD<sup>+</sup> (<italic toggle="yes">n</italic>&#x02009;=&#x02009;4). (Q) Western blot of Sirt1, P53, P21 and Rb protein. (R&#x02010;U) Quantification of Sirt1, P53, P21 and Rb protein (<italic toggle="yes">n</italic>&#x02009;=&#x02009;5). IDO: Indoleamine 2,3&#x02010;dioxygenase. TDO: Tryptophan 2,3&#x02010;dioxygenase. KMO: Kynurenine 3&#x02010;monooxygenase. NADS: NAD synthetase. NAD<sup>+</sup>: Nicotinamide adenine dinucleotide. D&#x02010;gal: D&#x02010;gal group. D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp: D&#x02010;gal&#x02009;+&#x02009;L&#x02010;tryptophan group. D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp&#x02009;+&#x02009;EX&#x02010;527: D&#x02010;gal&#x02009;+&#x02009;L&#x02010;tryptophan&#x02009;+&#x02009;EX&#x02010;527 group. M: Model group. BP: <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B. pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 group. BP&#x02009;+&#x02009;EX&#x02010;527: <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B. pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08&#x02009;+&#x02009;EX&#x02010;527 group. Data were presented as mean&#x02009;&#x000b1;&#x02009;SD, and analyzed using one&#x02010;way ANOVA for statistical significance, followed by Tukey's test for multiple comparisons. Significance levels were indicated as *<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05 and **<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01. &#x0201c;ns&#x0201d; was no significant.</p></caption><graphic xlink:href="ACEL-24-e70166-g007" position="anchor" id="jats-graphic-13"/></fig><p>Similarly, EX&#x02010;527 was used for validation at the animal level (Figure&#x000a0;<xref rid="acel70166-fig-0006" ref-type="fig">6I</xref>). Results indicated that, compared to the BP group, EX&#x02010;527 significantly increased &#x003b2;&#x02010;gal protein expression (BP&#x02009;+&#x02009;EX&#x02010;527: BP =0.75 vs. 0.51, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05) (Figure&#x000a0;<xref rid="acel70166-fig-0006" ref-type="fig">6J&#x02013;K</xref>). Simultaneously, EX&#x02010;527 had no impact on the levels of IDO, TDO, KMO, NADS, and NAD<sup>+</sup> in the brain tissue (Figure&#x000a0;<xref rid="acel70166-fig-0006" ref-type="fig">6L&#x02013;P</xref>). However, following EX&#x02010;527 intervention, significant repression of the Sirt1/P53/P21/Rb signaling pathway proteins was observed, with a notable decrease in Sirt1 protein (BP&#x02009;+&#x02009;EX&#x02010;527: BP =0.77 vs. 1.02, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05), alongside significant increases in P53 (BP&#x02009;+&#x02009;EX&#x02010;527: BP =0.96 vs. 0.75, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01), P21 (BP&#x02009;+&#x02009;EX&#x02010;527: BP&#x02009;=&#x02009;0.78 vs. 0.55, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05), and Rb (BP&#x02009;+&#x02009;EX&#x02010;527: BP&#x02009;=&#x02009;1.00 vs. 0.63, <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01) proteins (Figure&#x000a0;<xref rid="acel70166-fig-0006" ref-type="fig">6Q&#x02013;U</xref>). Additionally, compared to the BP group, EX&#x02010;527 intervention resulted in varying degrees of reduced motor function in the mice. However, hippocampal neuronal damage was unchanged (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S6A&#x02212;F</xref>). Concurrently, the tight junction genes (<italic toggle="yes">ZO&#x02010;1</italic> and <italic toggle="yes">Occludin</italic>), along with L&#x02010;Trp levels in feces, serum, and brain tissues, were unaffected (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S6G&#x02212;K</xref>). The transcriptional levels of the Sirt1/P53/P21/Rb pathway were assessed and found that EX&#x02010;527 significantly affected <italic toggle="yes">Sirt1</italic>, <italic toggle="yes">P53</italic>, <italic toggle="yes">P21</italic>, and <italic toggle="yes">Rb</italic> gene expression levels to varying extents (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S6L&#x02212;O</xref>). Finally, the gut microbial composition was analyzed. Compared to the BP group, EX&#x02010;527 intervention resulted in decreased &#x003b1;&#x02010;diversity and OTUs, while no differences were observed in &#x003b2;&#x02010;diversity, with the LEFSe analysis revealing only five species differences (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S7A&#x02212;D</xref>). At both the phylum and genus levels, varying degrees of effect on the species composition were noted, including a reduced relative abundance of beneficial microbiota (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S7E&#x02212;I</xref>). Similarly, after EX&#x02010;527 intervention, the levels of <italic toggle="yes">Bifidobacterium</italic> significantly decreased (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S7J</xref>). Therefore, these results indicate that the effect of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 regulating the Sirt1/P53/P21/Rb signaling pathway to delay aging in SAMP8 mice is reduced after intervention with EX&#x02010;527.</p></sec></sec><sec sec-type="discussion" id="acel70166-sec-0008"><label>3</label><title>Discussion</title><p>Aging is a universal issue faced by countries around the globe, characterized by a decline in physiological functions that increases the risk of various age&#x02010;related diseases and ultimately leads to mortality (Zhang, Wang, et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0057" ref-type="bibr">2023</xref>). In recent years, a wealth of research has indicated that regulating the gut microbiota has emerged as a promising antiaging strategy, demonstrating significant potential and prospects (Cai et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0004" ref-type="bibr">2024</xref>; Gao et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0017" ref-type="bibr">2023</xref>). However, while probiotic supplementation is a common method for modulating gut microbiota, there remains a notable lack of development in novel strains with antiaging properties, warranting further exploration. In this study, metagenomics and culturomics were utilized to identify new antiaging strains within the feces of centenarians from Jiangxi Province. Furthermore, the research aimed to investigate the antiaging effects and mechanisms of these strains at both animal and cellular levels, thus providing new data to support the development of innovative live microbial preparations for antiaging.</p><p>This study employed metagenomic technology to conduct an in&#x02010;depth analysis of the gut microbiota composition in centenarians from Jiangxi Province, China. The results revealed a significant predominance of <italic toggle="yes">Bacteroides</italic> in the microbial structure, while the abundance of potentially pathogenic bacteria was relatively low (Figure&#x000a0;<xref rid="acel70166-fig-0001" ref-type="fig">1</xref> and Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S1</xref>). These findings align with previous research reports (Pang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0039" ref-type="bibr">2023</xref>), suggesting a close association between gut microbiota balance and healthy aging. Particularly noteworthy was the marked enrichment of <italic toggle="yes">Bifidobacterium</italic>, especially <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content>, a result consistent with multiple recent studies on the microbiomes of long&#x02010;lived populations (Wang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0047" ref-type="bibr">2022</xref>), indicating that this bacterial species may play an important role in the healthy aging process.</p><p>To further investigate the functional characteristics of these microorganisms, we successfully isolated and cultured 1508 strains of gut microbes using culturomics techniques (Table&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S2</xref>). Notably, among these, the number of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> (109 strains) held an absolute predominance within the <italic toggle="yes">Bifidobacterium</italic> genus. This discovery not only validated the metagenomic analysis results but also confirmed the special status of this bacterial species in the gut of long&#x02010;lived populations at the cultivable strain level. Through systematic in&#x000a0;vitro screening, we identified a <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> strain, NCU&#x02010;08, which exhibited excellent probiotic properties, including growth vitality, acid tolerance, and bile salt resistance. This strain demonstrated probiotic capabilities similar to those of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bifidobacterium animalis</italic>
+</styled-content> CP&#x02010;9 reported by Tsai et&#x000a0;al.&#x000a0;(<xref rid="acel70166-bib-0045" ref-type="bibr">2022</xref>), providing an ideal research material for subsequent animal experiments to explore its antiaging mechanisms.</p><p>To investigate the antiaging effects of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08, we used the senescence&#x02010;accelerated mouse model SAMP8 as an aging animal model. The experimental results showed that <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 intervention significantly improved aging&#x02010;related behavioral deficits, alleviated hippocampal neuronal damage, and reduced the expression of the senescence marker &#x003b2;&#x02010;galactosidase. Additionally, NCU&#x02010;08 decreased the relative abundance of <italic toggle="yes">Bacteroides</italic> while increasing the relative abundance of the beneficial bacterium <italic toggle="yes">Lactobacillus</italic> (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2</xref>). These findings are consistent with previous reports on the antiaging effects of probiotics (Fang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0016" ref-type="bibr">2021</xref>), such as a probiotic combination that effectively improved behavioral performance in SAMP8 mice, suppressed neuroinflammation, upregulated Sirt1 expression to protect hippocampal neurons, and modulated gut microbiota. Therefore, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 effectively ameliorated aging characteristics in SAMP8 mice.</p><p>Currently, tryptophan metabolism has emerged as a potential target for antiaging interventions and has garnered widespread attention (Goot and Nollen&#x000a0;<xref rid="acel70166-bib-0018" ref-type="bibr">2013</xref>) By modulating the tryptophan metabolic pathway&#x02014;particularly by inhibiting the kynurenine pathway and elevating NAD<sup>+</sup> levels&#x02014;it may be possible to achieve effective strategies for delaying aging (Braidy et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0003" ref-type="bibr">2011</xref>; Dang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0012" ref-type="bibr">2023</xref>). Notably, targeted metabolomic analysis revealed that NCU&#x02010;08 significantly increased L&#x02010;Trp levels in aging mice (Figure&#x000a0;<xref rid="acel70166-fig-0003" ref-type="fig">3</xref>), suggesting that L&#x02010;Trp may be the active compound responsible for NCU&#x02010;08's antiaging effects in SAMP8 mice. L&#x02010;Trp is a neutral aromatic amino acid containing an indole group and is an essential amino acid for humans and animals. It can alleviate anxiety, depression, and insomnia (Zhang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0056" ref-type="bibr">2024</xref>), promote infant neurodevelopment (Manjarrez et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0031" ref-type="bibr">1998</xref>), and maintain gut health in hosts (Chen et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0005" ref-type="bibr">2024</xref>). In the field of aging research, L&#x02010;Trp has been shown to improve neurotransmission and memory behavior in aged rats (Esteban et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0015" ref-type="bibr">2010</xref>). A high&#x02010;L&#x02010;Trp diet can prevent age&#x02010;related declines in hippocampal serotonin levels, thereby enhancing cognitive function in aging individuals (Musumeci et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0034" ref-type="bibr">2017</xref>). Dietary L&#x02010;Trp supplementation also significantly ameliorated neurodegeneration and inflammatory responses in D&#x02010;galactose&#x02010;induced aging mice (Yin et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0053" ref-type="bibr">2021</xref>). Based on these findings, we hypothesized that L&#x02010;Trp might mitigate aging in SAMP8 mice. Further in&#x000a0;vitro experiments confirmed this hypothesis: Compared to other tryptophan metabolites (XA and ILA), L&#x02010;Trp exhibited more pronounced cytoprotective effects, effectively alleviating D&#x02010;galactose&#x02010;induced cellular senescence (Figure&#x000a0;<xref rid="acel70166-supitem-0001" ref-type="supplementary-material">S3</xref>). Interestingly, we also detected the presence of L&#x02010;Trp in the fermentation supernatant of NCU&#x02010;08 (Figure&#x000a0;<xref rid="acel70166-fig-0003" ref-type="fig">3L</xref>), suggesting that NCU&#x02010;08 may produce L&#x02010;Trp either directly or through metabolic substrates. Notably, L&#x02010;Trp may be metabolized into other indole derivatives, such as indole&#x02010;3&#x02010;acetic acid, to exert antiaging effects. In summary, these findings provide evidence that NCU&#x02010;08 may delay aging by modulating L&#x02010;Trp levels.</p><p>To further investigate the antiaging effects of L&#x02010;Trp at the animal level, we administered L&#x02010;Trp interventions to aging SAMP8 mice. The results demonstrated that, similar to the previously observed effects of NCU&#x02010;08 strain intervention (Figure&#x000a0;<xref rid="acel70166-fig-0002" ref-type="fig">2</xref>), L&#x02010;Trp intervention alone significantly improved motor dysfunction in aging mice, alleviated hippocampal neuronal damage, and reduced the expression levels of the aging marker &#x003b2;&#x02010;gal (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4</xref>). This finding aligns with the results reported by He et&#x000a0;al.&#x000a0;(<xref rid="acel70166-bib-0021" ref-type="bibr">2020</xref>), suggesting that L&#x02010;Trp possesses anti&#x02010;aging properties. Yu et&#x000a0;al. found that <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Lactobacillus plantarum</italic>
+</styled-content> FLPL05 altered the composition of the gut microbiota in naturally aging mice, particularly the proportion of <italic toggle="yes">Lactobacillus</italic> (Yu et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0054" ref-type="bibr">2023</xref>). As a dominant gut microbiota in mice, <italic toggle="yes">Lactobacillus</italic> has been proven to delay aging by modulating gut microbiota balance and oxidative stress levels (Chen et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0006" ref-type="bibr">2023</xref>, <xref rid="acel70166-bib-0007" ref-type="bibr">2022</xref>). Similarly, our results support this notion, as L&#x02010;Trp modified the gut microbiota composition in SAMP8 mice, notably increasing the relative abundance of <italic toggle="yes">Lactobacillus</italic>, while no significant change was observed in <italic toggle="yes">Bifidobacterium</italic> abundance. Additionally, studies have shown that Li et&#x000a0;al. discovered theaflavins in black tea alleviated aging&#x02010;related cognitive dysfunction via the microbiota&#x02010;gut&#x02010;brain axis (Li, Zhang, et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0028" ref-type="bibr">2023</xref>). Therefore, we hypothesized whether L&#x02010;Trp exerts its antiaging effects. Our results revealed that L&#x02010;Trp intervention significantly elevated L&#x02010;Trp levels in feces, serum, and brain tissues, while also markedly increasing the gene expression of tight junction proteins ZO&#x02010;1 and Occludin in intestinal tissues (Figure&#x000a0;<xref rid="acel70166-fig-0004" ref-type="fig">4</xref>). However, our findings only suggest that L&#x02010;Trp may regulate brain aging, and further precise experiments are required for validation.</p><p>To further investigate the antiaging mechanism of L&#x02010;Trp, we established a D&#x02010;galactose&#x02010;induced cellular senescence model using HT22 cells. The experimental results demonstrated that compared with the D&#x02010;gal group, L&#x02010;Trp treatment significantly enhanced cell viability (<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.01) and reduced the expression level of senescence marker &#x003b2;&#x02010;gal (<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05), confirming the definitive antiaging effect of L&#x02010;Trp at the cellular level (Figure&#x000a0;<xref rid="acel70166-fig-0005" ref-type="fig">5</xref>). Additionally, to identify the target genes of L&#x02010;Trp, we examined the expression of several common senescence&#x02010;related genes using RT&#x02010;qPCR. Compared with the D&#x02010;gal group, only two genes showed significant changes after L&#x02010;Trp intervention: a marked decrease in P53 expression and a significant increase in Sirt1 expression. These findings are consistent with numerous studies highlighting the importance of Sirt1 in aging. For instance, Sirt1, an NAD<sup>+</sup>&#x02010;dependent deacetylase, has been shown to extend lifespan and improve health status in mice (Mitchell et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0032" ref-type="bibr">2014</xref>). Furthermore, resveratrol has been reported to promote longevity and enhance glucose homeostasis by activating NAD<sup>+</sup>&#x02010;dependent Sirt1 (Koo and Montminy&#x000a0;<xref rid="acel70166-bib-0025" ref-type="bibr">2006</xref>). At the molecular level, Sirt1 can inhibit cellular senescence by deacetylating P53 (Cheng et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0009" ref-type="bibr">2021</xref>). Additionally, studies have demonstrated that Serpine1 promotes senescence in type II alveolar epithelial cells through the P53&#x02010;P21&#x02010;Rb signaling axis (Jiang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0022" ref-type="bibr">2017</xref>). Based on this evidence, we hypothesized that L&#x02010;Trp might exert its antiaging effects by promoting NAD<sup>+</sup> biosynthesis through the kynurenine pathway, thereby activating Sirt1 expression and ultimately inhibiting the P53/P21/Rb signaling pathway. To test this hypothesis, we systematically analyzed key molecules in the tryptophan metabolic pathway, NAD<sup>+</sup> levels, and the Sirt1/P53/P21/Rb signaling pathway. Fortunately, our results confirmed this hypothesis. The experimental data revealed that compared with the D&#x02010;gal group, L&#x02010;Trp treatment significantly enhanced the activity of metabolic enzymes (IDO, TDO, KMO, and NADS) and increased NAD<sup>+</sup> content, while markedly altering the expression of key proteins (Sirt1, P53, P21, and Rb). These results collectively suggest that L&#x02010;Trp may exert its antiaging effects by promoting NAD<sup>+</sup> biosynthesis and subsequently regulating the Sirt1/P53/P21/Rb signaling pathway.</p><p>Finally, to validate the role of the Sirt1/P53/P21/Rb signaling pathway in aging, we employed the inhibitor EX&#x02010;527 in both in&#x000a0;vitro and in&#x000a0;vivo experiments. EX&#x02010;527 is a potent and selective Sirt1 inhibitor that has been widely used to investigate aging mechanisms (Wan et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0046" ref-type="bibr">2021</xref>; Xing et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0051" ref-type="bibr">2023</xref>). Previous studies have demonstrated that isoliquiritigenin prevents doxorubicin&#x02010;induced liver injury in rats by upregulating and activating SIRT1, while EX&#x02010;527 reverses this protective effect (Al&#x02010;Qahtani et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0001" ref-type="bibr">2022</xref>). Additionally, EX&#x02010;527 reduced the NAD<sup>+</sup>/NADH ratio, increased acetylated p53 levels, abolished the cardioprotective effects of taurine in transverse aortic constriction mice, and enhanced apoptosis and oxidative stress (Liu et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0030" ref-type="bibr">2020</xref>). Similarly, our data confirm the efficacy of EX&#x02010;527 in inhibiting Sirt1. Both cellular and animal experiments demonstrated that EX&#x02010;527 suppresses Sirt1 gene expression and inhibits the activation of the Sirt1/P53/P21/Rb signaling pathway (Figure&#x000a0;<xref rid="acel70166-fig-0006" ref-type="fig">6</xref>). Notably, EX&#x02010;527 does not affect tryptophan metabolism&#x02010;related indicators (the enzyme activities of IDO, TDO, KMO, NADS, and NAD<sup>+</sup> levels) and fails to ameliorate hippocampal neuronal damage, suggesting that the neuroprotective role of this pathway may be tissue&#x02010;specific. These results confirm that strain NCU&#x02010;08 delays aging by modulating L&#x02010;Trp to activate the Sirt1/P53/P21/Rb pathway.</p><p>Here, there are still some limitations to this study. (1) First, due to the limited number of centenarians recruited for this study, future research should include a larger sample size. Additionally, the relative abundance of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> should be assessed in different age groups to confirm its high enrichment in the guts of centenarians. (2) Due to the requirements for large sample sizes, complex indicators, and long&#x02010;term observation when evaluating multi&#x02010;organ systems, this study did not conduct comprehensive anti&#x02010;aging research on NCU&#x02010;08's effects on other organs, thus preventing a full assessment of its antiaging potential. (3) This study did not precisely quantify the colonization of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> in mice. Further validation using digital PCR or metagenomics approaches is required for accurate measurement. (4) During the process of NCU&#x02010;08 intervention on the gut microbiota, the tryptophan synthesized by the gut microbiota may influence the results, and further studies using germ&#x02010;free animals are needed to eliminate this factor. Meanwhile, it remains unclear whether NCU&#x02010;08 produces L&#x02010;Trp through synthesis or substrate utilization. Further investigation based on genomic data is required to elucidate the specific metabolic pathway. (5) Since EX&#x02010;527 has not completely silence the gene, future studies should employ gene knockout techniques to validate the role of the Sirt1 gene.</p></sec><sec sec-type="conclusions" id="acel70166-sec-0009"><label>4</label><title>Conclusion</title><p>In this study, metagenomics and culturomics were used to reveal the compositional characteristics of the gut microbiota in centenarians. At the same time, a strain of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 with good probiotic properties was obtained based on the screening of probiotic properties. Furthermore, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 was confirmed at the animal level to significantly improve the behavioral characteristics of mice, reduce the expression of the senescence marker protein &#x003b2;&#x02010;gal, enhance the intestinal barrier, and alter the composition of the gut microbiota. At the same time, L&#x02010;Trp was confirmed to be the core molecule of the antiaging effect of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08. In addition, combined with animal and cellular senescence models and inhibitor interventions, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 produced L&#x02010;Trp, which was converted into NAD<sup>+</sup> through the kynurenine pathway, thereby activating the Sirt1/P53/P21/Rb signaling pathway to improve aging (Figure&#x000a0;<xref rid="acel70166-fig-0007" ref-type="fig">7</xref>). Future research should try to discover other new strains in centenarian feces that may be equally important for aging and longevity. Furthermore, the genetic modification of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> using synthetic biology techniques may open new avenues for anti&#x02010;aging research. This study provides important data support for the development of antiaging microbial agents.</p><fig position="float" fig-type="FIGURE" id="acel70166-fig-0007"><label>FIGURE 7</label><caption><p>Potential molecular mechanism of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B. pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 in delaying aging of SAMP8 mice by regulating the Sirt1/P53/P21/Rb signaling pathway. <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B. pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 was isolated from the feces of seven centenarians using metagenomics. After gavage administration to SAMP8 mice, the strain added the content of L&#x02010;tryptophan. L&#x02010;tryptophan traversed the intestinal tract and blood&#x02013;brain barrier, entered hippocampal neurons, and was metabolized to produce NAD<sup>+</sup>. The increased NAD<sup>+</sup> activated the <italic toggle="yes">Sirt1</italic> gene, inhibiting the production of senescence&#x02010;associated proteins P53, P21, and Rb, which decreased the production of senescence proteins, thereby delaying aging.</p></caption><graphic xlink:href="ACEL-24-e70166-g002" position="anchor" id="jats-graphic-15"/></fig></sec><sec sec-type="materials-and-methods" id="acel70166-sec-0010"><label>5</label><title>Materials and Methods</title><sec id="acel70166-sec-0011"><label>5.1</label><title>Collection of Fecal Samples From Centenarians in Jiangxi Province, China</title><p>This study was collaboratively conducted by our team and Jiangxi Shanjian Biotechnology Co. Ltd. in Zhanggong District, Ganzhou City, Jiangxi Province, China, in 2019. It received approval from the Zhanggong District Medical Ethics Committee (Approval No: 2019001), and all research procedures adhered strictly to the committee's ethical guidelines. Prior to recruitment, all subjects were thoroughly informed about the study's processes and significance. They voluntarily provided fecal samples and signed a written informed consent form. Fresh fecal samples were collected from each participant using sterile swabs, which were placed in sterile 50&#x02009;mL tubes. Each participant was required to submit two samples: one without glycerol and another containing 30% glycerol, both clearly labeled. Following collection, all fecal samples were immediately stored on dry ice. Upon arrival at the laboratory, the samples were then stored at &#x02212;80&#x000b0;C until further analysis.</p></sec><sec id="acel70166-sec-0012"><label>5.2</label><title>Analysis of Metagenomics and Culturomics</title><p>Total DNA was extracted from the feces of centenarians (without adding 30% glycerol) using a fecal genomic DNA extraction kit (DP328&#x02010;02, 50 times, Tiangen, China) and stored at &#x02212;20&#x000b0;C until whole genome shotgun (WGS) sequencing was performed. The sequencing was carried out on the Illumina NovaSeq/HiSeq sequencing platform at Personal Biotechnology Co. Ltd. in Shanghai, China. Following the methods from previous literature (Gu et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0019" ref-type="bibr">2021</xref>), the obtained raw data underwent quality assessment and filtering, after which the processed data were used for analysis. QIIME software was utilized to determine the composition and abundance of each sample at the phylum, class, order, family, genus, and species levels. Subsequently, R 3.5.1 software was employed to perform cluster analysis of the top 50 relative abundance operational taxonomic units that exhibited significant differences between groups, and a heatmap was generated. All raw data files can be accessed from the National Center for Biotechnology Information (NCBI) online database, and the specific GenBank accession number can be found in the relevant record (PRJNA1209849).</p><p>In this study, feces containing 30% glycerol from centenarians were extracted from a &#x02212;80&#x000b0;C freezer, and the fecal microorganisms were isolated based on previous research (Bazireh et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0002" ref-type="bibr">2020</xref>; Kaya et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0024" ref-type="bibr">2022</xref>). The specific steps included using five common media for microbial cultivation, including Luria&#x02010;Bertani (LB) (HB9305, 250&#x02009;g, HOPEBIO, China), Brain&#x02010;Heart Infusion (BHI) (HB8478, 250&#x02009;g, HOPEBIO, China), DeMan, Rogosa and Sharpe (MRS) (HB0384, 250&#x02009;g, HOPEBIO, China), Trypticase Soy Broth (TSB) (HB4114, 250&#x02009;g, HOPEBIO, China), and BBL Agar Medium (HB0396, 250&#x02009;g, HOPEBIO, China). After cultivating for 48&#x02009;h, single colonies were picked and transferred into liquid culture medium for further growth. Subsequently, DNA was extracted and sent to Sangon Biotech (Shanghai) Co. Ltd. for 16S rRNA sequencing. Primers were 27F (5&#x02032;&#x02212;GCAGAGTTCTCGGAGTCACGAAGAGTTTGATCCTGGCTCAG&#x02212;3&#x02032;) and 1492R (5&#x02032;&#x02212;AGCGGATCACTTCACACAGGACTACGGCTACCTTGTTACGA&#x02212;3&#x02032;). Finally, the nucleotide BLAST analysis was used in the NCBI database (<ext-link xlink:href="https://blast.ncbi.nlm.nih.gov/Blast.cgi" ext-link-type="uri">https://blast.ncbi.nlm.nih.gov/Blast.cgi</ext-link>). In addition, a Neighbor&#x02010;Joining phylogenetic tree was constructed for the isolated strain using MEGA 6.0 software (Myung et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0035" ref-type="bibr">2014</xref>), combining morphological characteristics (colony morphology and gram staining) and phylogenetic analysis to determine the taxonomic status of the strain. Furthermore, based on previously reported methods (Li, He, et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0029" ref-type="bibr">2023</xref>; Othman and Karim&#x000a0;<xref rid="acel70166-bib-0037" ref-type="bibr">2023</xref>), microbial characteristics of the strain were evaluated, including growth curve, acid resistance, bile salt resistance, acid production, salt tolerance (NaCl), and high&#x02010;temperature resistance.</p></sec><sec id="acel70166-sec-0013"><label>5.3</label><title>Experimental Animals and Treatments</title><p>The experimental animals used in this study were 5&#x02010;month&#x02010;old male SAMP8 mice, a model of accelerated aging, and SAMR1 mice, a model of normal aging, purchased from SPF (Beijing) Biotechnology Co. Ltd. Prior to the experiment, the mice were acclimatized for 1&#x02009;week under standard Specific Pathogen&#x02010;Free (SPF) conditions, which included a 12&#x02010;h light/dark cycle, a temperature of 22&#x000b0;C&#x02009;&#x000b1;&#x02009;3&#x000b0;C, and a relative humidity of 50%&#x02009;&#x000b1;&#x02009;15%. Mice were also provided with free access to food (Standard maintenance diet for mice/rats, SPF&#x02010;F02&#x02010;001, SPF (Beijing) Biotechnology Co. Ltd.) and water. L&#x02010;Trp (ST8320, 200&#x02009;mg, Solarbio, China) and the inhibitor Selisitat (EX&#x02010;527) (HY&#x02010;15452, 50&#x02009;mg, MedChemExpress, USA) were dissolved in sterile dimethyl sulfoxide (DMSO) (D8370, 500&#x02009;mL, Solarbio, China). Furthermore, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 was inoculated into MRS broth containing cysteine. After 48&#x02009;h of growth, the culture was centrifuged to obtain the precipitate, which was then resuspended in gelatin saline to achieve a bacterial suspension with a concentration of 10<sup>9</sup>&#x02009;CFU/mL. The doses of L&#x02010;Trp and EX&#x02010;527 were selected based on previously published literature (Liu et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0030" ref-type="bibr">2020</xref>; Zhang, Hu, et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0055" ref-type="bibr">2023</xref>) and preliminary experimental results.</p><p>To investigate the antiaging effect of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 derived from centenarians on SAMP8 mice, the mice were divided into three groups: (1) Control group (C group, <italic toggle="yes">n</italic>&#x02009;=&#x02009;10), SAMR1 mice were gavaged daily with an equivalent volume of gelatin saline as the probiotics for 12&#x02009;weeks; (2) Model group (M group, <italic toggle="yes">n</italic>&#x02009;=&#x02009;10), SAMP8 mice were gavaged daily with an equivalent volume of gelatin saline as the probiotics for 12&#x02009;weeks; (3) <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 group (BP group, <italic toggle="yes">n</italic>&#x02009;=&#x02009;10), SAMP8 mice were gavaged daily with 10<sup>9</sup>&#x02009;CFU/mL of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 for 12&#x02009;weeks. One week after the treatment ended, all mice underwent behavioral assessments and fecal sample collection. Finally, the mice were anesthetized, and serum, brain, and colon samples were collected. Two brain tissue samples per group were fixed with 4% paraformaldehyde for hematoxylin&#x02013;eosin (H&#x00026;E) staining, while the remaining samples were stored in a &#x02212;80&#x000b0;C freezer for subsequent research.</p><p>To explore the antiaging effect of L&#x02010;Trp on SAMP8 mice, the mice were divided into three groups: (1) Model group (M group, <italic toggle="yes">n</italic>&#x02009;=&#x02009;10), SAMP8 mice were gavaged daily with an equivalent volume of gelatin saline as the probiotics for 12&#x02009;weeks; (2) <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 group (BP group, <italic toggle="yes">n</italic>&#x02009;=&#x02009;10), SAMP8 mice were gavaged daily with 10<sup>9</sup>&#x02009;CFU/mL of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 for 12&#x02009;weeks; (3) L&#x02010;tryptophan group (L&#x02010;Trp group, <italic toggle="yes">n</italic>&#x02009;=&#x02009;10), SAMP8 mice were gavaged daily with 20&#x02009;mg/kg of L&#x02010;Trp for 12&#x02009;weeks. One week after the treatment ended, the mice were tested for relevant indicators as described above.</p><p>To verify the antiaging mechanism of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08, the EX&#x02010;527 inhibitor was selected for intervention. The mice were divided into three groups: (1) Model group (M group, <italic toggle="yes">n</italic>&#x02009;=&#x02009;10), SAMP8 mice were gavaged daily with an equivalent volume of gelatin saline as the probiotics for 12&#x02009;weeks; (2) <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 group (BP group, <italic toggle="yes">n</italic>&#x02009;=&#x02009;10), SAMP8 mice were gavaged daily with 10<sup>9</sup>&#x02009;CFU/mL of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 for 12&#x02009;weeks; (3) <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08&#x02009;+&#x02009;EX&#x02010;527 group (BP&#x02009;+&#x02009;EX&#x02010;527 group, <italic toggle="yes">n</italic>&#x02009;=&#x02009;10), SAMP8 mice were gavaged daily with 10<sup>9</sup>&#x02009;CFU/mL of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B.&#x02009;pseudocatenulatum</italic>
+</styled-content> NCU&#x02010;08 and received intraperitoneal injections of 5&#x02009;mg/kg of the inhibitor EX&#x02010;527, which was administered 4&#x02009;h before the probiotic intervention, for 12&#x02009;weeks. One week after the treatment ended, the mice were tested for relevant indicators as described above.</p><p>All animal experiments were conducted in accordance with the Guidelines for the Care and Use of Laboratory Animals from Nanchang University and were approved by the Animal Ethics Committee of Nanchang University (Ethics Number: NCULAE&#x02010;20221228051).</p></sec><sec id="acel70166-sec-0014"><label>5.4</label><title>Behavioral Experiments</title><p>Based on previous research methods (Wang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0049" ref-type="bibr">2023</xref>), a series of behavioral experiments were conducted, including the hanging wire test, open field test, and pole test. In brief, the hanging wire test recorded the time it took for the mice to descend from the top of the rod to the bottom. The open field test measured the total distance traveled by the mice and the distance traveled in the central area in 5&#x02009;min. The pole test recorded the duration the mice held onto a rope with their forepaws. Each experiment involved three parallel tests for each mouse, and the average was taken as the result.</p></sec><sec id="acel70166-sec-0015"><label>5.5</label><title>H&#x00026;E Staining</title><p>Mice brain tissue was fixed in 4% paraformaldehyde and subsequently dehydrated and embedded. Tissue samples were then sliced into 5&#x02010;micron thick sections using a microtome (CM1850, Leica, Germany). The sections were stained with H&#x00026;E and observed for morphological changes using an optical microscope (Eclipse 80i, Nikon, Japan).</p></sec><sec id="acel70166-sec-0016"><label>5.6</label><title>Cell Models and Interventions</title><p>HT22 mouse hippocampal neuronal cells were purchased from Wuhan Pricella Biotechnology Co. Ltd. (CL&#x02010;0697, Pricella, China) and cultured in plates with DMEM medium (11995, 500&#x02009;mL, Solarbio, China) supplemented with 10% Fetal Bovine Serum (FBS) (S9030, 100&#x02009;mL, Solarbio, China) and 1% penicillin&#x02013;streptomycin (P1400, 100&#x02009;mL, Solarbio, China). The cells were maintained at 37&#x000b0;C in a 5% CO<sub>2</sub> atmosphere.</p><p>In order to investigate the antiaging effects of L&#x02010;Trp at the cellular level, an aging cell model using D&#x02010;gal (SG8010, 100&#x02009;mg, Solarbio, China) was established. The experiment was divided into three groups: (1) PBS group, which received an intervention of an equal volume of PBS for 24&#x02009;h; (2) D&#x02010;gal group, which received an intervention of 100&#x02009;mM D&#x02010;gal for 24&#x02009;h; (3) D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp group, which received an intervention of 100&#x02009;mM D&#x02010;gal and 20&#x02009;&#x003bc;M&#x02009;L&#x02010;Trp for 24&#x02009;h.</p><p>To explore the mechanism of L&#x02010;Trp's antiaging effect, the EX&#x02010;527 was selected for verification. The experiment was divided into three groups: (1) D&#x02010;gal group, which received an intervention of 100&#x02009;mM D&#x02010;gal for 24&#x02009;h; (2) D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp group, which received an intervention of 100&#x02009;mM D&#x02010;gal and 20&#x02009;&#x003bc;M&#x02009;L&#x02010;Trp for 24&#x02009;h; (3) D&#x02010;gal&#x02009;+&#x02009;L&#x02010;Trp&#x02009;+&#x02009;EX&#x02010;527 group, which received an intervention of 100&#x02009;mM D&#x02010;gal, 20&#x02009;&#x003bc;M L&#x02010;Trp, and 10&#x02009;&#x003bc;M EX&#x02010;527 for 24&#x02009;h.</p><p>HT22 cells were treated once they reached approximately 70% confluence. After all interventions were completed, cell samples were collected for subsequent experiments.</p></sec><sec id="acel70166-sec-0017"><label>5.7</label><title>Cell Viability Assay</title><p>Cell viability for the treated groups was assessed strictly following the protocol provided with the Cell Counting Kit&#x02010;8 (CCK&#x02010;8) (C0038, 500 times, Biyotime China).</p></sec><sec id="acel70166-sec-0018"><label>5.8</label><title>Western Blot</title><p>Brain tissue and cell pellets were lysed in RIPA lysis buffer containing a proteinase inhibitor mixture (50&#x02009;&#x000d7;&#x02009;Cocktail) (G2006&#x02010;250UL, 250&#x02009;&#x003bc;L, Servicebio, China). The samples were homogenized on ice and centrifuged at 10,000&#x02009;rpm for 4&#x000b0;C. The collected supernatant was used to obtain protein samples. These protein samples were separated by sodium dodecyl sulfate&#x02010;polyacrylamide gel electrophoresis (SDS&#x02010;PAGE). After separation, proteins were transferred to a polyvinylidene fluoride (PVDF) membrane, which was subsequently blocked with nonfat milk and incubated overnight at 4&#x000b0;C with primary antibodies. The primary antibodies included Beta Galactosidase Monoclonal antibody (&#x003b2;&#x02010;gal) (66586&#x02010;1&#x02010;Ig, 50&#x02009;&#x003bc;L, Proteintech, China), SIRT1 Rabbit pAb (Sirt1) (YT4302, 40&#x02009;&#x003bc;L, Immunoway, USA), p53 (6C4) Mouse mAb (P53) (YM3052, 40&#x02009;&#x003bc;L, Immunoway, USA), Rb Rabbit pAb (Rb) (YT4023, 40&#x02009;&#x003bc;L, Immunoway, USA), p21 Rabbit mAb (P21) (R381102, 50&#x02009;&#x003bc;L, Zenbio, China), and Beta Actin Monoclonal antibody (&#x003b2;&#x02010;actin) (66009&#x02010;1&#x02010;Ig, 100&#x02009;&#x003bc;L, Proteintech, China). Subsequently, the membranes were incubated with corresponding secondary antibodies (anti&#x02010;mouse, SA00001&#x02010;1, 100&#x02009;&#x003bc;L, Proteintech, China; anti&#x02010;rabbit, SA00001&#x02010;2, 100&#x02009;&#x003bc;L, Proteintech, China). Finally, a chemiluminescent solution (32209, 250&#x02009;mL, Thermo Fisher, USA) was added to detect the specific proteins. Protein bands were quantified using ImageJ software (v1.8.0, USA) for subsequent analysis.</p></sec><sec id="acel70166-sec-0019"><label>5.9</label><title>
+<styled-content style="fixed-case" toggle="no">RT</styled-content>&#x02010;<styled-content style="fixed-case" toggle="no">qPCR</styled-content>
+</title><p>Total RNA from brain tissue, colon, and cell pellets was extracted using TRIzol reagent (10296010CN, 100&#x02009;mL, Gibco, USA). Subsequently, RNA was reverse transcribed to cDNA using a reverse transcription kit (RR047A, Takara, Japan). Following this, real&#x02010;time reverse transcriptase quantitative polymerase chain reaction (RT&#x02010;qPCR) was performed on a ViiA 7 Real&#x02010;Time PCR System (Applied Biosystems, USA) using the TB Green Premix Ex TaqTM (with Tli RNaseH Plus) kit (RR420A, Takara, Japan) to quantify the relative expression of specific genes in the samples. The genes analyzed included <italic toggle="yes">P16</italic>, <italic toggle="yes">P21</italic>, <italic toggle="yes">CD38</italic>, <italic toggle="yes">Klotho</italic>, Silent information regulator 1 (<italic toggle="yes">Sirt1</italic>), Silent information regulator 3 (<italic toggle="yes">Sirt3</italic>), Silent information regulator 6 (<italic toggle="yes">Sirt6</italic>), Activating Transcription Factor 4 (<italic toggle="yes">ATF4</italic>), <italic toggle="yes">P53</italic>, <italic toggle="yes">Occludin</italic>, and Zonula Occludens&#x02010;1 (<italic toggle="yes">ZO&#x02010;1</italic>). Results were normalized to the housekeeping gene glyceraldehyde&#x02010;3&#x02010;phosphate dehydrogenase (<italic toggle="yes">GAPDH</italic>). Additionally, total DNA from mouse feces was extracted using a fecal genomic DNA extraction kit (DP328&#x02010;02, 50 times, Tiangen, China), and similar fluorescence quantification was conducted to determine the relative levels of <italic toggle="yes">Bifidobacterium</italic> (<italic toggle="yes">Bif</italic>) in the feces. Results were normalized to the bacterial reference gene 16S rDNA (<italic toggle="yes">16S</italic>). Relative expression levels were calculated using the 2<sup>&#x02212;&#x00394;&#x00394;Ct</sup> method, with each experiment conducted in six parallel replicates. The primer sequences were shown in Table&#x000a0;<xref rid="acel70166-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="acel70166-tbl-0001" content-type="TABLE"><label>TABLE 1</label><caption><p>Primer sequences for quantitative RT&#x02010;qPCR.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Primers</th><th align="center" valign="bottom" rowspan="1" colspan="1">Forward (5&#x02032;&#x02212;3&#x02032;)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Reverse (5&#x02032;&#x02212;3&#x02032;)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">P16</td><td align="center" valign="top" rowspan="1" colspan="1">CGTACCCCGATTCAGGTGAT</td><td align="center" valign="top" rowspan="1" colspan="1">TTGAGCAGAAGAGCTGCTACG</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">P21</td><td align="center" valign="top" rowspan="1" colspan="1">AGAGGGAGCCTGAAGACTGT</td><td align="center" valign="top" rowspan="1" colspan="1">TCAGACACCAGAGTGCAAGA</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD38</td><td align="center" valign="top" rowspan="1" colspan="1">TGGTCCTGATCGCCTTGGTAGTAG</td><td align="center" valign="top" rowspan="1" colspan="1">GTGTCCTCCAGGGTGAACATCTTTC</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Klotho</td><td align="center" valign="top" rowspan="1" colspan="1">TGTGAATGAGGCTCTGAAAGC</td><td align="center" valign="top" rowspan="1" colspan="1">GAGCGATCACTAAGTGAATACG</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sirt1</td><td align="center" valign="top" rowspan="1" colspan="1">GGAGCAGATTAGTAAGCGGCTTG</td><td align="center" valign="top" rowspan="1" colspan="1">GTTACTGCCACAGGAACTAGAGG</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sirt3</td><td align="center" valign="top" rowspan="1" colspan="1">GCCCAATGTCACTCACTACTTCCTG</td><td align="center" valign="top" rowspan="1" colspan="1">CCACCAGCCTTTCCACACCATG</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sirt6</td><td align="center" valign="top" rowspan="1" colspan="1">GCACCGTGGCTAAGGCAAGG</td><td align="center" valign="top" rowspan="1" colspan="1">GTGATGGACAGGTCGGCGTTC</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ATF4</td><td align="center" valign="top" rowspan="1" colspan="1">CCTATAAAGGCTTGCGGCCA</td><td align="center" valign="top" rowspan="1" colspan="1">TGAAGAGCGCCATGGCTTAG</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Rb</td><td align="center" valign="top" rowspan="1" colspan="1">GATAACCTTGAACCTGCTTGTC</td><td align="center" valign="top" rowspan="1" colspan="1">GGAGATATGCTAGACGGTACAC</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">P53</td><td align="center" valign="top" rowspan="1" colspan="1">CACAGCGTGGTGGTACCTTATGAG</td><td align="center" valign="top" rowspan="1" colspan="1">TGGTAAGGATAGGTCGGCGGTTC</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ZO&#x02010;1</td><td align="center" valign="top" rowspan="1" colspan="1">TTTTTGACAGGGGGAGTGG</td><td align="center" valign="top" rowspan="1" colspan="1">TGCTGCAGAGGTCAAAGTTCAAG</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Occludin</td><td align="center" valign="top" rowspan="1" colspan="1">ATGTCCGGCCGATGCTCTC</td><td align="center" valign="top" rowspan="1" colspan="1">TTTGGCTGCTCTTGGGTCTGTAT</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">&#x003b2;&#x02010;galactosidase</td><td align="center" valign="top" rowspan="1" colspan="1">CGGATACCCCGCTTCTACTG</td><td align="center" valign="top" rowspan="1" colspan="1">AGTTCCAGGGCACGTACATC</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GAPDH</td><td align="center" valign="top" rowspan="1" colspan="1">CTCATGACCACAGTCCATGC</td><td align="center" valign="top" rowspan="1" colspan="1">CACATTGGGGGTAGGAACAC</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bif</td><td align="center" valign="top" rowspan="1" colspan="1">TCGCGTC(C/T)GGTGTGAAAG</td><td align="center" valign="top" rowspan="1" colspan="1">CCACATCCAGC(A/G)TCCAC</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">16S</td><td align="center" valign="top" rowspan="1" colspan="1">ACTCCTACGGGAGGCAGCAGT</td><td align="center" valign="top" rowspan="1" colspan="1">TATTACCGCGGCTGCTGGC</td></tr></tbody></table></table-wrap></sec><sec id="acel70166-sec-0020"><label>5.10</label><title>
+<styled-content style="fixed-case" toggle="no">ELISA</styled-content> Analysis</title><p>The mouse tryptophan ELISA kit (MM&#x02010;0756M1, 96T, MEIMIAN, China) was used to measure the L&#x02010;Trp levels in bacterial fermentation supernatants, serum, brain tissue, and feces, following the manufacturer's instructions. Additionally, ELISA kits were employed to assess the enzymes and products associated with the tryptophan metabolic pathway in brain tissue and cell samples, including indoleamine&#x02010;2,3&#x02010;dioxygenase (IDO) (MM&#x02010;0641M1, 96T, MEIMIAN, China), tryptophan&#x02010;2,3&#x02010;dioxygenase (TDO) (MM&#x02010;46550M1, 96T, MEIMIAN, China), kynurenine&#x02010;3&#x02010;monooxygenase (KMO) (MM&#x02010;46566M1, 96T, MEIMIAN, China), NAD synthetase (NADS) (MM&#x02010;48073M1, 96T, MEIMIAN, China), and nicotinamide adenine dinucleotide (NAD<sup>+</sup>) (MM&#x02010;1010M1, 96T, MEIMIAN, China).</p></sec><sec id="acel70166-sec-0021"><label>5.11</label><title>High&#x02010;Throughput Sequencing</title><p>Microbial genomic DNA from mice feces was extracted using a DNA extraction kit (DP712&#x02010;1, 50 preps, Tiangen, China) according to the manufacturer's protocol. The concentration and quality of the purified DNA were measured with a spectrophotometer (NanoDrop, Thermo Scientific). Subsequently, the V4 region of the 16S rDNA gene in each sample was amplified using primers 515F/806R (515F was 5&#x02032;&#x02212;GCACCTAAYTGGGYDTAAAGNG&#x02212;3&#x02032; and 806R was 5&#x02032;&#x02212;TACNVGGGTATCTAATCC&#x02212;3&#x02032;), and sequencing was performed on the Illumina NovaSeq platform. The DADA2 method was then used to generate ASV/OTU feature sequences. The ASV/OTU&#x02010;based approach allows for the analysis of the composition and structure of the microbiota. All raw data files can be accessed from the NCBI online database, and the specific GenBank accession number can be found in the relevant record (PRJNA1209808, PRJNA1209822, and PRJNA1209832) (<ext-link xlink:href="https://www.ncbi.nlm.nih.gov/" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/</ext-link>).</p></sec><sec id="acel70166-sec-0022"><label>5.12</label><title>Analysis of Tryptophan Metabolism</title><p>Fresh feces of mice were collected and sent to Shanghai Personal Biotechnology Co. Ltd. for targeted metabolomics analysis of 31 substances related to tryptophan metabolism. In brief, 500&#x02009;&#x003bc;L of methanol was added to a 1.5&#x02009;mL centrifuge tube containing fecal samples, which were then vortexed and centrifuged for 10&#x02009;min at 4&#x000b0;C at 12,000&#x02009;rpm. The supernatant was collected for analysis. Subsequently, ultra&#x02010;performance liquid chromatography (UPLC) (ExionLC AD, <ext-link xlink:href="https://sciex.com.cn/" ext-link-type="uri">https://sciex.com.cn/</ext-link>) and tandem mass spectrometry (MS/MS) (QTRAP6500+, <ext-link xlink:href="https://sciex.com.cn/" ext-link-type="uri">https://sciex.com.cn/</ext-link>) were used for detection. Total ion chromatograms of mass spectral peaks were generated by controlling the software for data acquisition. A database was constructed based on standard compounds for qualitative analysis of the mass spectrometry data. For metabolite quantification, the multiple reaction monitoring (MRM) mode of the triple quadrupole mass spectrometer was employed. Peak areas of the extracted ion chromatograms for all metabolites were integrated, and area corrections were applied for the same metabolites across different samples. Data acquisition was performed using Analyst 1.6.3, and quantification was done using MultiQuant 3.0.3. The data obtained were analyzed using R 3.5.1 software for principal component analysis (PCA) and clustering heatmap analysis.</p></sec><sec id="acel70166-sec-0023"><label>5.13</label><title>Correlation Analysis</title><p>According to previous research (Jiang et&#x000a0;al.&#x000a0;<xref rid="acel70166-bib-0023" ref-type="bibr">2022</xref>), a correlation heatmap analysis of mice aging characteristics, gut microbiota, and metabolic products was performed using the Correlation Plot in Origin 2021 software.</p></sec><sec id="acel70166-sec-0024"><label>5.14</label><title>Statistical Analysis</title><p>Data analysis was conducted using GraphPad Prism 9.0 software (GraphPad Software, San Diego, CA, USA). Experimental data were initially analyzed using one&#x02010;way ANOVA for statistical significance, followed by Tukey's test for multiple comparisons. The Shapiro&#x02013;Wilk test was used to determine data normality. The statistical method used for the correlation heatmap was the Pearson correlation test. Results are presented as mean&#x02009;&#x000b1;&#x02009;standard deviation (SD) or median (interquartile range), with <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05 considered statistically significant.</p></sec></sec><sec id="acel70166-sec-0026"><title>Author Contributions</title><p>T.X. contributed to methodology, investigation, formal analysis, visualization, and writing &#x02013; original draft. X.W. participated in methodology. Y.Z. and Y.C. participated in visualization. X.Z. and Q.Z. contributed to investigation. J.L. and J.W. took part in supervision. T.C. contributed to conceptualization and writing &#x02013; review and editing.</p></sec><sec id="acel70166-sec-0027"><title>Ethics Statement</title><p>This study involving the collection of fresh fecal samples from centenarians was approved by the Zhanggong District Medical Ethics Committee (Approval Number: 2019001). All research procedures were conducted in strict compliance with the committee's ethical guidelines, with informed consent obtained from all centenarian participants. Additionally, animal experiments were approved by the Nanchang University Animal Ethics Committee (Ethics Number: NCULAE&#x02010;20221228051) and performed in strict adherence to the Guidelines for the Care and Use of Laboratory Animals established by Nanchang University.</p></sec><sec sec-type="COI-statement" id="acel70166-sec-0028"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="acel70166-supitem-0001" position="float" content-type="local-data"><caption><p>
+Appendix S1.
+</p></caption><media xlink:href="ACEL-24-e70166-s001.docx"/></supplementary-material></sec></body><back><ack id="acel70166-sec-0025"><title>Acknowledgements</title><p>This work was supported by Jiangxi Province Key Laboratory of bioengineering drugs (2024SSY07061 was from T.C.), National Key R&#x00026;D Program of China (2024YFA1307103 was from T.C.), the National Natural Science Foundation of China (32201250 was from J.L.), and Jiangxi Provincial Natural Science Foundation (20242BAB25464 was from J.L.).</p></ack><sec sec-type="data-availability" id="acel70166-sec-0030"><title>Data Availability Statement</title><p>The raw data from the 16S rRNA sequencing generated in this study has been deposited in the NCBI database (PRJNA1209849, PRJNA1209808, PRJNA1209822, and PRJNA1209832).</p></sec><ref-list content-type="cited-references" id="acel70166-bibl-0001"><title>References</title><ref id="acel70166-bib-0001"><mixed-citation publication-type="journal" id="acel70166-cit-0001">
+<string-name>
+<surname>Al&#x02010;Qahtani</surname>, <given-names>W. H.</given-names>
+</string-name>, <string-name>
+<given-names>G. M.</given-names>
+<surname>Alshammari</surname>
+</string-name>, <string-name>
+<given-names>J. S.</given-names>
+<surname>Ajarem</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>Isoliquiritigenin Prevents Doxorubicin&#x02010;Induced Hepatic Damage in Rats by Upregulating and Activating SIRT1</article-title>.&#x0201d; <source>Biomedicine &#x00026; Pharmacotherapy</source>
+<volume>146</volume>: <elocation-id>112594</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.biopha.2021.112594</pub-id>.<pub-id pub-id-type="pmid">34968927</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0002"><mixed-citation publication-type="journal" id="acel70166-cit-0002">
+<string-name>
+<surname>Bazireh</surname>, <given-names>H.</given-names>
+</string-name>, <string-name>
+<given-names>P.</given-names>
+<surname>Shariati</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Azimzadeh Jamalkandi</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Ahmadi</surname>
+</string-name>, and <string-name>
+<given-names>M. A.</given-names>
+<surname>Boroumand</surname>
+</string-name>. <year>2020</year>. &#x0201c;<article-title>Isolation of Novel Probiotic <italic toggle="yes">Lactobacillus</italic> and <italic toggle="yes">Enterococcus</italic> Strains From Human Salivary and Fecal Sources</article-title>.&#x0201d; <source>Frontiers in Microbiology</source>
+<volume>11</volume>: <elocation-id>597946</elocation-id>. <pub-id pub-id-type="doi">10.3389/fmicb.2020.597946</pub-id>.<pub-id pub-id-type="pmid">33343539</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0003"><mixed-citation publication-type="journal" id="acel70166-cit-0003">
+<string-name>
+<surname>Braidy</surname>, <given-names>N.</given-names>
+</string-name>, <string-name>
+<given-names>G. J.</given-names>
+<surname>Guillemin</surname>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Mansour</surname>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Chan&#x02010;Ling</surname>
+</string-name>, and <string-name>
+<given-names>R.</given-names>
+<surname>Grant</surname>
+</string-name>. <year>2011</year>. &#x0201c;<article-title>Changes in Kynurenine Pathway Metabolism in the Brain, Liver and Kidney of Aged Female Wistar Rats</article-title>.&#x0201d; <source>FEBS Journal</source>
+<volume>278</volume>, no. <issue>22</issue>: <fpage>4425</fpage>&#x02013;<lpage>4434</lpage>. <pub-id pub-id-type="doi">10.1111/j.1742-4658.2011.08366.x</pub-id>.<pub-id pub-id-type="pmid">22032336</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0004"><mixed-citation publication-type="journal" id="acel70166-cit-0004">
+<string-name>
+<surname>Cai</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Ge</surname>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Cheng</surname>
+</string-name>, and <string-name>
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>. <year>2024</year>. &#x0201c;<article-title>Inhibitory Effect of Tea Flower Polysaccharides on Oxidative Stress and Microglial Oxidative Damage in Aging Mice by Regulating Gut Microbiota</article-title>.&#x0201d; <source>Food &#x00026; Function</source>
+<volume>15</volume>, no. <issue>23</issue>: <fpage>11444</fpage>&#x02013;<lpage>11457</lpage>. <pub-id pub-id-type="doi">10.1039/d4fo03484h</pub-id>.<pub-id pub-id-type="pmid">39479919</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0005"><mixed-citation publication-type="journal" id="acel70166-cit-0005">
+<string-name>
+<surname>Chen</surname>, <given-names>C.</given-names>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name>
+<given-names>Z.</given-names>
+<surname>Li</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Dietary Tryptophan Improves Growth and Intestinal Health by Promoting the Secretion of Intestinal &#x003b2;&#x02010;Defensins Against Enterotoxigenic <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Escherichia coli</italic>
+</styled-content> F4 in Weaned Piglets</article-title>.&#x0201d; <source>Journal of Nutritional Biochemistry</source>
+<volume>129</volume>: <elocation-id>109637</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jnutbio.2024.109637</pub-id>.<pub-id pub-id-type="pmid">38574828</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0006"><mixed-citation publication-type="journal" id="acel70166-cit-0006">
+<string-name>
+<surname>Chen</surname>, <given-names>F.</given-names>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Yu</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>
+<italic toggle="yes">Lactiplantibacillus plantarum</italic> CCFM8661 Alleviates D&#x02010;Galactose&#x02010;Induced Brain Aging in Mice by the Regulation of the Gut Microbiota</article-title>.&#x0201d; <source>Food &#x00026; Function</source>
+<volume>14</volume>, no. <issue>22</issue>: <fpage>10135</fpage>&#x02013;<lpage>10150</lpage>. <pub-id pub-id-type="doi">10.1039/d3fo03377e</pub-id>.<pub-id pub-id-type="pmid">37901912</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0007"><mixed-citation publication-type="journal" id="acel70166-cit-0007">
+<string-name>
+<surname>Chen</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name>
+<given-names>F.</given-names>
+<surname>Li</surname>
+</string-name>. <year>2022</year>. &#x0201c;<article-title>Effect of <italic toggle="yes">Lactobacillus plantarum</italic> KSFY01 on the Exercise Capacity of D&#x02010;Galactose&#x02010;Induced Oxidative Stress&#x02010;Aged Mice</article-title>.&#x0201d; <source>Frontiers in Microbiology</source>
+<volume>13</volume>: <elocation-id>1030833</elocation-id>. <pub-id pub-id-type="doi">10.3389/fmicb.2022.1030833</pub-id>.<pub-id pub-id-type="pmid">36620024</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0008"><mixed-citation publication-type="journal" id="acel70166-cit-0008">
+<string-name>
+<surname>Chen</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>B.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Stanton</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bifidobacterium pseudocatenulatum</italic>
+</styled-content> Ameliorates DSS&#x02010;Induced Colitis by Maintaining Intestinal Mechanical Barrier, Blocking Proinflammatory Cytokines, Inhibiting TLR4/NF&#x02010;&#x003ba;B Signaling, and Altering Gut Microbiota</article-title>.&#x0201d; <source>Journal of Agricultural and Food Chemistry</source>
+<volume>69</volume>, no. <issue>5</issue>: <fpage>1496</fpage>&#x02013;<lpage>1512</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jafc.0c06329</pub-id>.<pub-id pub-id-type="pmid">33512996</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0009"><mixed-citation publication-type="journal" id="acel70166-cit-0009">
+<string-name>
+<surname>Cheng</surname>, <given-names>T.</given-names>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Ding</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name>
+<given-names>L.</given-names>
+<surname>Sun</surname>
+</string-name>. <year>2021</year>. &#x0201c;<article-title>Human Umbilical Cord&#x02010;Derived Mesenchymal Stem Cell Therapy Ameliorates Lupus Through Increasing CD4<sup>+</sup> T Cell Senescence via MiR&#x02010;199a&#x02010;5p/Sirt1/p53 Axis</article-title>.&#x0201d; <source>Theranostics</source>
+<volume>11</volume>, no. <issue>2</issue>: <fpage>893</fpage>&#x02013;<lpage>905</lpage>. <pub-id pub-id-type="doi">10.7150/thno.48080</pub-id>.<pub-id pub-id-type="pmid">33391511</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0010"><mixed-citation publication-type="journal" id="acel70166-cit-0010">
+<string-name>
+<surname>Choudhary</surname>, <given-names>P.</given-names>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Kathuria</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Suri</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Bahndral</surname>
+</string-name>, and <string-name>
+<given-names>K.</given-names>
+<surname>Naveen</surname>
+</string-name>. <year>2023</year>. &#x0201c;<article-title>Probiotics&#x02010; Its Functions and Influence on the Ageing Process: A Comprehensive Review</article-title>.&#x0201d; <source>Food Bioscience</source>
+<volume>52</volume>: <elocation-id>102389</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.fbio.2023.102389</pub-id>.</mixed-citation></ref><ref id="acel70166-bib-0011"><mixed-citation publication-type="journal" id="acel70166-cit-0011">
+<string-name>
+<surname>D'Amato</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Di Cesare Mannelli</surname>
+</string-name>, <string-name>
+<given-names>E.</given-names>
+<surname>Lucarini</surname>
+</string-name>, et&#x000a0;al. <year>2020</year>. &#x0201c;<article-title>Faecal Microbiota Transplant From Aged Donor Mice Affects Spatial Learning and Memory via Modulating Hippocampal Synaptic Plasticity&#x02010; and Neurotransmission&#x02010;Related Proteins in Young Recipients</article-title>.&#x0201d; <source>Microbiome</source>
+<volume>8</volume>, no. <issue>1</issue>: <fpage>140</fpage>. <pub-id pub-id-type="doi">10.1186/s40168-020-00914-w</pub-id>.<pub-id pub-id-type="pmid">33004079</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0012"><mixed-citation publication-type="journal" id="acel70166-cit-0012">
+<string-name>
+<surname>Dang</surname>, <given-names>H.</given-names>
+</string-name>, <string-name>
+<given-names>R.</given-names>
+<surname>Castro&#x02010;Portuguez</surname>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Espejo</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>On the Benefits of the Tryptophan Metabolite 3&#x02010;Hydroxyanthranilic Acid in <italic toggle="yes">Caenorhabditis elegans</italic> and Mouse Aging</article-title>.&#x0201d; <source>Nature Communications</source>
+<volume>14</volume>, no. <issue>1</issue>: <fpage>8338</fpage>. <pub-id pub-id-type="doi">10.1038/s41467-023-43527-1</pub-id>.</mixed-citation></ref><ref id="acel70166-bib-0013"><mixed-citation publication-type="journal" id="acel70166-cit-0013">
+<string-name>
+<surname>DeJong</surname>, <given-names>E. N.</given-names>
+</string-name>, <string-name>
+<given-names>M. G.</given-names>
+<surname>Surette</surname>
+</string-name>, and <string-name>
+<given-names>D. M. E.</given-names>
+<surname>Bowdish</surname>
+</string-name>. <year>2020</year>. &#x0201c;<article-title>The Gut Microbiota and Unhealthy Aging: Disentangling Cause From Consequence</article-title>.&#x0201d; <source>Cell Host &#x00026; Microbe</source>
+<volume>28</volume>, no. <issue>2</issue>: <fpage>180</fpage>&#x02013;<lpage>189</lpage>. <pub-id pub-id-type="doi">10.1016/j.chom.2020.07.013</pub-id>.<pub-id pub-id-type="pmid">32791111</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0014"><mixed-citation publication-type="journal" id="acel70166-cit-0014">
+<string-name>
+<surname>Du</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name>
+<given-names>B.</given-names>
+<surname>Zeng</surname>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Yang</surname>
+</string-name>, and <string-name>
+<given-names>M.</given-names>
+<surname>Yang</surname>
+</string-name>. <year>2021</year>. &#x0201c;<article-title>Effects of Anti&#x02010;Aging Interventions on Intestinal Microbiota</article-title>.&#x0201d; <source>Gut Microbes</source>
+<volume>13</volume>, no. <issue>1</issue>: <elocation-id>1994835</elocation-id>. <pub-id pub-id-type="doi">10.1080/19490976.2021.1994835</pub-id>.<pub-id pub-id-type="pmid">34743658</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0015"><mixed-citation publication-type="journal" id="acel70166-cit-0015">
+<string-name>
+<surname>Esteban</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Garau</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Aparicio</surname>
+</string-name>, et&#x000a0;al. <year>2010</year>. &#x0201c;<article-title>Chronic Melatonin Treatment and Its Precursor L&#x02010;Tryptophan Improve the Monoaminergic Neurotransmission and Related Behavior in the Aged Rat Brain</article-title>.&#x0201d; <source>Journal of Pineal Research</source>
+<volume>48</volume>, no. <issue>2</issue>: <fpage>170</fpage>&#x02013;<lpage>177</lpage>. <pub-id pub-id-type="doi">10.1111/j.1600-079x.2009.00741.x</pub-id>.<pub-id pub-id-type="pmid">20082664</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0016"><mixed-citation publication-type="journal" id="acel70166-cit-0016">
+<string-name>
+<surname>Fang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Yue</surname>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Wei</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Evaluation of the Anti&#x02010;Aging Effects of A Probiotic Combination Isolated From Centenarians in A SAMP8 Mouse Model</article-title>.&#x0201d; <source>Frontiers in Immunology</source>
+<volume>12</volume>: <elocation-id>792746</elocation-id>. <pub-id pub-id-type="doi">10.3389/fimmu.2021.792746</pub-id>.<pub-id pub-id-type="pmid">34925376</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0017"><mixed-citation publication-type="journal" id="acel70166-cit-0017">
+<string-name>
+<surname>Gao</surname>, <given-names>T.</given-names>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name>
+<given-names>R.</given-names>
+<surname>Tao</surname>
+</string-name>, and <string-name>
+<given-names>F.</given-names>
+<surname>Ren</surname>
+</string-name>. <year>2023</year>. &#x0201c;<article-title>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bifidobacterium longum</italic>
+</styled-content> 68S Mediated Gut&#x02010;Skin Axis Homeostasis Improved Skin Barrier Damage in Aging Mice</article-title>.&#x0201d; <source>Phytomedicine</source>
+<volume>120</volume>: <elocation-id>155051</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.phymed.2023.155051</pub-id>.<pub-id pub-id-type="pmid">37678055</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0018"><mixed-citation publication-type="journal" id="acel70166-cit-0018">
+<string-name>
+<surname>Goot</surname>, <given-names>A. T.</given-names>
+</string-name>, and <string-name>
+<given-names>E. A.</given-names>
+<surname>Nollen</surname>
+</string-name>. <year>2013</year>. &#x0201c;<article-title>Tryptophan Metabolism: Entering the Field of Aging and Age&#x02010;Related Pathologies</article-title>.&#x0201d; <source>Trends in Molecular Medicine</source>
+<volume>19</volume>, no. <issue>6</issue>: <fpage>336</fpage>&#x02013;<lpage>344</lpage>. <pub-id pub-id-type="doi">10.1016/j.molmed.2013.02.007</pub-id>.<pub-id pub-id-type="pmid">23562344</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0019"><mixed-citation publication-type="journal" id="acel70166-cit-0019">
+<string-name>
+<surname>Gu</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name>
+<given-names>W.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Shen</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>
+<italic toggle="yes">Akkermansia muciniphila</italic> and Its Outer Protein Amuc_1100 Regulates Tryptophan Metabolism in Colitis</article-title>.&#x0201d; <source>Food &#x00026; Function</source>
+<volume>12</volume>, no. <issue>20</issue>: <fpage>10184</fpage>&#x02013;<lpage>10195</lpage>. <pub-id pub-id-type="doi">10.1039/d1fo02172a</pub-id>.<pub-id pub-id-type="pmid">34532729</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0020"><mixed-citation publication-type="journal" id="acel70166-cit-0020">
+<string-name>
+<surname>Guo</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Dou</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>Aging and Aging&#x02010;Related Diseases: From Molecular Mechanisms to Interventions and Treatments</article-title>.&#x0201d; <source>Signal Transduction and Targeted Therapy</source>
+<volume>7</volume>, no. <issue>1</issue>: <fpage>391</fpage>. <pub-id pub-id-type="doi">10.1038/s41392-022-01251-0</pub-id>.<pub-id pub-id-type="pmid">36522308</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0021"><mixed-citation publication-type="journal" id="acel70166-cit-0021">
+<string-name>
+<surname>He</surname>, <given-names>X. Q.</given-names>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Tian</surname>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Lei</surname>
+</string-name>, <string-name>
+<given-names>Q.</given-names>
+<surname>Zhi</surname>
+</string-name>, <string-name>
+<given-names>J. C.</given-names>
+<surname>Zhao</surname>
+</string-name>, and <string-name>
+<given-names>J.</given-names>
+<surname>Ming</surname>
+</string-name>. <year>2020</year>. &#x0201c;<article-title>Protective Effects of <italic toggle="yes">Coreopsis tinctoria</italic> Buds Extract Against Cognitive Impairment and Brain Aging Induced by D&#x02010;Galactose</article-title>.&#x0201d; <source>Journal of Functional Foods</source>
+<volume>73</volume>: <elocation-id>104089</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jff.2020.104089</pub-id>.</mixed-citation></ref><ref id="acel70166-bib-0022"><mixed-citation publication-type="journal" id="acel70166-cit-0022">
+<string-name>
+<surname>Jiang</surname>, <given-names>C.</given-names>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Luckhardt</surname>
+</string-name>, et&#x000a0;al. <year>2017</year>. &#x0201c;<article-title>Serpine 1 Induces Alveolar Type II Cell Senescence Through Activating p53&#x02010;p21&#x02010;Rb Pathway in Fibrotic Lung Disease</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>16</volume>, no. <issue>5</issue>: <fpage>1114</fpage>&#x02013;<lpage>1124</lpage>. <pub-id pub-id-type="doi">10.1111/acel.12643</pub-id>.<pub-id pub-id-type="pmid">28722352</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0023"><mixed-citation publication-type="journal" id="acel70166-cit-0023">
+<string-name>
+<surname>Jiang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Gu</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>Serum Metabolomic Analysis in Patients With Hashimoto's Thyroiditis</article-title>.&#x0201d; <source>Frontiers in Endocrinology</source>
+<volume>13</volume>: <elocation-id>1046159</elocation-id>. <pub-id pub-id-type="doi">10.3389/fendo.2022.1046159</pub-id>.<pub-id pub-id-type="pmid">36619550</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0024"><mixed-citation publication-type="journal" id="acel70166-cit-0024">
+<string-name>
+<surname>Kaya</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Erten</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Vurmaz</surname>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Ispirli</surname>
+</string-name>, <string-name>
+<given-names>O.</given-names>
+<surname>Simsek</surname>
+</string-name>, and <string-name>
+<given-names>E.</given-names>
+<surname>Dertli</surname>
+</string-name>. <year>2022</year>. &#x0201c;<article-title>Comparison of the Probiotic Characteristics of Lactic Acid Bacteria (LAB) Isolated From Sourdough and Infant Feces</article-title>.&#x0201d; <source>Food Bioscience</source>
+<volume>47</volume>: <elocation-id>101722</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.fbio.2022.101722</pub-id>.</mixed-citation></ref><ref id="acel70166-bib-0025"><mixed-citation publication-type="journal" id="acel70166-cit-0025">
+<string-name>
+<surname>Koo</surname>, <given-names>S. H.</given-names>
+</string-name>, and <string-name>
+<given-names>M.</given-names>
+<surname>Montminy</surname>
+</string-name>. <year>2006</year>. &#x0201c;<article-title>In Vino Veritas: A Tale of Two Sirt1s?</article-title>&#x0201d; <source>Cell</source>
+<volume>127</volume>, no. <issue>6</issue>: <fpage>1091</fpage>&#x02013;<lpage>1093</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2006.11.034</pub-id>.<pub-id pub-id-type="pmid">17174885</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0026"><mixed-citation publication-type="journal" id="acel70166-cit-0026">
+<string-name>
+<surname>Kwon</surname>, <given-names>H. J.</given-names>
+</string-name>, <string-name>
+<given-names>K. R.</given-names>
+<surname>Hahn</surname>
+</string-name>, <string-name>
+<given-names>S. M.</given-names>
+<surname>Nam</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Purpurin Ameliorates D&#x02010;Galactose&#x02010;Induced Aging Phenotypes in Mouse Hippocampus by Reducing Inflammatory Responses</article-title>.&#x0201d; <source>Neurochemistry International</source>
+<volume>167</volume>: <elocation-id>105552</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.neuint.2023.105552</pub-id>.<pub-id pub-id-type="pmid">37230197</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0027"><mixed-citation publication-type="journal" id="acel70166-cit-0027">
+<string-name>
+<surname>Lei</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Meng</surname>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Shi</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Mannan&#x02010;Binding Lectin Inhibits Oxidative Stress&#x02010;Induced Senescence via the NAD<sup>+</sup>/Sirt1 Pathway</article-title>.&#x0201d; <source>International Immunopharmacology</source>
+<volume>137</volume>: <elocation-id>112468</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.intimp.2024.112468</pub-id>.<pub-id pub-id-type="pmid">38906004</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0028"><mixed-citation publication-type="journal" id="acel70166-cit-0028">
+<string-name>
+<surname>Li</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Xiao</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Theaflavins in Black Tea Mitigate Aging&#x02010;Associated Cognitive Dysfunction via the Microbiota&#x02010;Gut&#x02010;Brain Axis</article-title>.&#x0201d; <source>Journal of Agricultural and Food Chemistry</source>
+<volume>71</volume>: <fpage>2356</fpage>&#x02013;<lpage>2369</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jafc.2c06679</pub-id>.<pub-id pub-id-type="pmid">36718846</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0029"><mixed-citation publication-type="journal" id="acel70166-cit-0029">
+<string-name>
+<surname>Li</surname>, <given-names>P.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>He</surname>
+</string-name>, <string-name>
+<given-names>E.</given-names>
+<surname>Feng</surname>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Tu</surname>
+</string-name>, and <string-name>
+<given-names>T.</given-names>
+<surname>Chen</surname>
+</string-name>. <year>2023</year>. &#x0201c;<article-title>
+<italic toggle="yes">Lactobacillus acidophilus</italic> JYLA&#x02010;126 Ameliorates Obesity&#x02010;Associated Metabolic Disorders by Positively Regulating the AMPK Signaling Pathway Through the Gut&#x02010;Liver Axis</article-title>.&#x0201d; <source>Probiotics and Antimicrobial Proteins</source>
+<volume>17</volume>, no. <issue>1</issue>: <fpage>62</fpage>&#x02013;<lpage>80</lpage>. <pub-id pub-id-type="doi">10.1007/s12602-023-10190-3</pub-id>.<pub-id pub-id-type="pmid">38051435</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0030"><mixed-citation publication-type="journal" id="acel70166-cit-0030">
+<string-name>
+<surname>Liu</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Ai</surname>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Niu</surname>
+</string-name>, et&#x000a0;al. <year>2020</year>. &#x0201c;<article-title>Taurine Protects Against Cardiac Dysfunction Induced by Pressure Overload Through SIRT1&#x02010;p53 Activation</article-title>.&#x0201d; <source>Chemico&#x02010;Biological Interactions</source>
+<volume>317</volume>: <elocation-id>108972</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.cbi.2020.108972</pub-id>.<pub-id pub-id-type="pmid">32017914</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0031"><mixed-citation publication-type="journal" id="acel70166-cit-0031">
+<string-name>
+<surname>Manjarrez</surname>, <given-names>G.</given-names>
+</string-name>, <string-name>
+<given-names>J. L.</given-names>
+<surname>Contreras</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Chagoya</surname>
+</string-name>, and <string-name>
+<given-names>R. J.</given-names>
+<surname>Hern&#x000e1;ndez</surname>
+</string-name>. <year>1998</year>. &#x0201c;<article-title>Free Tryptophan as an Indicator of Brain Serotonin Synthesis in Infants</article-title>.&#x0201d; <source>Pediatric Neurology</source>
+<volume>18</volume>, no. <issue>1</issue>: <fpage>57</fpage>&#x02013;<lpage>62</lpage>. <pub-id pub-id-type="doi">10.1016/s0887-8994(97)00163-x</pub-id>.<pub-id pub-id-type="pmid">9492093</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0032"><mixed-citation publication-type="journal" id="acel70166-cit-0032">
+<string-name>
+<surname>Mitchell</surname>, <given-names>S. J.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Martin&#x02010;Montalvo</surname>
+</string-name>, <string-name>
+<given-names>E. M.</given-names>
+<surname>Mercken</surname>
+</string-name>, et&#x000a0;al. <year>2014</year>. &#x0201c;<article-title>The SIRT1Activator SRT1720 Extends Lifespan and Improves Health of Mice Fed A Standard Diet</article-title>.&#x0201d; <source>Cell Reports</source>
+<volume>6</volume>, no. <issue>5</issue>: <fpage>836</fpage>&#x02013;<lpage>843</lpage>. <pub-id pub-id-type="doi">10.1016/j.celrep.2014.01.031</pub-id>.<pub-id pub-id-type="pmid">24582957</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0033"><mixed-citation publication-type="journal" id="acel70166-cit-0033">
+<string-name>
+<surname>Moratalla</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>I.</given-names>
+<surname>G&#x000f3;mez&#x02010;Hurtado</surname>
+</string-name>, <string-name>
+<given-names>&#x000c1;.</given-names>
+<surname>Moya&#x02010;P&#x000e9;rez</surname>
+</string-name>, et&#x000a0;al. <year>2016</year>. &#x0201c;<article-title>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bifidobacterium pseudocatenulatum</italic>
+</styled-content> CECT7765 Promotes A TLR2&#x02010;Dependent Anti&#x02010;Inflammatory Response in Intestinal Lymphocytes From Mice With Cirrhosis</article-title>.&#x0201d; <source>European Journal of Nutrition</source>
+<volume>55</volume>, no. <issue>1</issue>: <fpage>197</fpage>&#x02013;<lpage>206</lpage>. <pub-id pub-id-type="doi">10.1007/s00394-015-0837-x</pub-id>.<pub-id pub-id-type="pmid">25657013</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0034"><mixed-citation publication-type="journal" id="acel70166-cit-0034">
+<string-name>
+<surname>Musumeci</surname>, <given-names>G.</given-names>
+</string-name>, <string-name>
+<given-names>P.</given-names>
+<surname>Castrogiovanni</surname>
+</string-name>, <string-name>
+<given-names>M. A.</given-names>
+<surname>Szychlinska</surname>
+</string-name>, et&#x000a0;al. <year>2017</year>. &#x0201c;<article-title>Protective Effects of High Tryptophan Diet on Aging&#x02010;Induced Passive Avoidance Impairment and Hippocampal Apoptosis</article-title>.&#x0201d; <source>Brain Research Bulletin</source>
+<volume>128</volume>: <fpage>76</fpage>&#x02013;<lpage>82</lpage>. <pub-id pub-id-type="doi">10.1016/j.brainresbull.2016.11.007</pub-id>.<pub-id pub-id-type="pmid">27889579</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0035"><mixed-citation publication-type="journal" id="acel70166-cit-0035">
+<string-name>
+<surname>Myung</surname>, <given-names>I. S.</given-names>
+</string-name>, <string-name>
+<given-names>M. J.</given-names>
+<surname>Yoon</surname>
+</string-name>, <string-name>
+<given-names>J. Y.</given-names>
+<surname>Lee</surname>
+</string-name>, et&#x000a0;al. <year>2014</year>. &#x0201c;<article-title>First Report of Bacterial Leaf Blight of Carrot Caused by <italic toggle="yes">Xanthomonas hortorum</italic> pv. <italic toggle="yes">carotae</italic> in Korea</article-title>.&#x0201d; <source>Plant Disease</source>
+<volume>98</volume>, no. <issue>2</issue>: <fpage>275</fpage>. <pub-id pub-id-type="doi">10.1094/pdis-07-13-0724-pdn</pub-id>.</mixed-citation></ref><ref id="acel70166-bib-0036"><mixed-citation publication-type="journal" id="acel70166-cit-0036">
+<string-name>
+<surname>Ni</surname>, <given-names>B.</given-names>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Dai</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>The Role of Cannabidiol in Aging</article-title>.&#x0201d; <source>Biomedicine &#x00026; Pharmacotherapy</source>
+<volume>165</volume>: <elocation-id>115074</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.biopha.2023.115074</pub-id>.<pub-id pub-id-type="pmid">37418976</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0037"><mixed-citation publication-type="journal" id="acel70166-cit-0037">
+<string-name>
+<surname>Othman</surname>, <given-names>M. A.</given-names>
+</string-name>, and <string-name>
+<given-names>A. Y.</given-names>
+<surname>Karim</surname>
+</string-name>. <year>2023</year>. &#x0201c;<article-title>Isolation and Characterization of Lactic Acid Bacteria With Probiotic Potential From Traditional Fermented Special Kurdish Cheese (Zhazhi) in Kurdistan Region, Iraq</article-title>.&#x0201d; <source>Cellular and Molecular Biology</source>
+<volume>69</volume>, no. <issue>9</issue>: <fpage>75</fpage>&#x02013;<lpage>83</lpage>. <pub-id pub-id-type="doi">10.14715/cmb/2023.69.9.11</pub-id>.</mixed-citation></ref><ref id="acel70166-bib-0038"><mixed-citation publication-type="journal" id="acel70166-cit-0038">
+<string-name>
+<surname>Pan</surname>, <given-names>C.</given-names>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Zhang</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Surgery&#x02010;Induced Gut Microbial Dysbiosis Promotes Cognitive Impairment via Regulation of Intestinal Function and the Metabolite Palmitic Amide</article-title>.&#x0201d; <source>Microbiome</source>
+<volume>11</volume>, no. <issue>1</issue>: <fpage>248</fpage>. <pub-id pub-id-type="doi">10.1186/s40168-023-01689-6</pub-id>.<pub-id pub-id-type="pmid">37936242</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0039"><mixed-citation publication-type="journal" id="acel70166-cit-0039">
+<string-name>
+<surname>Pang</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name>
+<given-names>Z.</given-names>
+<surname>Lu</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Longevity of Centenarians Is Reflected by the Gut Microbiome With Youth&#x02010;Associated Signatures</article-title>.&#x0201d; <source>Nature Aging</source>
+<volume>3</volume>, no. <issue>4</issue>: <fpage>436</fpage>&#x02013;<lpage>449</lpage>. <pub-id pub-id-type="doi">10.1038/s43587-023-00389-y</pub-id>.<pub-id pub-id-type="pmid">37117794</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0040"><mixed-citation publication-type="journal" id="acel70166-cit-0040">
+<string-name>
+<surname>Rojas&#x02010;V&#x000e1;zquez</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>B.</given-names>
+<surname>Lozano&#x02010;Torres</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Garc&#x000ed;a&#x02010;Fern&#x000e1;ndez</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>A Renal Clearable Fluorogenic Probe for In&#x000a0;Vivo &#x003b2;&#x02010;Galactosidase Activity Detection During Aging and Senolysis</article-title>.&#x0201d; <source>Nature Communications</source>
+<volume>15</volume>, no. <issue>1</issue>: <fpage>775</fpage>. <pub-id pub-id-type="doi">10.1038/s41467-024-44903-1</pub-id>.</mixed-citation></ref><ref id="acel70166-bib-0041"><mixed-citation publication-type="journal" id="acel70166-cit-0041">
+<string-name>
+<surname>Shi</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name>
+<given-names>F.</given-names>
+<surname>Zhang</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Alleviating D&#x02010;Galactose&#x02010;Induced Aging in Mice by Modulating Gut&#x02010;Liver Axis Using <italic toggle="yes">Lactiplantibacillus plantarum</italic> TY&#x02010;Y10</article-title>.&#x0201d; <source>Food</source>
+<volume>13</volume>, no. <issue>22</issue>: <elocation-id>3618</elocation-id>. <pub-id pub-id-type="doi">10.3390/foods13223618</pub-id>.</mixed-citation></ref><ref id="acel70166-bib-0042"><mixed-citation publication-type="journal" id="acel70166-cit-0042">
+<string-name>
+<surname>Sorrenti</surname>, <given-names>V.</given-names>
+</string-name>, <string-name>
+<given-names>F.</given-names>
+<surname>Benedetti</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Buriani</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>Immunomodulatory and Antiaging Mechanisms of Resveratrol, Rapamycin, and Metformin: Focus on mTOR and AMPK Signaling Networks</article-title>.&#x0201d; <source>Pharmaceuticals</source>
+<volume>15</volume>, no. <issue>8</issue>: <elocation-id>912</elocation-id>. <pub-id pub-id-type="doi">10.3390/ph15080912</pub-id>.<pub-id pub-id-type="pmid">35893737</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0043"><mixed-citation publication-type="journal" id="acel70166-cit-0043">
+<string-name>
+<surname>Stewart</surname>, <given-names>C. E.</given-names>
+</string-name>, and <string-name>
+<given-names>A. P.</given-names>
+<surname>Sharples</surname>
+</string-name>. <year>2022</year>. &#x0201c;<article-title>Aging, Skeletal Muscle, and Epigenetics</article-title>.&#x0201d; <source>Plastic and Reconstructive Surgery</source>
+<volume>150</volume>: <fpage>27s</fpage>&#x02013;<lpage>33s</lpage>. <pub-id pub-id-type="doi">10.1097/prs.0000000000009670</pub-id>.<pub-id pub-id-type="pmid">36170433</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0044"><mixed-citation publication-type="journal" id="acel70166-cit-0044">
+<string-name>
+<surname>Szot</surname>, <given-names>J. O.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Slavotinek</surname>
+</string-name>, <string-name>
+<given-names>K.</given-names>
+<surname>Chong</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>New Cases That Expand the Genotypic and Phenotypic Spectrum of Congenital NAD Deficiency Disorder</article-title>.&#x0201d; <source>Human Mutation</source>
+<volume>42</volume>, no. <issue>7</issue>: <fpage>862</fpage>&#x02013;<lpage>876</lpage>. <pub-id pub-id-type="doi">10.1002/humu.24211</pub-id>.<pub-id pub-id-type="pmid">33942433</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0045"><mixed-citation publication-type="journal" id="acel70166-cit-0045">
+<string-name>
+<surname>Tsai</surname>, <given-names>H. Y.</given-names>
+</string-name>, <string-name>
+<given-names>Y. C.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name>
+<given-names>C. A.</given-names>
+<surname>Liao</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>Safety and the Probiotic Potential of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bifidobacterium animalis</italic>
+</styled-content> CP&#x02010;9</article-title>.&#x0201d; <source>Journal of Food Science</source>
+<volume>87</volume>, no. <issue>5</issue>: <fpage>2211</fpage>&#x02013;<lpage>2228</lpage>. <pub-id pub-id-type="doi">10.1111/1750-3841.16129</pub-id>.<pub-id pub-id-type="pmid">35347713</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0046"><mixed-citation publication-type="journal" id="acel70166-cit-0046">
+<string-name>
+<surname>Wan</surname>, <given-names>W.</given-names>
+</string-name>, <string-name>
+<given-names>W.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Wu</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Grape Seed Proanthocyanidin Extract Moderated Retinal Pigment Epithelium Cellular Senescence Through NAMPT/SIRT1/NLRP3 Pathway</article-title>.&#x0201d; <source>Journal of Inflammation Research</source>
+<volume>14</volume>: <fpage>3129</fpage>&#x02013;<lpage>3143</lpage>. <pub-id pub-id-type="doi">10.2147/jir.s306456</pub-id>.<pub-id pub-id-type="pmid">34285539</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0047"><mixed-citation publication-type="journal" id="acel70166-cit-0047">
+<string-name>
+<surname>Wang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Qie</surname>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Zhu</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>The Landscape in the Gut Microbiome of Long&#x02010;Lived Families Reveals New Insights on Longevity and Aging&#x02014;Relevant Neural and Immune Function</article-title>.&#x0201d; <source>Gut Microbes</source>
+<volume>14</volume>, no. <issue>1</issue>: <elocation-id>2107288</elocation-id>. <pub-id pub-id-type="doi">10.1080/19490976.2022.2107288</pub-id>.<pub-id pub-id-type="pmid">35939616</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0048"><mixed-citation publication-type="journal" id="acel70166-cit-0048">
+<string-name>
+<surname>Wang</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Hu</surname>
+</string-name>, and <string-name>
+<given-names>Y.</given-names>
+<surname>Mao</surname>
+</string-name>. <year>2021</year>. &#x0201c;<article-title>The Mechanisms of Vascular Aging</article-title>.&#x0201d; <source>Aging Medicine</source>
+<volume>4</volume>, no. <issue>2</issue>: <fpage>153</fpage>&#x02013;<lpage>158</lpage>. <pub-id pub-id-type="doi">10.1002/agm2.12151</pub-id>.<pub-id pub-id-type="pmid">34250433</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0049"><mixed-citation publication-type="journal" id="acel70166-cit-0049">
+<string-name>
+<surname>Wang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>W. J.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name>
+<given-names>Y. Y.</given-names>
+<surname>Han</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Neuroprotective Effect of Engineered <italic toggle="yes">Clostridium butyricum</italic>&#x02010;pMTL007&#x02010;GLP&#x02010;1 on Parkinson's Disease Mice Models via Promoting Mitophagy</article-title>.&#x0201d; <source>Bioengineering &#x00026; Translational Medicine</source>
+<volume>8</volume>, no. <issue>3</issue>: <elocation-id>e10505</elocation-id>. <pub-id pub-id-type="doi">10.1002/btm2.10505</pub-id>.<pub-id pub-id-type="pmid">37206220</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0050"><mixed-citation publication-type="journal" id="acel70166-cit-0050">
+<string-name>
+<surname>Wang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Luo</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>The Aging Lung: Microenvironment, Mechanisms, and Diseases</article-title>.&#x0201d; <source>Frontiers in Immunology</source>
+<volume>15</volume>: <elocation-id>1383503</elocation-id>. <pub-id pub-id-type="doi">10.3389/fimmu.2024.1383503</pub-id>.<pub-id pub-id-type="pmid">38756780</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0051"><mixed-citation publication-type="journal" id="acel70166-cit-0051">
+<string-name>
+<surname>Xing</surname>, <given-names>X.</given-names>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Peng</surname>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Zhao</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Luteolin Regulates the Distribution and Function of Organelles by Controlling SIRT1 Activity During Postovulatory Oocyte Aging</article-title>.&#x0201d; <source>Frontiers in Nutrition</source>
+<volume>10</volume>: <elocation-id>1192758</elocation-id>. <pub-id pub-id-type="doi">10.3389/fnut.2023.1192758</pub-id>.<pub-id pub-id-type="pmid">37583461</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0052"><mixed-citation publication-type="journal" id="acel70166-cit-0052">
+<string-name>
+<surname>Yang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Xue</surname>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name>
+<given-names>J.</given-names>
+<surname>Du</surname>
+</string-name>. <year>2019</year>. &#x0201c;<article-title>Probiotics Modulate the Microbiota&#x02010;Gut&#x02010;Brain Axis and Improve Memory Deficits in Aged SAMP8 Mice</article-title>.&#x0201d; <source>Acta Pharmaceutica Sinica B</source>
+<volume>10</volume>, no. <issue>3</issue>: <fpage>475</fpage>&#x02013;<lpage>487</lpage>. <pub-id pub-id-type="doi">10.1016/j.apsb.2019.07.001</pub-id>.<pub-id pub-id-type="pmid">32140393</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0053"><mixed-citation publication-type="journal" id="acel70166-cit-0053">
+<string-name>
+<surname>Yin</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>B.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name>
+<given-names>Z.</given-names>
+<surname>Yu</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Ameliorative Effect of Dietary Tryptophan on Neurodegeneration and Inflammation in D&#x02010;Galactose&#x02010;Induced Aging Mice With the Potential Mechanism Relying on AMPK/SIRT1/PGC&#x02010;1&#x003b1; Pathway and Gut Microbiota</article-title>.&#x0201d; <source>Journal of Agricultural and Food Chemistry</source>
+<volume>69</volume>, no. <issue>16</issue>: <fpage>4732</fpage>&#x02013;<lpage>4744</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jafc.1c00706</pub-id>.<pub-id pub-id-type="pmid">33872003</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0054"><mixed-citation publication-type="journal" id="acel70166-cit-0054">
+<string-name>
+<surname>Yu</surname>, <given-names>X.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Wei</surname>
+</string-name>, and <string-name>
+<given-names>F.</given-names>
+<surname>Xu</surname>
+</string-name>. <year>2023</year>. &#x0201c;<article-title>
+<italic toggle="yes">Lactiplantibacillus plantarum</italic> Strain FLPL05 Promotes Longevity in Mice by Improving Intestinal Barrier</article-title>.&#x0201d; <source>Probiotics and Antimicrobial Proteins</source>
+<volume>15</volume>, no. <issue>5</issue>: <fpage>1193</fpage>&#x02013;<lpage>1205</lpage>. <pub-id pub-id-type="doi">10.1007/s12602-022-09933-5</pub-id>.<pub-id pub-id-type="pmid">35918623</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0055"><mixed-citation publication-type="journal" id="acel70166-cit-0055">
+<string-name>
+<surname>Zhang</surname>, <given-names>J. J.</given-names>
+</string-name>, <string-name>
+<given-names>R. Y.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name>
+<given-names>K. C.</given-names>
+<surname>Chen</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>20(S)&#x02010;Protopanaxatriol Inhibited D&#x02010;Galactose&#x02010;Induced Brain Aging in Mice via Promoting Mitochondrial Autophagy Flow</article-title>.&#x0201d; <source>Phytotherapy Research</source>
+<volume>37</volume>, no. <issue>7</issue>: <fpage>2827</fpage>&#x02013;<lpage>2840</lpage>. <pub-id pub-id-type="doi">10.1002/ptr.7779</pub-id>.<pub-id pub-id-type="pmid">37037488</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0056"><mixed-citation publication-type="journal" id="acel70166-cit-0056">
+<string-name>
+<surname>Zhang</surname>, <given-names>L.</given-names>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name>
+<given-names>F.</given-names>
+<surname>Li</surname>
+</string-name>. <year>2024</year>. &#x0201c;<article-title>A Polyoxometalate/Chitosan&#x02010;Ti(3)C(2)T(x) MXene Nanocomposite Constructed by Electrostatically Mediated Strategy for Electrochemical Detecting L&#x02010;Tryptophan in Milk</article-title>.&#x0201d; <source>Food Chemistry</source>
+<volume>458</volume>: <elocation-id>140309</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2024.140309</pub-id>.<pub-id pub-id-type="pmid">38968709</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0057"><mixed-citation publication-type="journal" id="acel70166-cit-0057">
+<string-name>
+<surname>Zhang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name>
+<given-names>W.</given-names>
+<surname>Li</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Intestinal Microbiota: A New Perspective on Delaying Aging?</article-title>&#x0201d; <source>Frontiers in Microbiology</source>
+<volume>14</volume>: <elocation-id>1268142</elocation-id>. <pub-id pub-id-type="doi">10.3389/fmicb.2023.1268142</pub-id>.<pub-id pub-id-type="pmid">38098677</pub-id>
+</mixed-citation></ref><ref id="acel70166-bib-0058"><mixed-citation publication-type="journal" id="acel70166-cit-0058">
+<string-name>
+<surname>Zhao</surname>, <given-names>P.</given-names>
+</string-name>, <string-name>
+<given-names>B. D.</given-names>
+<surname>Sui</surname>
+</string-name>, <string-name>
+<given-names>N.</given-names>
+<surname>Liu</surname>
+</string-name>, et&#x000a0;al. <year>2017</year>. &#x0201c;<article-title>Anti&#x02010;Aging Pharmacology in Cutaneous Wound Healing: Effects of Metformin, Resveratrol, and Rapamycin by Local Application</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>16</volume>, no. <issue>5</issue>: <fpage>1083</fpage>&#x02013;<lpage>1093</lpage>. <pub-id pub-id-type="doi">10.1111/acel.12635</pub-id>.<pub-id pub-id-type="pmid">28677234</pub-id>
+</mixed-citation></ref></ref-list></back></article>

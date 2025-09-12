@@ -1,0 +1,877 @@
+<!DOCTYPE article
+PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.3 20210610//EN" "JATS-archivearticle1-3-mathml3.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" dtd-version="1.3" id="acel70133" xml:lang="en" article-type="research-article"><?properties open_access?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Aging Cell</journal-id><journal-id journal-id-type="iso-abbrev">Aging Cell</journal-id><journal-id journal-id-type="doi">10.1111/(ISSN)1474-9726</journal-id><journal-id journal-id-type="publisher-id">ACEL</journal-id><journal-title-group><journal-title>Aging Cell</journal-title></journal-title-group><issn pub-type="ppub">1474-9718</issn><issn pub-type="epub">1474-9726</issn><publisher><publisher-name>John Wiley and Sons Inc.</publisher-name><publisher-loc>Hoboken</publisher-loc></publisher></journal-meta>
+<article-meta><article-id pub-id-type="pmid">40537444</article-id><article-id pub-id-type="pmc">12419850</article-id>
+<article-id pub-id-type="doi">10.1111/acel.70133</article-id><article-id pub-id-type="publisher-id">ACEL70133</article-id><article-id pub-id-type="other">ACE-25-0286-RAr</article-id><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Integrative Multiparametric Analysis of Circulating Cell&#x02010;Free Nucleic Acids of Plasma in Healthy Individuals During Aging</article-title></title-group><contrib-group><contrib id="acel70133-cr-0001" contrib-type="author"><name><surname>Tessier</surname><given-names>Nicolas P.</given-names></name><xref rid="acel70133-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70133-cr-0002" contrib-type="author"><name><surname>Hardy</surname><given-names>Lise M.</given-names></name><xref rid="acel70133-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70133-cr-0003" contrib-type="author"><name><surname>Mauger</surname><given-names>Florence</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8402-4338</contrib-id><xref rid="acel70133-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="acel70133-cr-0004" contrib-type="author"><name><surname>Daunay</surname><given-names>Antoine</given-names></name><xref rid="acel70133-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70133-cr-0005" contrib-type="author"><name><surname>Daviaud</surname><given-names>Christian</given-names></name><xref rid="acel70133-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="acel70133-cr-0006" contrib-type="author"><name><surname>Hchaichi</surname><given-names>Ilef</given-names></name><xref rid="acel70133-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70133-cr-0007" contrib-type="author"><name><surname>Horgues</surname><given-names>Caroline</given-names></name><xref rid="acel70133-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="acel70133-cr-0008" contrib-type="author"><name><surname>Sahbatou</surname><given-names>Mourad</given-names></name><xref rid="acel70133-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel70133-cr-0009" contrib-type="author"><name><surname>Le Buanec</surname><given-names>H&#x000e9;l&#x000e8;ne</given-names></name><xref rid="acel70133-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="acel70133-cr-0010" contrib-type="author"><name><surname>Deleuze</surname><given-names>Jean&#x02010;Fran&#x000e7;ois</given-names></name><xref rid="acel70133-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="acel70133-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="acel70133-cr-0011" contrib-type="author" corresp="yes"><name><surname>How&#x02010;Kit</surname><given-names>Alexandre</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1584-9336</contrib-id><xref rid="acel70133-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>alexandre.how-kit@fjd-ceph.org</email></address></contrib></contrib-group><aff id="acel70133-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Laboratory for Genomics</named-content>
+<institution>Foundation Jean Dausset&#x02014;CEPH</institution>
+<city>Paris</city>
+<country country="FR">France</country>
+</aff><aff id="acel70133-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Commissariat &#x000e0; L'energie Atomique et Aux Energies Alternatives, Centre National de Recherche en G&#x000e9;nomique Humaine</named-content>
+<institution>Universit&#x000e9; Paris&#x02010;Saclay</institution>
+<city>Gif&#x02010;sur&#x02010;Yvette</city>
+<country country="FR">France</country>
+</aff><aff id="acel70133-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Saint&#x02010;Louis Research Institute, INSERM U976&#x02014;HIPI Unit</named-content>
+<institution>University of Paris</institution>
+<city>Paris</city>
+<country country="FR">France</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Alexandre How&#x02010;Kit (<email>alexandre.how-kit@fjd-ceph.org</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>19</day><month>6</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>9</month><year>2025</year></pub-date><volume>24</volume><issue seq="30">9</issue><issue-id pub-id-type="doi">10.1111/acel.v24.9</issue-id><elocation-id>e70133</elocation-id><history>
+<date date-type="rev-recd"><day>04</day><month>5</month><year>2025</year></date>
+<date date-type="received"><day>25</day><month>2</month><year>2025</year></date>
+<date date-type="accepted"><day>01</day><month>6</month><year>2025</year></date>
+</history><permissions><!--Copyright &#x000a9; 2025 The Anatomical Society and John Wiley & Sons Ltd--><copyright-statement content-type="article-copyright">&#x000a9; 2025 The Author(s). <italic toggle="yes">Aging Cell</italic> published by Anatomical Society and John Wiley &#x00026; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pdf" xlink:href="file:ACEL-24-e70133.pdf"/><abstract><title>ABSTRACT</title><p>Plasma circulating cell&#x02010;free nucleic acids (ccfNAs) provide an exceptional source of information about an individual's health, yet their biology in healthy individuals during aging remains poorly understood. Here, we present the first integrative multiparametric analysis of the major types of plasma ccfNAs, including nuclear (ccfnDNA) and mitochondrial (ccfmtDNA) DNA, as well as ribosomal (ccfrRNA), messenger (ccfmRNA) and micro&#x02010;RNA (ccfmiRNA) in 139 healthy donors aged 19&#x02013;66&#x02009;years. We focused on quantity, integrity, and DNA methylation using an optimized experimental workflow that combines highly sensitive analytical methods with the detection of highly repetitive DNA and highly abundant RNA sequences, thereby reducing the required amount of ccfNAs per analysis. We showed a highly significant increase in ccfnDNA levels during aging (<italic toggle="no">p</italic>&#x02009;&#x0003c;&#x02009;0.001), associated with a decrease in its integrity (<italic toggle="no">p</italic>&#x02009;&#x0003c;&#x02009;0.05), while no significant changes were detected in ccfmtDNA levels and ccfDNA methylation. Moreover, a significant increase in ccfmRNA and ccfrRNA (<italic toggle="no">p</italic>&#x02009;&#x0003c;&#x02009;0.05), as well as <italic toggle="no">miR&#x02010;483&#x02010;5p</italic> (<italic toggle="no">p</italic>&#x02009;&#x0003c;&#x02009;0.001) levels was detected during aging, but without any changes in ccfRNA integrity. Finally, we also showed that ccfDNA and ccfRNA levels were correlated (<italic toggle="no">p</italic>&#x02009;&#x0003c;&#x02009;0.001), and a similar pattern was observed for ccfmtDNA and ccfRNA levels, suggesting a possible common release, maintenance, and/or clearance mechanism. Therefore, our study provides an optimized workflow for the global analysis of ccfNAs, enhances the understanding of their biology during aging, and identifies several potential ccfNA&#x02010;based biomarkers of aging.</p></abstract><abstract abstract-type="graphical"><p>We performed the first integrative multiparametric analysis of plasma circulating cell&#x02010;free nucleic acids, including nuclear and mitochondrial DNA, as well as ribosomal, messenger, and micro&#x02010;RNAs, in a cohort of 139 healthy individuals. We focused on quantity, integrity, and DNA methylation using assays targeting highly repetitive DNA and highly abundant RNA.<boxed-text position="anchor" content-type="graphic" id="acel70133-blkfxd-0001"><graphic xlink:href="ACEL-24-e70133-g005.jpg" position="anchor" id="jats-graphic-1"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="acel70133-kwd-0001">aging</kwd><kwd id="acel70133-kwd-0002">circulating cell&#x02010;free DNA</kwd><kwd id="acel70133-kwd-0003">circulating cell&#x02010;free nucleic acids</kwd><kwd id="acel70133-kwd-0004">circulating cell&#x02010;free RNA</kwd><kwd id="acel70133-kwd-0005">DNA methylation</kwd><kwd id="acel70133-kwd-0006">miRNA</kwd><kwd id="acel70133-kwd-0007">plasma</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>GENMED Laboratory of Excellence on Medical Genomics</institution></institution-wrap>
+</funding-source><award-id>ANR&#x02010;10&#x02010;LABX&#x02010;0013</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>The Agenomics project (Les Mutuelles AXA, programme de m&#x000e9;c&#x000e9;nat sant&#x000e9; 2022&#x02014;Axe grand &#x000e2;ge)</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="7"/><table-count count="0"/><page-count count="17"/><word-count count="11400"/></counts><custom-meta-group><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.2 mode:remove_FC converted:09.09.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group id="acel70133-ntgp-0001"><fn fn-type="funding" id="acel70133-note-0001"><p>
+<bold>Funding:</bold> This work was supported by the Agenomics project (Les Mutuelles AXA, programme de m&#x000e9;c&#x000e9;nat sant&#x000e9; 2022&#x02014;Axe grand &#x000e2;ge) and the GENMED Laboratory of Excellence on Medical Genomics [ANR&#x02010;10&#x02010;LABX&#x02010;0013] for the project and/or publication fees.</p></fn></fn-group></notes></front><body id="acel70133-body-0001"><sec id="acel70133-sec-0001"><label>1</label><title>Introduction</title><p>Although circulating cell&#x02010;free nucleic acids (ccfNAs) were first described by Mandel and Metais&#x000a0;(<xref rid="acel70133-bib-0030" ref-type="bibr">1948</xref>) in 1948, significant interest has only emerged in recent decades due to their potential as non&#x02010;invasive biomarkers in various diseases and health conditions, particularly ccfDNA and ccfmiRNA (Armand&#x02010;Labit and Pradines&#x000a0;<xref rid="acel70133-bib-0007" ref-type="bibr">2017</xref>; Bruno et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0013" ref-type="bibr">2020</xref>; Pozniak et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0047" ref-type="bibr">2022</xref>). Thus, since the 2000s, studies on ccfNAs from serum and plasma have increased exponentially, with plasma being the preferred matrix for analysis (Peng et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0044" ref-type="bibr">2024</xref>). They are now crucial tools for prenatal screening and oncology, given the high proportion of fetal and tumoral ccfNAs in the bloodstream (Szilagyi et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0053" ref-type="bibr">2020</xref>; Thierry et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0057" ref-type="bibr">2016</xref>). However, only a few studies have gone beyond the disease context to explore the biology of ccfNAs and their dynamics in healthy individuals during aging, examining inter&#x02010;individual variations that could improve their use in many applications (Tessier et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0055" ref-type="bibr">2023</xref>).</p><p>ccfNAs include ccfnDNA and ccfmtDNA, as well as ccfRNAs, including both coding RNA (ccfmRNA) and non&#x02010;coding RNA, such as ccfrRNA and ccfmiRNA (Tessier et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0055" ref-type="bibr">2023</xref>). Their forms are variable, including linear or circular, single (ss) or double&#x02010;stranded (ds). Moreover, they can be free, enclosed in extra&#x02010;cellular vesicles (EVs) (microvesicles, exosomes or apoptotic bodies), or associated with virtosomes or proteins (Thierry et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0057" ref-type="bibr">2016</xref>). Apoptosis is a primary mechanism for ccfNA release (Grabuschnig et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0020" ref-type="bibr">2020</xref>), resulting in the main mono&#x02010;nucleosome peak and the residual di&#x02010; and tri&#x02010;nucleosome peaks, typical of ccfDNA profile (Ungerer et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0060" ref-type="bibr">2020</xref>). Other mechanisms can result from accidental (e.g., necrosis) or regulated deaths (pyroptosis and NETosis), and from passive (e.g., necrosis) or active (e.g., secretion) mechanisms (Aucamp et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0008" ref-type="bibr">2018</xref>; Grabuschnig et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0020" ref-type="bibr">2020</xref>; Stejskal et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0052" ref-type="bibr">2023</xref>; Thierry et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0057" ref-type="bibr">2016</xref>; Tzimagiorgis et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0059" ref-type="bibr">2011</xref>). The active secretion of exosomes (~50&#x02013;150&#x02009;nm) and microvesicles (~100&#x02013;1000&#x02009;nm) is implicated in long&#x02010;distance intercellular communication (Mathieu et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0032" ref-type="bibr">2019</xref>). These EVs contain various proteins, lipids, and nucleic acids that contribute to ccfNAs, reflecting the molecular functions and physiological conditions of the secreting cells, tissues, and/or organs in both healthy and pathological contexts (De Toro et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0017" ref-type="bibr">2015</xref>). They can also mediate biological functions in the targeted acceptor cells after cargo delivery, such as miRNA&#x02010;mediated mRNA silencing (Mathieu et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0032" ref-type="bibr">2019</xref>). Hematopoietic&#x02010;derived cells have been identified as the major contributors of plasma ccfNAs. Thus, epigenetic profiling reported leukocytes, erythrocyte progenitors, and vascular endothelial cells as the three main contributors of ccfDNA (Moss et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0037" ref-type="bibr">2018</xref>; Snyder et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0051" ref-type="bibr">2016</xref>). Platelets, erythrocyte progenitors, and leukocytes were identified as primary sources of ccfRNA from ccfRNA&#x02010;seq data (Vorperian et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0061" ref-type="bibr">2022</xref>), while RT&#x02010;qPCR experiments identified red blood cells for ccfmiRNA (Pritchard et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0048" ref-type="bibr">2012</xref>).</p><p>Due to their low concentration in the plasma of healthy individuals, most studies have been limited to analyzing a single type of ccfNA and/or a single measured parameter. Some highlighted the positive correlation of total and nuclear ccfDNA with age among adults, including nonagenarians (Jylhava et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0025" ref-type="bibr">2011</xref>, <xref rid="acel70133-bib-0026" ref-type="bibr">2013</xref>; Li et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0029" ref-type="bibr">2024</xref>; Meddeb et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0034" ref-type="bibr">2019</xref>). Furthermore, a lower ccfnDNA level was correlated to good health, exercise, and nutritional supplementation in healthy individuals aged 65&#x02013;98&#x02009;years old (y.o) (Tosevska et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0058" ref-type="bibr">2016</xref>), while elevated ccfDNA levels were correlated with inflammatory status (Jylhava et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0024" ref-type="bibr">2012</xref>) and frailty (Nidadavolu et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0039" ref-type="bibr">2022</xref>), supporting the potential of the low ccfDNA level as a biomarker of healthy aging. Regarding ccfDNA methylation, hypomethylation of <italic toggle="yes">Line1</italic> and <italic toggle="yes">Alu</italic> retroelements has been described during aging (Erichsen et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0018" ref-type="bibr">2018</xref>), as well as the identification of 2000 age&#x02010;related differentially methylated CpGs (Li et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0029" ref-type="bibr">2024</xref>). Conversely, studies investigating ccfmtDNA levels in aging yielded conflicting results, with some showing a positive correlation (Padilla&#x02010;Sanchez et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0042" ref-type="bibr">2020</xref>; Pinti et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0046" ref-type="bibr">2014</xref>) and others reporting no association (Jylhava et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0026" ref-type="bibr">2013</xref>; Meddeb et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0034" ref-type="bibr">2019</xref>). Finally, ccfmiRNAs are the only type of ccfRNAs already studied in healthy individuals during aging. Age&#x02010;related ccfmiRNAs either increased or decreased in older individuals (Accardi et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0001" ref-type="bibr">2022</xref>; Ameling et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0003" ref-type="bibr">2015</xref>; Olivieri et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0040" ref-type="bibr">2014</xref>, <xref rid="acel70133-bib-0041" ref-type="bibr">2012</xref>) and some showed lower levels in individuals with better health status and could potentially be biomarkers of healthy aging (Balzano et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0009" ref-type="bibr">2017</xref>; Morsiani et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0036" ref-type="bibr">2021</xref>).</p><p>Despite their promise, the study of ccfNAs in aging in healthy individuals remains limited to either ccfDNA or ccfmiRNAs. Other types of ccfRNA, including mRNA and rRNA, as well as the correlations between different ccfNA types, remain largely unexplored, although they may also carry important biological information. This constrains our understanding of the biological processes underlying ccfNAs during aging. To address this gap, we performed an integrative multiparametric analysis of both ccfDNA and ccfRNA, including miRNA, mRNA, and rRNA, in plasma samples from a cohort of 139 healthy donors aged 19&#x02013;66&#x02009;years divided into three age groups (G1: 19&#x02013;34&#x02009;years, G2: 35&#x02013;49&#x02009;years, G3: 50&#x02013;66&#x02009;years). An experimental workflow was specifically developed to enable the analysis of most ccfNA types from a single plasma sample, using several optimized high&#x02010;resolution methods and assays. This study provides a comprehensive and integrative overview of ccfNA variation in healthy individuals during aging, which might improve the understanding of the biology of ccfNAs and of their potential as biomarkers of aging.</p></sec><sec sec-type="materials-and-methods" id="acel70133-sec-0002"><label>2</label><title>Material and Methods</title><sec id="acel70133-sec-0003"><label>2.1</label><title>Ethics Statement</title><p>The study was conducted in accordance with current ethical and legal frameworks. Anonymized blood samples were obtained after informed consent from healthy donors through French blood bank, EFS (Etablissement Fran&#x000e7;ais du Sang, Paris, France&#x02014;research agreement 15/EFS/012). All methods were performed in accordance with the recommendations of the French National Committee of Ethics.</p></sec><sec id="acel70133-sec-0004"><label>2.2</label><title>Study Population</title><p>The study was conducted on 139 healthy donors from the French Blood bank (Etablissement Fran&#x000e7;ais du sang, Paris, France) aged between 19 and 66 y.o, including 69 women (F) and 70 men (M). EFS donors must be free of ongoing infections (tested after blood collection by the EFS for HBV, HCV, HIV, syphilis, HTLV, malaria, tetanus and Chagas disease), and have no history of cancer, chronic diseases (including insulin&#x02010;treated diabetes, inflammatory bowel disease, or autoimmune disease), or cardiovascular problems. Additional eligibility criteria can be found at: <ext-link xlink:href="https://dondesang.efs.sante.fr/quiz" ext-link-type="uri">https://dondesang.efs.sante.fr/quiz</ext-link>. Study participants were divided into three different age groups for analysis: young (G1: 19&#x02013;34 y.o., <italic toggle="yes">n</italic>&#x02009;=&#x02009;53, 49.1% F), middle&#x02010;aged (G2: 35&#x02013;48 y.o., <italic toggle="yes">n</italic>&#x02009;=&#x02009;43, 46.5% F) and older adults (G3: 50&#x02013;66 y.o, <italic toggle="yes">n</italic>&#x02009;=&#x02009;43, 53.5% F).</p></sec><sec id="acel70133-sec-0005"><label>2.3</label><title>Plasma Isolation</title><p>6&#x02009;mL of blood per donor was collected between 10:00&#x02009;AM and 01:00&#x02009;PM in BD Vacutainer K2 EDTA tubes and was stored at room temperature from 2 to 4&#x02009;h before plasma isolation. 3.8&#x02009;mL of plasma was isolated by two successive centrifugations (Figure&#x000a0;<xref rid="acel70133-fig-0001" ref-type="fig">1A</xref>). After the first centrifugation at 1,600&#x02009;g for 10&#x02009;min at room temperature, plasma was carefully collected to avoid collecting the buffy coat and transferred to a new tube. The second centrifugation was conducted at 16,000&#x02009;<italic toggle="yes">g</italic> for 10&#x02009;min at room temperature to remove any remaining leukocytes and platelets. Plasma samples were stored at &#x02212;80&#x000b0;C in LoBind tubes (Eppendorf) prior to ccfNA extraction.</p><fig position="float" fig-type="FIGURE" id="acel70133-fig-0001"><label>FIGURE 1</label><caption><p>Overview of the experimental design used for the multiparametric analysis of circulating cell&#x02010;free nucleic acids from plasma. (A) Whole experimental workflow from blood collection to ccfNA analysis. (B) Sankey plot showing the volume equivalents of ccfNAs used for the different analyses in this study. ExoV, exonuclease V; HS, high&#x02010;sensitivity; rt., room temperature; RT, reverse transcription.</p></caption><graphic xlink:href="ACEL-24-e70133-g004" position="anchor" id="jats-graphic-3"/></fig></sec><sec id="acel70133-sec-0006"><label>2.4</label><title>
+<styled-content style="fixed-case" toggle="no">ccfNA</styled-content> Extraction</title><p>Plasma samples were thawed at room temperature and centrifuged at 16,000&#x02009;<italic toggle="yes">g</italic> for 10&#x02009;min at room temperature (Figure&#x000a0;<xref rid="acel70133-fig-0001" ref-type="fig">1A</xref>). 3.5&#x02009;mL of plasma was then used to isolate ccfNAs, including ccfDNAs and ccfRNAs, using the column&#x02010;based QIAamp ccfDNA/RNA kit (Qiagen) according to the manufacturer's instructions. 50&#x02009;&#x003bc;L of H<sub>2</sub>O was used for elution, and the eluate was aliquoted in twin tec PCR Plates LoBind (Eppendorf) and stored at &#x02212;80&#x000b0;C until use (2 &#x000d7; 24&#x02010;&#x000b5;L).</p></sec><sec id="acel70133-sec-0007"><label>2.5</label><title>Plasma Hemolysis Measurement by <styled-content style="fixed-case" toggle="no">UV</styled-content> Absorbance</title><p>Plasma hemolysis was assessed using a previously described spectrophotometric&#x02010;based method (Appierto et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0006" ref-type="bibr">2014</xref>), using a NanoDrop 2000c Spectrophotometer (Thermo Scientific). We first assessed the method on calibration samples made by spiking a pool of very clear non&#x02010;hemolyzed plasma samples with red blood cells (RBC) at different proportions: 0.002%, 0.004%, 0.008%, 0.0016%, 0.031%, 0.0625%, 0.125%, 0.25% and 2.5%. Spiked RBC was prepared after isolation from plasma using multiple cycles of freezing, thawing and vortex mixing. Absorbance measurement were carried out using 2&#x02009;&#x003bc;L of plasma. Absorbances at 385&#x02009;nm (A<sub>385</sub>) and 415&#x02009;nm (A<sub>414</sub>) were measured to calculate the Hemolysis Score (H.S.) with the published formula: <mml:math id="jats-math-1" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:mi mathvariant="normal">H</mml:mi><mml:mo>.</mml:mo><mml:mi mathvariant="normal">S</mml:mi><mml:mo>.</mml:mo><mml:mo>=</mml:mo><mml:msub><mml:mi>A</mml:mi><mml:mn>414</mml:mn></mml:msub><mml:mo>&#x02212;</mml:mo><mml:msub><mml:mi>A</mml:mi><mml:mn>385</mml:mn></mml:msub><mml:mo>+</mml:mo><mml:mn>0.16</mml:mn><mml:mo>&#x000d7;</mml:mo><mml:msub><mml:mi>A</mml:mi><mml:mn>385</mml:mn></mml:msub></mml:mrow></mml:mrow></mml:math> (Appierto et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0006" ref-type="bibr">2014</xref>). A H.S. threshold of 0.062 was used to consider a sample hemolyzed, calculated by the following equation: <mml:math id="jats-math-2" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:mi>H</mml:mi><mml:mo>.</mml:mo><mml:mi>S</mml:mi><mml:msub><mml:mo>.</mml:mo><mml:mrow><mml:mtext>non</mml:mtext><mml:mo>&#x02212;</mml:mo><mml:mtext>hemolyzed samples</mml:mtext></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mn>3</mml:mn><mml:mo>&#x000d7;</mml:mo><mml:msub><mml:mi>SD</mml:mi><mml:mrow><mml:mi mathvariant="normal">H</mml:mi><mml:mo>.</mml:mo><mml:mi mathvariant="normal">S</mml:mi><mml:msub><mml:mo>.</mml:mo><mml:mrow><mml:mtext>non</mml:mtext><mml:mo>&#x02212;</mml:mo><mml:mtext>hemolyzed samples</mml:mtext></mml:mrow></mml:msub></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:math> as recommended (Appierto et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0006" ref-type="bibr">2014</xref>). Thus, very clear non&#x02010;hemolyzed plasma samples were used to calculate the H.S. threshold of 0.062 for hemolysis, and the calibration plasma samples spiked with 0.002%&#x02013;0.0625% RBC were thereby found non&#x02010;hemolyzed.</p></sec><sec id="acel70133-sec-0008"><label>2.6</label><title>Quantification of Total <styled-content style="fixed-case" toggle="no">ccfDNA</styled-content> by High&#x02010;Sensitivity Fluorometry</title><p>Total ccfDNA was measured by fluorometric quantification using the Qubit dsDNA HS Assay Kit on a Qubit 3 Fluorometer (Life Technologies) according to the manufacturer's instructions. 2&#x02009;&#x003bc;L of ccfNA was used for measurement and each sample was analyzed in duplicate. The mean value of the two measurements was used as the total ccfDNA concentration.</p></sec><sec id="acel70133-sec-0009"><label>2.7</label><title>Total <styled-content style="fixed-case" toggle="no">ccfDNA</styled-content> Profiling by High&#x02010;Sensitivity Capillary Electrophoresis</title><p>2&#x02009;&#x003bc;L of total ccfDNA was analyzed by high&#x02010;sensitivity pulse&#x02010;field capillary electrophoresis using the Ultra Sensitivity NGS kit on a Femto Pulse system (Agilent), following the manufacturer's instructions. After analysis, ccfDNA profiles were obtained, and the concentrations of total ccfDNA as well as the 1st and 2nd nucleosome peaks were obtained using the calibrated ladders for quantification.</p></sec><sec id="acel70133-sec-0010"><label>2.8</label><title>Primer and Probe Design and Efficiency Determination</title><p>All primers and probes are listed in Table&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S1</xref>, including commercial assays, previously published and newly designed primers and probes. New qPCR primers and probes were designed using Beacon Designer 8 (PREMIER Biosoft). New bisulfite sequencing PCR and pyrosequencing primers were designed using MethPrimer (<ext-link xlink:href="http://www.urogene.org/cgi-bin/methprimer/methprimer.cgi" ext-link-type="uri">http://www.urogene.org/cgi&#x02010;bin/methprimer/methprimer.cgi</ext-link>) and the SNP Primer design software (Qiagen), respectively. All oligonucleotides were purchased from Eurogentec using RP&#x02010;Gold purification for unmodified oligonucleotides and HPLC purification for modified oligonucleotides. All qPCR assay efficiencies were determined from standard curves generated from serial dilutions of a control sample (human leukocyte gDNA (Promega) for ccfDNA qPCR assays, control cDNA prepared from 1:1 PBMC/liver RNA (Ambion) for ccfrRNA, ccfmRNA and ccfmiRNA qPCR assays), and exhibited efficiencies between 1.72 and 2.12 (Table&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S1</xref>).</p></sec><sec id="acel70133-sec-0011"><label>2.9</label><title>Reverse Transcription</title><sec id="acel70133-sec-0012"><label>2.9.1</label><title>
+<styled-content style="fixed-case" toggle="no">ccfmRNA</styled-content> and <styled-content style="fixed-case" toggle="no">ccfrRNA</styled-content>
+</title><p>ccfRNA was reverse transcribed using the Quantitect Reverse Transcription Kit (Qiagen). 6&#x02009;&#x003bc;L of input ccfNA was mixed with 2&#x02009;&#x003bc;L of gDNA wipeout buffer and 6&#x02009;&#x003bc;L of RNase&#x02010;free water. The mixture was incubated for 2&#x02009;min at 42&#x000b0;C to eliminate DNA. Then, a 20&#x02010;&#x003bc;L reverse transcription (RT) reaction was prepared, containing the initial 14&#x02009;&#x003bc;L mix, 1&#x02009;&#x003bc;L of reverse transcriptase, 4&#x02009;&#x003bc;L of RT buffer 5X, and 1&#x02009;&#x003bc;L of RT primer mix. The RT reaction was incubated at 42&#x000b0;C for 30&#x02009;min, followed by 3&#x02009;min at 95&#x000b0;C to inactivate the reverse transcriptase. cDNA was stored at &#x02212;20&#x000b0;C before ccfrRNA and ccfmRNA analysis. A control cDNA sample was also prepared from 1&#x02009;&#x003bc;g of pooled 1:1 PBMC/liver RNA (Ambion) using the same protocol described above.</p></sec><sec id="acel70133-sec-0013"><label>2.9.2</label><title>ccfmiRNA</title><p>ccfmiRNAs were reverse transcribed using the miRCURY LNA RT Kit (Qiagen). The RT reaction contained 5&#x02009;&#x003bc;L ccfNAPs, 2&#x02009;&#x003bc;L 5X miRCURY SybrGreen RT reaction Buffer, 1&#x02009;&#x003bc;L 10X miRCURY RT Enzyme, 0.5&#x02009;&#x003bc;L UniSp6 SpikeIn (10<sup>8</sup> copies/&#x003bc;L) and 1.5&#x02009;&#x003bc;L RNase&#x02010;free water. The mixture was incubated for 60&#x02009;min at 42&#x000b0;C followed by 5&#x02009;min at 95&#x000b0;C. Samples were stored at &#x02212;20&#x000b0;C. A control cDNA sample was also prepared from 1&#x02009;&#x003bc;g of pooled 1:1 PBMC/liver RNA (Ambion) using the same protocol described above.</p></sec></sec><sec id="acel70133-sec-0014"><label>2.10</label><title>Quantitative <styled-content style="fixed-case" toggle="no">PCR</styled-content>
+</title><p>Real&#x02010;time PCR was used for absolute quantification (AQ) of ccfNAs. All PCR reactions were performed in 384&#x02010;well plates (Roche) with a final reaction volume of 10&#x02009;&#x003bc;L on a LightCycler 480 II Real&#x02010;Time PCR System (Roche). During PCR preparation, samples were always processed in 96&#x02010;well LoBind plates (Eppendorf). PCR mix and ccfNA samples were distributed in 384&#x02010;well PCR plates by a Bravo Automated Liquid Handling Platform (Agilent). ccfDNA (i), ccfmRNA, and ccfrRNA (ii), and ccfmiRNA (iii) were analyzed on separate PCR plates.</p><sec id="acel70133-sec-0015"><label>2.10.1</label><title>
+<styled-content style="fixed-case" toggle="no">ccfDNA</styled-content>, <styled-content style="fixed-case" toggle="no">ccfmRNA</styled-content> and <styled-content style="fixed-case" toggle="no">ccfrRNA</styled-content> Assays</title><p>ccfDNA (<italic toggle="yes">Kpn I</italic>, <italic toggle="yes">APP</italic> and mtDNA) and <italic toggle="yes">18S</italic> ccfrRNA assays were based on Syto 9 detection, while ccfmRNA assays (<italic toggle="yes">GAPDH</italic>, <italic toggle="yes">B2M</italic> and <italic toggle="yes">GSTA1</italic>/<italic toggle="yes">GSTA2</italic>) were based on hydrolysis probe detection. PCR reactions contained 1X Buffer, 1.625&#x02009;mM MgCl<sub>2</sub>, 200&#x02009;&#x003bc;M dNTPs, 200&#x02009;nM PCR primers, 1.6&#x02009;&#x003bc;M Syto 9 or 100&#x02009;nM hydrolysis probes, 0.05&#x02009;U/&#x003bc;L HotStarTaq DNA polymerase (Qiagen), and 2&#x02009;&#x003bc;L of a 20&#x02010;fold dilution of ccfNA for ccfDNA analysis or 2&#x02009;&#x003bc;L of a 4&#x02010;fold dilution of cDNA for ccfRNA analysis. Cycling conditions included an initial denaturation for 10&#x02009;min at 95&#x000b0;C, followed by 50&#x02009;cycles of amplification (95&#x000b0;C for 30&#x02009;s, 60&#x000b0;C for 30&#x02009;s for ccfDNA or 60&#x02009;s for ccfRNA, and 72&#x000b0;C for 45&#x02009;s), and a final melting curve analysis from 65&#x000b0;C to 95&#x000b0;C (5 acquisition per &#x000b0;C) to assess amplicon specificity for PCR assays based on Syto 9 detection. A control human genomic DNA (Promega) and a control cDNA sample were added to PCR plates with ccfDNA and ccfRNA assays, respectively. These samples were used as interplate calibrators for AQ.</p><p>AQ in ng/mL of plasma was performed for each ccfnDNA PCR assay using standard curves obtained from serial dilutions of human genomic DNA (Promega) ranging from 2 to 0.0002&#x02009;ng/&#x003bc;L for <italic toggle="yes">Kpn I</italic> assays, and 9&#x02013;0.0009&#x02009;ng/&#x003bc;L for <italic toggle="yes">APP</italic> assays. Absolute concentrations were obtained using these standard curves and two interplate calibrators included in the PCR reactions, using the AQ module of the LightCycler480 Software (Roche).</p><p>AQ in copies/mL of plasma was also performed for each ccfDNA, ccfmRNA, and ccfrRNA PCR assay using standard curves generated from serial dilutions of the respective purified PCR amplicon. Briefly, a first PCR reaction was performed for each assay in a final PCR reaction volume of 20&#x02009;&#x003bc;L, using the same concentrations and cycling conditions as above. After amplification, PCR product profiles were verified by 2% agarose gel electrophoresis and purified using AMPure XP beads (Beckman Coulter) with different bead ratios, from 1X to 3X, to eliminate unspecific PCR products. The purified PCR products were quantified in triplicate using the Qubit dsDNA HS Assay Kit (Life Technologies) and verified for their length and absence of unspecific amplification products on a Fragment Analyzer system (Agilent) using the DNF&#x02010;477 HS Small Fragment Kit, according to the manufacturer's instructions. Finally, for each amplicon, qPCR reactions were performed in duplicate using the purified PCR products serially diluted from 10 to 10, from 25,000,000 to 25 copies/&#x003bc;L. PCR reactions and cycling conditions were the same as above and included two PCR replicates of the interplate calibrators. The absolute concentrations of all amplicons of each ccfNA sample were calculated using these standard curves and the interplate calibrators using the AQ module of the LightCycler480 Software (Roche). Each calculated amplicon copy number was thereby reported per mL of plasma.</p></sec><sec id="acel70133-sec-0016"><label>2.10.2</label><title>
+<styled-content style="fixed-case" toggle="no">ccfmiRNA</styled-content> Assays</title><p>10 miRCURY LNA miRNA PCR Assays (Qiagen) were used for ccfmiRNA analysis (Table&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S1</xref>). PCR reactions were prepared using the miRCURY LNA SYBR Green PCR Kit (Qiagen). The PCR mix contained 3&#x02009;&#x003bc;L of 30&#x02010;fold diluted cDNA, 1X miRCURY SYBR Green Master Mix, 1&#x02009;&#x003bc;L miRCURY LNA miRNA PCR assay, and 1&#x02009;&#x003bc;L RNase&#x02010;free water in a final volume of 10&#x02009;&#x003bc;L. Cycling conditions included an initial denaturation for 2&#x02009;min at 95&#x000b0;C, followed by 50&#x02009;cycles of 10&#x02009;s denaturation at 95&#x000b0;C, a combined annealing/elongation step at 56&#x000b0;C for 1&#x02009;min, and a final melting curve analysis from 65&#x000b0;C to 95&#x000b0;C (5 acquisition per &#x000b0;C) to assess amplicon specificity for SYBR detection PCR assays.</p><p>AQ of each miRNA in copies/mL of plasma was performed using the Ct value obtained with the UniSp6 spike&#x02010;in. Due to the known and fixed quantity of this synthetic small RNA spiked in each ccfNA sample before reverse transcription and to miRNA assay efficiencies that were close to 100% (Table&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S1</xref>), it was possible to calculate the quantity of each miRNA in a sample using the following formula: <mml:math id="jats-math-3" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:mtext>miRNA quantity</mml:mtext><mml:mo>=</mml:mo><mml:mtext>quantity of UniSp</mml:mtext><mml:mn>6</mml:mn><mml:mo>&#x000d7;</mml:mo><mml:msup><mml:mn>2</mml:mn><mml:mrow><mml:msub><mml:mi mathvariant="italic">Ct</mml:mi><mml:mtext mathvariant="italic">miRNA</mml:mtext></mml:msub><mml:mo>&#x02212;</mml:mo><mml:msub><mml:mi mathvariant="italic">Ct</mml:mi><mml:mrow><mml:mtext mathvariant="italic">UniSp</mml:mtext><mml:mn>6</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:msup></mml:mrow></mml:mrow></mml:math>. Relative expression of age&#x02010;associated miRNAs (<italic toggle="yes">miR&#x02010;21&#x02010;5p</italic>, <italic toggle="yes">miR&#x02010;126&#x02010;3p</italic> and <italic toggle="yes">miR&#x02010;483&#x02010;5p</italic>), and liver&#x02010;specific <italic toggle="yes">miR&#x02010;122&#x02010;5p</italic> could also be calculated by normalizing their concentrations by the geometric mean of the concentrations of the three housekeeping&#x02010;miRNA, that is, <italic toggle="yes">mir&#x02010;93&#x02010;5p</italic>, <italic toggle="yes">miR&#x02010;22&#x02010;3p</italic>, and <italic toggle="yes">miR&#x02010;320d</italic>.</p><p>Plasma hemolysis was also evaluated by qPCR using <italic toggle="yes">miR&#x02010;451a</italic> and <italic toggle="yes">miR&#x02010;23a&#x02010;3p</italic> Ct values. <italic toggle="yes">miR&#x02010;23a</italic> is not affected by hemolysis, while <italic toggle="yes">miR&#x02010;451a</italic> is enriched in erythrocytes (Smith et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0050" ref-type="bibr">2022</xref>). For each sample, we calculated the Ct<sub>
+<italic toggle="yes">hsa&#x02010;miR&#x02010;23a&#x02010;3p</italic>
+</sub>&#x02212;Ct<sub>
+<italic toggle="yes">hsa&#x02010;miR&#x02010;451a</italic>
+</sub> value. A difference higher than 7 indicated hemolysis (Smith et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0050" ref-type="bibr">2022</xref>). This miR&#x02010;based delta Ct method recommended by Qiagen was compared to the hemolysis score (H.S.) based on plasma UV absorbance (Appierto et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0006" ref-type="bibr">2014</xref>) (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S1A,D</xref>). Using calibration plasma samples spiked with increasing percentages of red blood cells, both methods detected hemolysis and were strongly correlated (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S1B</xref>). However, the qPCR method proved more sensitive when using the recommended threshold. Applied to our samples, the H.S. correlated positively with Ct<sub>
+<italic toggle="yes">miR&#x02010;23a&#x02010;3p</italic>
+</sub>&#x02212;Ct<sub>
+<italic toggle="yes">miR&#x02010;451a</italic>
+</sub> and the ratio of <italic toggle="yes">miR&#x02010;451a</italic>/<italic toggle="yes">miR&#x02010;23a&#x02010;3p</italic> copies/mL, but not with each miRNA Ct or concentration alone (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S1C,D</xref>). Using the miRNA&#x02010;based method, six samples showed Ct<sub>
+<italic toggle="yes">miR&#x02010;23a&#x02010;3p</italic>
+</sub>&#x02212;Ct<sub>
+<italic toggle="yes">miR&#x02010;451a</italic>
+</sub>&#x02009;&#x0003e;&#x02009;7 and were excluded for downstream analyses (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S1C</xref>).</p></sec></sec><sec id="acel70133-sec-0017"><label>2.11</label><title>Integrity Analysis</title><p>The integrity of ccfDNA and ccfRNA was determined by calculating the integrity indexes from qPCR results, and also from capillary electrophoresis data for ccfDNA. The qPCR integrity index was defined as the ratio of a large amplicon quantity to the smallest. Integrity values close to 1 indicated unfragmented ccfNAs, whereas values close to zero indicated fragmented ccfNAs. For capillary electrophoresis, the 1st and the 1st&#x02009;+&#x02009;2nd peak concentrations were divided by the total amount of ccfDNA to calculate the integrity indexes. Integrity indexes close to 0 indicated unfragmented ccfNAs, while values close to 1 indicated fragmented ccfNAs.</p></sec><sec id="acel70133-sec-0018"><label>2.12</label><title>
+<styled-content style="fixed-case" toggle="no">DNA</styled-content> Methylation Analysis by Pyrosequencing</title><p>Bisulfite conversion of ccfDNA was performed using 6&#x02009;&#x003bc;L of plasma ccfNAs and the EZ&#x02010;96 DNA Methylation&#x02010;Gold Kit (Zymo Research), according to the manufacturer's instructions. Converted ccfDNA was stored in LoBind plates at &#x02212;20&#x000b0;C before use. For optimization experiments, DNA methylation standards with 0%, 25%, 50%, 75%, and 100% DNA methylation levels and concentrations of 0.01, 0.1, 1, and 10&#x02009;ng/&#x003bc;L were prepared using converted methylated and unmethylated human DNA from the EpiTect PCR Control DNA Set (Qiagen). Two <italic toggle="yes">Line1</italic> amplicons were amplified in a 25&#x02009;&#x003bc;L reaction by standard PCR on a LightCycler 480 Real&#x02010;Time PCR System (Roche).</p><p>PCR reactions contained 2&#x02009;&#x003bc;L converted ccfDNA (or 1&#x02009;&#x003bc;L of DNA methylation standard), 1X Buffer, 1.625&#x02009;mM MgCl<sub>2</sub>, 200&#x02009;&#x003bc;M dNTPs, 200&#x02009;nM PCR primers, 1.6&#x02009;&#x003bc;M Syto 9, and 0.08&#x02009;U/&#x003bc;L Hot Start Taq DNA polymerase (Qiagen). Cycling conditions included an initial 10&#x02010;min denaturation at 95&#x000b0;C, followed by 45&#x02009;cycles of amplification (30&#x02009;s denaturation at 95&#x000b0;C, 30&#x02009;s primer annealing at 60&#x000b0;C, and 30&#x02009;s elongation at 72&#x000b0;C for), and a final elongation step at 72&#x000b0;C for 5&#x02009;min. PCR products were stored at &#x02212;20&#x000b0;C before sequencing. 10&#x02009;&#x003bc;L of PCR products were purified using a previously described protocol (How&#x02010;Kit et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0022" ref-type="bibr">2015</xref>). Pyrosequencing was performed using the PyroMark Gold SQA Q96 Kit (Qiagen) on a PyroMark Q96 MD (Qiagen) using pyrosequencing sequences (Table&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S1</xref>), and the DNA methylation data were analyzed with PyroMark CpG software (Qiagen). We excluded one, seven, and thirteen DNA methylation outliers for CpGs 1, 2, and 4, respectively, as their DNA methylation percentages were close to or equal to 100%, which is much higher than the 100% DNA methylation standard.</p></sec><sec id="acel70133-sec-0019"><label>2.13</label><title>Statistical Analysis</title><p>All analyses were performed using GraphPad Prism version 10.2.3 for Windows (GraphPad Software) and R (GPL) for PCA analysis. Correlation analysis was performed using the Pearson test with the associated <italic toggle="yes">r</italic> correlation coefficient and <italic toggle="yes">p</italic>&#x02010;values. Significant differences between groups were assessed using the Mann&#x02013;Whitney <italic toggle="yes">U</italic> test, either by comparing age groups of women, men, and all individuals pairwise, or by considering both sexes within the same age range. <italic toggle="yes">p</italic>&#x02010;values are two&#x02010;sided, and <italic toggle="yes">p</italic>&#x02010;value &#x0003c;&#x02009;0.05 is considered significant; *&#x02009;&#x0003c;&#x02009;0.05, **&#x02009;&#x0003c;&#x02009;0.01, ***&#x02009;&#x0003c;&#x02009;0.001, ****&#x02009;&#x0003c;&#x02009;0.0001. PCA analysis was performed using the <italic toggle="yes">FactoMineR_2.3</italic> package using reduced centered data from our analysis. Missing values were replaced by the median of the variable in the data matrix. ccfmiRNA quantifications were included for hemolyzed plasma samples to avoid missing values in the data matrix.</p></sec></sec><sec sec-type="results" id="acel70133-sec-0020"><label>3</label><title>Results</title><sec id="acel70133-sec-0021"><label>3.1</label><title>Description of the Overall Strategy Used for Multiparametric Analysis</title><p>We optimized an experimental workflow for the comprehensive analysis of variations in several plasma ccfNA parameters occurring during aging. It included two centrifugation steps for plasma isolation from EDTA blood before &#x02013;80&#x000b0;C storage, and one centrifugation after thawing before the simultaneous isolation of all ccfNAs using 3.5&#x02009;mL of plasma and the QIAamp ccfDNA/RNA kit (Figure&#x000a0;<xref rid="acel70133-fig-0001" ref-type="fig">1A</xref>). To drastically reduce the amount of ccfNAs required for each analysis without losing analytical sensitivity, especially for the longest amplicons, we targeted highly repetitive DNA (<italic toggle="yes">Kpn I</italic>, <italic toggle="yes">Line1</italic> and mtDNA) and highly abundant RNA (<italic toggle="yes">18S</italic> rRNA and mRNA from housekeeping genes) sequences. Highly sensitive (HS) fluorometric quantification was used to assess total ccfDNA quantity, while HS capillary electrophoresis was used to assess both its quantity and integrity. Global ccfDNA methylation was measured by pyrosequencing, and qPCR assays were used to quantify and assess the integrity of both ccfnDNA and ccfmtDNA. RT&#x02010;qPCR was used to quantify ccfrRNA, ccfmRNA, and ccfmiRNA, and assess the integrity of ccfRNA. Each sample was also controlled for hemolysis, either directly on the plasma or by RT&#x02010;qPCR using two specific miRNAs. The different volumes of ccfNAs used for each analysis are given in Figure&#x000a0;<xref rid="acel70133-fig-0001" ref-type="fig">1B</xref>.</p></sec><sec id="acel70133-sec-0022"><label>3.2</label><title>Comparison of <styled-content style="fixed-case" toggle="no">ccfDNA</styled-content> Quantification Methods</title><p>The quantification of ccfDNA is a critical step in the analysis workflow and could sometimes be challenging (Mauger et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0033" ref-type="bibr">2015</xref>; Ungerer et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0060" ref-type="bibr">2020</xref>). We therefore measured and compared ccfDNA concentrations using three reference methods: dsDNA fluorometric quantification (Qubit fluorometer), high&#x02010;sensitivity pulse&#x02010;field capillary electrophoresis (Femto Pulse), and qPCR assays targeting a small segment (60&#x02013;67&#x02009;bp) of either <italic toggle="yes">APP</italic>, a single&#x02010;copy gene, or <italic toggle="yes">Kpn I</italic> repeats (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S2A</xref>). ccfDNA quantifications exhibited mean values of 4.18&#x02009;&#x000b1;&#x02009;2.04&#x02009;, 4.79&#x02009;&#x000b1;&#x02009;3.23&#x02009;, and 2.30&#x02009;&#x000b1;&#x02009;1.45/2.25&#x02009;&#x000b1;&#x02009;1.47&#x02009;ng per mL of plasma with Qubit, Femto Pulse, and <italic toggle="yes">Kpn I</italic>/<italic toggle="yes">APP</italic> qPCR quantification, respectively. All correlations were highly significant (<mml:math id="jats-math-4" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:mn>2.43</mml:mn><mml:mo>&#x000d7;</mml:mo><mml:mn>10</mml:mn><mml:mo>&#x02212;</mml:mo><mml:mn>41</mml:mn><mml:mo>&#x02264;</mml:mo><mml:mi>p</mml:mi><mml:mo>&#x02264;</mml:mo><mml:mn>2.32</mml:mn><mml:mo>&#x000d7;</mml:mo><mml:mn>10</mml:mn><mml:mo>&#x02212;</mml:mo><mml:mn>4</mml:mn></mml:mrow></mml:mrow></mml:math>), with strong correlations (<italic toggle="yes">r</italic>&#x02009;&#x0003e;&#x02009;0.5) found between the three quantification methods, except for the Femto Pulse and <italic toggle="yes">APP</italic> qPCR assay, exhibiting moderate correlation (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.3) (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S2B</xref>). Interestingly, the best correlation (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.88, <italic toggle="yes">p</italic>&#x02009;=&#x02009;2.43&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;41</sup>) was found between the Qubit and <italic toggle="yes">Kpn I</italic> qPCR quantification, and not between the two qPCR assays, suggesting that <italic toggle="yes">Kpn I</italic> qPCR and Qubit could be used interchangeably for ccfDNA quantification. Notably, an overestimation of ccfDNA concentration was generally found with the Femto Pulse compared to the other methods, and also with the Qubit compared to PCR assays. qPCR assays quantified amplifiable ccfDNA of a minimum length and should always present lower values compared to whole DNA quantification methods. This was also clearly illustrated by the quantifications performed with the other qPCR assays amplifying larger DNA fragments (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S3</xref>).</p></sec><sec id="acel70133-sec-0023"><label>3.3</label><title>Levels of <styled-content style="fixed-case" toggle="no">ccfnDNA</styled-content>, but Not <styled-content style="fixed-case" toggle="no">ccfmtDNA</styled-content> Levels, Increase With Age and Decrease in Integrity</title><p>Absolute quantification was performed using different sets of qPCR assays amplifying DNA sequences of different lengths ranging from 60 to 421&#x02009;bp and 100&#x02013;417&#x02009;bp for ccfnDNA and ccfmtDNA, respectively (Figure&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2A</xref>). Copy number analysis showed a slight increase in nuclear ccfDNA level between 19 and 66 y.o. with each assay, which was only significant for the smallest <italic toggle="yes">Kpn I</italic> amplicons (60&#x02013;168&#x02009;bp, 0.002&#x02009;&#x0003c;&#x02009;<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.02, Figures&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2B</xref> and <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S4A,B</xref>). Using the 60&#x02010;bp <italic toggle="yes">Kpn I</italic> assay, values ranged from 5.83&#x02009;&#x000d7;&#x02009;10<sup>5</sup> to 9.99&#x02009;&#x000d7;&#x02009;10<sup>6</sup>, with a mean value of 2.45&#x02009;&#x000d7;&#x02009;10<sup>6</sup> copies per plasma mL (RSD&#x02009;=&#x02009;61.25%). When comparing ccfnDNA levels considering the three age groups, the most significant change (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0003) was found with the 60&#x02010;bp assay between G3 and the younger group. This significant difference was also found in women (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0003) but not in men when the sex was considered. Similar differences were also found with the larger assays, but their significance gradually disappeared with increasing length of the amplicons (Figures&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2B</xref> and <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S4B</xref>).</p><fig position="float" fig-type="FIGURE" id="acel70133-fig-0002"><label>FIGURE 2</label><caption><p>Plasma ccfDNA quantity and integrity variation during aging (<italic toggle="yes">n</italic>&#x02009;=&#x02009;139). (A) ccfnDNA and ccfmtDNA qPCR assays used. (B) ccfnDNA quantification using Set 1 <italic toggle="yes">Kpn I</italic> repeat assays. (C) ccfmtDNA quantification. (D) ccfDNA integrity assessment using the integrity index based on the ratio of a large PCR amplicon to the smallest one. Mann&#x02013;Whitney <italic toggle="yes">U</italic> tests were performed in box&#x02010;plots between each age group and between men and women of a same age group. The &#x02018;+&#x02019; symbol indicates the mean value obtained for each group. Pearson's <italic toggle="yes">r</italic> coefficients and associated <italic toggle="yes">p</italic>&#x02010;values as well as linear regression lines are shown in scatterplots. <italic toggle="yes">p</italic>&#x02010;values &#x0003c;&#x02009;0.05 are considered significant; *&#x02009;&#x0003c;&#x02009;0.05, **&#x02009;&#x0003c;&#x02009;0.01, ***&#x02009;&#x0003c;&#x02009;0.001.</p></caption><graphic xlink:href="ACEL-24-e70133-g007" position="anchor" id="jats-graphic-5"/></fig><p>We also analyzed quantification data obtained with other methods, which yielded similar results to those obtained with the <italic toggle="yes">Kpn I</italic> repeat. Thus, all methods showed an increase in ccfDNA levels with age, although only Qubit quantification reached significance (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.012) in the correlation analysis (Figures&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S4C</xref> and <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S5</xref>). Furthermore, significant differences were found between G1 and G3 (all, <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0026, and women, <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0076) using the <italic toggle="yes">APP</italic> 67&#x02010;bp qPCR assay and Qubit quantification (Figures&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S4C</xref> and <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S5</xref>). In contrast, Femto Pulse quantification, using either the first peak, the first two peaks, or the total ccfDNA amount, showed a significant increase only in women.</p><p>Contrary to ccfnDNA, the two qPCR assays targeting ccfmtDNA showed no significant variation in their copy number with age in correlation analyses or group comparisons (Figure&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2C</xref>). Calculation of the ccfmtDNA copy number per genome equivalent using the 100&#x02010;bp mtDNA and the 67&#x02010;bp <italic toggle="yes">APP</italic> assays revealed highly variable values ranging from 8 to 12,903 copies, with a mean value of 696 copies per genome equivalent (RSD&#x02009;=&#x02009;240.5%). Moreover, a clear and nearly significant decrease in ccfmtDNA copies per genome equivalent (<italic toggle="yes">r</italic>&#x02009;=&#x02009;&#x02212;0.16, <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.056) was observed during aging (Figure&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2C</xref>). The levels of linear and circular ccfmtDNA were also assessed following Exonuclease V treatment of ccfNAs. Despite a median ratio between the two forms close to 1, there was high inter&#x02010;individual variability, with a few individuals presenting only one form of ccfmtDNA (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S6A,B</xref>). The proportion of circular ccfmtDNA showed significant positive correlations with total ccfmtDNA levels (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.23, <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.011) and copy number per genome equivalent (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.26, <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0039, Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S6C</xref>). Circular mtDNA also exhibited a decreasing trend with age in both mtDNA levels and copies per genome equivalent (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S6D,E</xref>). Of note, buffy coat mtDNA copies per genome equivalent did not vary with age or correlate with plasma values (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S7</xref>).</p><p>We also assessed ccfDNA integrity using an integrity index based on the ratio of a large amplicon to the smallest from each set of qPCR assays (Figure&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2A</xref>). <italic toggle="yes">Kpn I</italic> 421/149 and 249/149 integrity indexes showed a significant decrease with age (<italic toggle="yes">r</italic>&#x02009;=&#x02009;&#x02212;0.20, <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0197 and <italic toggle="yes">r</italic>&#x02009;=&#x02009;&#x02212;0.21, <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0156, respectively), which was not visible with the 168/149, 134/60, and 300/60 indexes (Figures&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2D</xref> and <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S4B</xref>). The decrease in the 421/149 integrity index was significant in G3 compared to G1, whether all individuals (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0148) or only women (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0455) were considered (Figures&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2D</xref> and <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S4B</xref>), while the 134/60 and 300/60 integrity indexes were significantly higher in young women than in young men (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0224 and <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0175, respectively). On the contrary, this loss of integrity was not observed for ccfmtDNA during aging (Figure&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2D</xref>). We also evaluated the ability of the Femto Pulse to assess ccfDNA integrity by calculating an integrity index using the ratio of the 1st and/or 2nd peak to the total ccfDNA concentration (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S8</xref>). The 1st peak/Total and 1st&#x02009;+&#x02009;2nd peaks/Total integrity indexes significantly correlated with age (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.28, <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.00096 and <italic toggle="yes">r</italic>&#x02009;=&#x02009;0.25, <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.003, respectively), indicating a loss of ccfDNA integrity during aging. Age&#x02010;group comparisons showed significant differences in integrity indexes between G3 and G1 (all: <italic toggle="yes">p</italic>&#x02009;=&#x02009;6.9&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;5</sup> and <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0003, respectively; and women: <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0013 and <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0012, respectively) and sometimes revealed significant sex differences (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S8</xref>).</p></sec><sec id="acel70133-sec-0024"><label>3.4</label><title>Global <styled-content style="fixed-case" toggle="no">ccfDNA</styled-content> Methylation Did Not Vary During Aging</title><p>To assess the compatibility of our protocol with minute and degraded DNA, we optimized two <italic toggle="yes">Line1</italic> repeat PCR and pyrosequencing assays for global ccfDNA methylation estimation using decreasing amounts (10, 1, 0.1, and 0.01&#x02009;ng) of DNA methylation standards ranging from 0% to 100% (Figure&#x000a0;<xref rid="acel70133-fig-0003" ref-type="fig">3A,B</xref>). <italic toggle="yes">Line1</italic> DNA methylation profiles obtained with 10&#x02009;ng of template DNA revealed three CpGs (CpG<sub>2</sub>, CpG<sub>8</sub>, and CpG<sub>11</sub>) with reduced DNA methylation percentages, which were excluded from all analyses. Analysis of the eight remaining CpGs showed that picogram quantities of DNA had little effect on the DNA methylation levels (Figure&#x000a0;<xref rid="acel70133-fig-0003" ref-type="fig">3C</xref>), indicating that the two assays should be compatible with plasma ccfDNA. Global ccfDNA methylation was thereby assessed in the entire cohort and, despite a weak positive correlation (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.1376), showed no significant changes during aging from correlation analyses and in age and sex group comparisons (Figure&#x000a0;<xref rid="acel70133-fig-0003" ref-type="fig">3D</xref>). Considering each CpG separately, a significant increase in ccfDNA methylation was observed in G3 compared to G1 with CpG<sub>3</sub> (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0174) and in G2 men compared to G2 women with CpG<sub>1</sub> (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0119, Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S9</xref>). Moreover, when analyzing buffy coat samples, <italic toggle="yes">Line1</italic> DNA methylation did not show any correlation with age or plasma values (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S10</xref>). Overall, no change in global ccfDNA methylation was observed during aging.</p><fig position="float" fig-type="FIGURE" id="acel70133-fig-0003"><label>FIGURE 3</label><caption><p>Global plasma ccfDNA methylation variation during aging. (A) <italic toggle="yes">Line1</italic> pyrosequencing assays. (B) DNA methylation profile obtained by pyrosequencing using 10&#x02009;ng of DNA methylation standards ranging from 0 to 100% methylation (duplicate experiments). Shaded gray bands indicate excluded CpGs. (C) <italic toggle="yes">Line1</italic> DNA methylation difference calculated between two different quantities of DNA methylation standards used as input (duplicate experiments). (D) Global ccfDNA methylation variation during aging measured using the mean DNA methylation value of <italic toggle="yes">Line1</italic> (CpG<sub>1,3&#x02013;7,9&#x02013;10</sub>) (<italic toggle="yes">n</italic>&#x02009;=&#x02009;139). Mann&#x02013;Whitney <italic toggle="yes">U</italic> tests were performed in box&#x02010;plots between each age group and between men and women of the same age group. The &#x02018;+&#x02019; symbol indicates the mean value obtained for each group. Pearson's <italic toggle="yes">r</italic> coefficients and associated <italic toggle="yes">p</italic>&#x02010;values, as well as linear regression lines, are indicated in scatterplots. <italic toggle="yes">p</italic>&#x02010;values &#x0003c;&#x02009;0.05 are considered significant; *&#x02009;&#x0003c;&#x02009;0.05, **&#x02009;&#x0003c;&#x02009;0.01, ***&#x02009;&#x0003c;&#x02009;0.001.</p></caption><graphic xlink:href="ACEL-24-e70133-g006" position="anchor" id="jats-graphic-7"/></fig></sec><sec id="acel70133-sec-0025"><label>3.5</label><title>Levels of <styled-content style="fixed-case" toggle="no">ccfRNA</styled-content> Increase With Age but Do Not Vary in Integrity</title><p>Analysis of plasma ccfRNA abundance and integrity was performed using RT&#x02010;qPCR assays targeting <italic toggle="yes">18S</italic> rRNA and four mRNAs (Figure&#x000a0;<xref rid="acel70133-fig-0004" ref-type="fig">4A</xref>). We used <italic toggle="yes">GAPDH</italic> and <italic toggle="yes">B2M</italic>, two ubiquitously expressed housekeeping genes, as proxies for total ccfmRNA load, and also evaluated the mRNA levels of <italic toggle="yes">GSTA1</italic>/<italic toggle="yes">GSTA2</italic>, which are specifically expressed in the liver, kidney, and adrenal glands (Mlakar et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0035" ref-type="bibr">2021</xref>; Ng et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0038" ref-type="bibr">2021</xref>).</p><fig position="float" fig-type="FIGURE" id="acel70133-fig-0004"><label>FIGURE 4</label><caption><p>Variation of plasma ccfRNA quantity and integrity during aging (<italic toggle="yes">n</italic>&#x02009;=&#x02009;139). (A) mRNA and rRNA qPCR assays used for ccfRNA quantification. (B) Correlation of <italic toggle="yes">B2M</italic> ccfmRNA, <italic toggle="yes">GAPDH</italic> ccfmRNA, and <italic toggle="yes">18S</italic> ccfrRNA quantity in plasma. (C) Variation of <italic toggle="yes">18S</italic> ccfrRNA and <italic toggle="yes">B2M</italic>, <italic toggle="yes">GAPDH</italic>, and <italic toggle="yes">GSTA1</italic>/<italic toggle="yes">GSTA2</italic> ccfmRNAs during aging. (D) Assessment of ccfrRNA integrity using the integrity index based on the ratio of a large <italic toggle="yes">18S</italic> amplicon to the smallest one. Mann&#x02013;Whitney <italic toggle="yes">U</italic> tests were performed in box&#x02010;plots between each age group and between men and women of the same age group. The &#x02018;+&#x02019; symbol indicates the mean value obtained for each group. Pearson's <italic toggle="yes">r</italic> coefficients and associated <italic toggle="yes">p</italic>&#x02010;values, as well as linear regression lines, are indicated in scatterplots. <italic toggle="yes">p</italic>&#x02010;values &#x0003c;&#x02009;0.05 are considered significant; *&#x02009;&#x0003c;&#x02009;0.05, **&#x02009;&#x0003c;&#x02009;0.01, ***&#x02009;&#x0003c;&#x02009;0.001.</p></caption><graphic xlink:href="ACEL-24-e70133-g002" position="anchor" id="jats-graphic-9"/></fig><p>The results first showed significant moderate to strong linear correlations (0.57&#x02009;&#x0003c;&#x02009;<italic toggle="yes">r</italic>&#x02009;&#x0003c;&#x02009;0.84, 3.8&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;39</sup>&#x02009;&#x0003c;&#x02009;<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;7.5&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;14</sup>) between <italic toggle="yes">GAPDH</italic> mRNA, <italic toggle="yes">B2M</italic> mRNA, and <italic toggle="yes">18S</italic> rRNA concentrations (Figure&#x000a0;<xref rid="acel70133-fig-0004" ref-type="fig">4B</xref>), indicating that plasma ccmRNA and ccfrRNA levels are closely related. The number of <italic toggle="yes">18S</italic> rRNA, <italic toggle="yes">GAPDH</italic>, and <italic toggle="yes">B2M</italic> mRNA copies per plasma mL were also very variable among individuals, from 9.50&#x02009;&#x000d7;&#x02009;10<sup>5</sup> to 3.15&#x02009;&#x000d7;&#x02009;10<sup>7</sup> (59&#x02010;bp assay), 3.18&#x02009;&#x000d7;&#x02009;10<sup>3</sup>&#x02013;7.86&#x02009;&#x000d7;&#x02009;10<sup>4</sup>, and 2.17&#x02009;&#x000d7;&#x02009;10<sup>3</sup>&#x02013;1.19&#x02009;&#x000d7;&#x02009;10<sup>6</sup>, with a mean value of 6.73&#x02009;&#x000d7;&#x02009;10<sup>6</sup> (RSD&#x02009;=&#x02009;70.82%), 1.59&#x02009;&#x000d7;&#x02009;10<sup>4</sup> (RSD&#x02009;=&#x02009;77.02%) and 6.87&#x02009;&#x000d7;&#x02009;10<sup>4</sup> (RSD&#x02009;=&#x02009;262.5%), respectively. <italic toggle="yes">18S</italic> rRNA quantification results with the four assays revealed a significant increase with age (0.176&#x02009;&#x0003c;&#x02009;<italic toggle="yes">r</italic>&#x02009;&#x0003c;&#x02009;0.195 and 0.021&#x02009;&#x0003c;&#x02009;<italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.039), while age&#x02010;group comparisons were significant between G1 and G3 using the 59 (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0195) and 115&#x02010;bp (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0339) assays (Figures&#x000a0;<xref rid="acel70133-fig-0004" ref-type="fig">4C</xref> and <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S11A</xref>). A significant increase was also observed for <italic toggle="yes">GAPDH</italic> ccfmRNA (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.19, <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.02) but not with <italic toggle="yes">B2M</italic> ccfmRNA during aging (Figure&#x000a0;<xref rid="acel70133-fig-0004" ref-type="fig">4C</xref>). This increase in <italic toggle="yes">GAPDH</italic> ccfmRNA level was significant between the youngest and oldest groups, whether all individuals (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.012) or only women (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.021) were considered. Furthermore, by targeting <italic toggle="yes">GSTA1</italic> and <italic toggle="yes">GSTA2</italic> in a single assay, we were able to detect these transcripts in 16.5% of the plasma samples. Depending on their expression level, either expressed in relative expression or in copies/mL (Figure&#x000a0;<xref rid="acel70133-fig-0004" ref-type="fig">4C</xref>), no change or a slight increase (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.35) was observed during aging, respectively. Despite their low abundance, ccfmRNAs from minor contributing organs can be detected in plasma, suggesting potential applications as surrogate, non&#x02010;invasive biomarkers of internal tissues and organs, particularly in the context of disease. Integrity analysis was also performed with <italic toggle="yes">18S</italic> rRNA assays using the integrity index (Figures&#x000a0;<xref rid="acel70133-fig-0004" ref-type="fig">4D</xref> and <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S11B</xref>). In contrast to ccfDNA, no significant correlation was found between ccfrRNA integrity and aging, regardless of the combination of assays used.</p></sec><sec id="acel70133-sec-0026"><label>3.6</label><title>Evaluation of Age&#x02010;Related and Liver&#x02010;Specific <styled-content style="fixed-case" toggle="no">ccfmiRNA</styled-content> Levels in Plasma</title><p>We assessed the expression of several housekeeping (<italic toggle="yes">mir&#x02010;93&#x02010;5p</italic>, <italic toggle="yes">miR&#x02010;22&#x02010;3p</italic>, and <italic toggle="yes">miR&#x02010;320d</italic>) (Faraldi et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0019" ref-type="bibr">2019</xref>; Korma et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0028" ref-type="bibr">2020</xref>), age&#x02010;associated (<italic toggle="yes">miR&#x02010;126&#x02010;3p</italic>, <italic toggle="yes">miR&#x02010;21&#x02010;5p</italic>, <italic toggle="yes">miR&#x02010;483&#x02010;5p</italic>) (Rusanova et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0049" ref-type="bibr">2018</xref>; Tessier et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0055" ref-type="bibr">2023</xref>), liver&#x02010;specific (<italic toggle="yes">miR&#x02010;122&#x02010;5p</italic>) (Hu et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0023" ref-type="bibr">2022</xref>) and hemolysis control (<italic toggle="yes">miR&#x02010;23a&#x02010;3p</italic> and <italic toggle="yes">miR&#x02010;451a</italic>) ccfmiRNA in plasma samples of the entire cohort. Six samples considered to be hemolyzed were excluded from our analyses (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S1</xref>).</p><p>Absolute quantification analysis revealed that the levels of housekeeping miRNAs (<italic toggle="yes">mir&#x02010;93&#x02010;5p</italic>, <italic toggle="yes">miR&#x02010;22&#x02010;3p</italic>, and <italic toggle="yes">miR&#x02010;320d</italic>) did not vary with age, as expected (Chen et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0014" ref-type="bibr">2020</xref>) (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S12A</xref>). These miRNAs were subsequently used as normalizers to calculate the relative expression of other miRNAs. Among the age&#x02010;related ccfmiRNAs tested, only <italic toggle="yes">miR&#x02010;483&#x02010;5p</italic> correlated significantly with age using either absolute quantification (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.196, <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.024, Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S12B</xref>) or relative expression (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.2974, <italic toggle="yes">p</italic>&#x02009;=&#x02009;5.1&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;4</sup>, Figure&#x000a0;<xref rid="acel70133-fig-0005" ref-type="fig">5</xref>). Group comparisons showed significantly higher concentrations in G3 compared with G1 for all individuals (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0089) and for men (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.032). Liver&#x02010;specific <italic toggle="yes">miR&#x02010;122&#x02010;5p</italic> was detected in all plasma samples and showed significantly lower levels in G2 compared to G1, for both all adults (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0374) and women (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.0284), but only when considering absolute concentration (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S12C</xref>).</p><fig position="float" fig-type="FIGURE" id="acel70133-fig-0005"><label>FIGURE 5</label><caption><p>Variation in the levels of different plasma ccfmiRNAs during aging (<italic toggle="yes">n</italic>&#x02009;=&#x02009;133 samples). Age&#x02010;associated (<italic toggle="yes">miR&#x02010;126&#x02010;3p</italic>, <italic toggle="yes">miR&#x02010;21&#x02010;5p</italic>, <italic toggle="yes">miR&#x02010;483&#x02010;5p</italic>) and liver&#x02010;specific (<italic toggle="yes">miR&#x02010;122&#x02010;5p</italic>) ccfmiRNA relative expression levels during aging. Mann&#x02013;Whitney <italic toggle="yes">U</italic> tests were performed in box&#x02010;plots between each age group and between men and women of the same age group. The &#x02018;+&#x02019; symbol indicates the mean value obtained for each group. Pearson's <italic toggle="yes">r</italic> coefficients and associated <italic toggle="yes">p</italic>&#x02010;values, as well as linear regression lines, are shown in scatterplots. <italic toggle="yes">p</italic>&#x02010;values &#x0003c;&#x02009;0.05 are considered significant; *&#x02009;&#x0003c;&#x02009;0.05, **&#x02009;&#x0003c;&#x02009;0.01, ***&#x02009;&#x0003c;&#x02009;0.001.</p></caption><graphic xlink:href="ACEL-24-e70133-g003" position="anchor" id="jats-graphic-11"/></fig><p>As our targeted RT&#x02010;qPCR approach may have missed several age&#x02010;associated miRNAs, we performed miRNA&#x02010;sequencing of ccfmiRNAs from 24 additional plasma samples: 12 from young adults (29&#x02013;39&#x02009;years old) and 12 from older adults (50&#x02013;68&#x02009;years old). Differential expression analysis identified 32 over&#x02010;expressed and 15 under&#x02010;expressed miRNAs in older compared to younger individuals, using thresholds of 2&#x02010;fold expression change and <italic toggle="yes">p</italic>&#x02009;&#x0003c;&#x02009;0.05 (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S13</xref> and Table&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S2</xref>). Of these, 4 (<italic toggle="yes">miR&#x02010;30b&#x02010;5p</italic>, <italic toggle="yes">miR&#x02010;885&#x02010;5p</italic>, <italic toggle="yes">miR&#x02010;23b&#x02010;3p</italic> and <italic toggle="yes">miR&#x02010;3659</italic>) and 1 (<italic toggle="yes">miR&#x02010;20a&#x02010;3p</italic>), respectively, remained significant after applying a 10% FDR correction. Notably, among the three candidate age&#x02010;associated miRNAs investigated, only <italic toggle="yes">miR&#x02010;483&#x02010;5p</italic> was significantly increased in older individuals (<italic toggle="yes">p</italic>&#x02009;=&#x02009;0.00993, without FDR correction), which confirms our RT&#x02010;qPCR results.</p></sec><sec id="acel70133-sec-0027"><label>3.7</label><title>
+<styled-content style="fixed-case" toggle="no">ccfDNA</styled-content> and <styled-content style="fixed-case" toggle="no">ccfRNA</styled-content> Levels Are Correlated but Display Different Patterns</title><p>We first investigated whether there was a correlation between the amounts of ccfDNA and ccfRNA among healthy individuals. Figure&#x000a0;<xref rid="acel70133-fig-0006" ref-type="fig">6A</xref> shows that ccfnDNA concentrations using the <italic toggle="yes">Kpn I</italic> repeat 60&#x02010;bp assay correlated weakly but significantly with ccfmRNA <italic toggle="yes">GAPDH</italic> assay (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.35, <italic toggle="yes">p</italic>&#x02009;=&#x02009;1.8&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;5</sup>) and with ccfrRNA using the <italic toggle="yes">18S</italic> 59&#x02010;bp assay (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.34, <italic toggle="yes">p</italic>&#x02009;=&#x02009;3.9&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;5</sup>). Moreover, ccfnDNA was also significantly correlated to the only ccfmiRNA that increased significantly during aging in our study, <italic toggle="yes">miR&#x02010;483&#x02010;5p</italic> (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.40, <italic toggle="yes">p</italic>&#x02009;=&#x02009;2.1&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;6</sup>), and also to liver&#x02010;specific <italic toggle="yes">miR&#x02010;122&#x02010;5p</italic> (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.26, <italic toggle="yes">p</italic>&#x02009;=&#x02009;0.003). Using the mtDNA 100&#x02010;bp assay, ccfmtDNA concentrations correlated significantly and strongly with <italic toggle="yes">B2M</italic> ccfmRNA levels (<italic toggle="yes">r</italic>&#x02009;&#x0003e;&#x02009;0.8, 3.1&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;33</sup>), and significantly but moderately with <italic toggle="yes">GAPDH</italic> ccfmRNA (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.5, <italic toggle="yes">p</italic>&#x02009;=&#x02009;2.2&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;10</sup>) and <italic toggle="yes">18S</italic> ccfrRNA using the 59&#x02010;bp assay (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.42, <italic toggle="yes">p</italic>&#x02009;=&#x02009;2&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;7</sup>). We also observed a significant correlation of ccfmtDNA with <italic toggle="yes">miR&#x02010;126&#x02010;3p</italic> (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.42, <italic toggle="yes">p</italic>&#x02009;=&#x02009;4.7&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;7</sup>) and <italic toggle="yes">miR&#x02010;21&#x02010;5p</italic> (<italic toggle="yes">r</italic>&#x02009;=&#x02009;0.43, <italic toggle="yes">p</italic>&#x02009;=&#x02009;2.2&#x02009;&#x000d7;&#x02009;10<sup>&#x02212;7</sup>) (Figure&#x000a0;<xref rid="acel70133-fig-0006" ref-type="fig">6A</xref>). Notably, ccfnDNA and ccfmtDNA showed similar age&#x02010;related patterns to those of miRNAs with which they correlate, ccfnDNA and <italic toggle="yes">miR&#x02010;483&#x02010;5p</italic> increasing during aging, whereas ccfmtDNA, <italic toggle="yes">miR&#x02010;126&#x02010;3p</italic>, and <italic toggle="yes">miR&#x02010;21&#x02010;5p</italic> showed no correlation with age.</p><fig position="float" fig-type="FIGURE" id="acel70133-fig-0006"><label>FIGURE 6</label><caption><p>Comparison of ccfDNA and ccfRNA variations in plasma (<italic toggle="yes">n</italic>&#x02009;=&#x02009;139 samples). (A) Correlation of ccfnDNA and ccfmtDNA, using <italic toggle="yes">Kpn I</italic> 60&#x02009;bp and mtDNA 100&#x02009;bp assays respectively, with ccfmRNA (<italic toggle="yes">GAPDH</italic> 102&#x02009;bp, <italic toggle="yes">B2M</italic> 102&#x02009;bp), ccfrRNA (<italic toggle="yes">18S</italic> 59 pb), and ccfmiRNA (<italic toggle="yes">miR&#x02010;126&#x02010;3p</italic>, <italic toggle="yes">miR&#x02010;21&#x02010;5p</italic>, <italic toggle="yes">miR&#x02010;483&#x02010;5p</italic>, <italic toggle="yes">miR&#x02010;122&#x02010;5p</italic>). Linear regression lines are shown, Pearson's <italic toggle="yes">r</italic> correlation coefficients and associated <italic toggle="yes">p</italic>&#x02010;values are indicated in each graph. <italic toggle="yes">p</italic>&#x02010;values &#x0003c;&#x02009;0.05 are considered significant. (B) Principal component analysis of the different variables used. The contribution of the variables to the first two components is indicated by a color scale. II, integrity index.</p></caption><graphic xlink:href="ACEL-24-e70133-g001" position="anchor" id="jats-graphic-13"/></fig><p>We further performed a principal component analysis (PCA) and heatmap clustering analysis using most of the parameters measured in our study. Both analyses showed no separation of the samples according to age and/or sex (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S14</xref>). In contrast, the variable correlation plots showed two clusters: one on the lower right composed of ccfnDNA quantification by different qPCR assays and a second on the upper right including mtDNA, mRNA, and rRNA qPCR&#x02010;based quantifications, while integrity indexes had little contribution to the variance of the first two principal components and were localized in the central region (Figure&#x000a0;<xref rid="acel70133-fig-0006" ref-type="fig">6B</xref>). Similar variable clusters were also visible in the heatmap clustering analysis (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S14B</xref>).</p></sec></sec><sec sec-type="discussion" id="acel70133-sec-0028"><label>4</label><title>Discussion</title><p>In this study, we developed an optimized workflow for the comprehensive analysis of several types of plasma ccfNAs during aging in healthy individuals. It enabled us to perform an integrative and multiparametric analysis of different ccfNAs, including ccfDNA (nuclear and mitochondrial) and ccfRNA (mRNA, rRNA, and miRNA), to investigate the age&#x02010;related changes in ccfNA levels and integrities, as well as in ccfDNA methylation. To our knowledge, this is the first study investigating both ccfDNA and ccfRNA variations in this context.</p><p>Thus, we have reported for the first time correlation analyses between plasma ccfDNA and ccfRNA levels, as well as integrative analyses using PCA and 2D heatmap clustering of the abundance, integrity, and methylation of plasma ccfNAs (Figures&#x000a0;<xref rid="acel70133-fig-0006" ref-type="fig">6</xref> and <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S14</xref>). We showed that ccfmRNA and <italic toggle="yes">18S</italic>&#x02010;ccfrRNA levels correlated positively with ccfnDNA and ccfmtDNA levels, with the latter exhibiting the strongest correlation with both ccfRNA species. In addition, PCA and heatmap clustering analysis revealed two clearly separated variable clusters characterized by the abundance and integrity of (i) ccfmtDNA, ccfmRNA, and ccfrRNA, or (ii) ccfnDNA. This suggests that ccfmtDNA, ccfmRNA, and ccfrRNA share a similar pattern in plasma, distinct from that of ccfnDNA. Collectively, all our results highlight that total ccfDNA and ccfRNA levels in an individual's plasma are closely related, possibly through a global and common phenomenon such as the release mechanism in the blood. Thus, an increase in cellular apoptosis, necrosis, and/or secretion might potentially explain the elevated plasma levels of both ccfDNA and ccfRNA species. Furthermore, the similar pattern observed in refined analyses for ccfmtDNA and ccfRNA, but not ccfnDNA, leads us to speculate that there is also a common release, maintenance, and/or clearance mechanism into the bloodstream for these specific types of ccfNAs. For example, we could speculate that platelets, which have recently been identified as a major contributor of plasma ccfRNA (Vorperian et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0061" ref-type="bibr">2022</xref>), could release both RNA and mtDNA but not nDNA into the blood.</p><p>We quantified total ds ccfDNA, total linear ds ccfDNA, and ccfnDNA using the Qubit fluorometer, the Femto Pulse system, and nuclear DNA qPCR assays, respectively. These three types of ccfDNA are generally considered equivalent in most studies as most ccfDNA is in linear form and double&#x02010;stranded (Thierry et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0057" ref-type="bibr">2016</xref>), and due to the extremely high contribution of ccfnDNA to total ccfDNA (Meddeb et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0034" ref-type="bibr">2019</xref>; Panagopoulou et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0043" ref-type="bibr">2024</xref>). We observed a significant increase in ccfnDNA levels during aging with Qubit and qPCR assays (<italic toggle="yes">Kpn I</italic> repeat and <italic toggle="yes">APP&#x02010;67</italic>&#x02009;bp) quantification, respectively. Significant correlations were obtained only with the shortest <italic toggle="yes">Kpn I</italic> assays up to 168&#x02009;bp (Figure&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2</xref> and Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S4</xref>), while most of the significant differences were observed between the oldest group (50&#x02013;66 y.o) and the youngest (19&#x02013;39 y.o) in age&#x02010;group comparisons (Figures&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2</xref>, <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S4</xref> and <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S5</xref>). Significant differences were mainly captured by smaller qPCR assays, indicating that the inter&#x02010;group and inter&#x02010;individual variabilities of ccfDNA levels might predominantly reside in highly fragmented DNA. Our results align with those of Meddeb et&#x000a0;al.&#x000a0;(<xref rid="acel70133-bib-0034" ref-type="bibr">2019</xref>), who reported increased ccfDNA levels in plasma of healthy individuals aged 18&#x02013;69&#x02009;years. In addition, the increased ccfnDNA levels observed here in older women are also consistent with previous studies (Jylhava et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0025" ref-type="bibr">2011</xref>; Zhong et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0062" ref-type="bibr">2007</xref>). The increase in ccfDNA levels with age has been linked to increased inflammation, which is associated with increased cell death in the elderly (Jylhava et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0025" ref-type="bibr">2011</xref>; Meddeb et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0034" ref-type="bibr">2019</xref>). Furthermore, integrity analyses revealed a significant decrease in total ccfDNA and ccfnDNA integrity, using the Femto Pulse and <italic toggle="yes">Kpn I</italic> qPCR assays, respectively (Figures&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2</xref> and <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S8</xref>). The higher apoptosis&#x02010;to&#x02010;necrosis ratio in older individuals previously described (Behrens et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0011" ref-type="bibr">2011</xref>) may explain an increased contribution of apoptosis to ccfDNA release, resulting in smaller ccfnDNA fragments around 166&#x02009;bp (Ungerer et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0060" ref-type="bibr">2020</xref>). Our global ccfDNA methylation results revealed no significant change with age (Figure&#x000a0;<xref rid="acel70133-fig-0003" ref-type="fig">3</xref>), contrasting with another study that identified hypomethylation of <italic toggle="yes">Line1</italic> elements using MS&#x02010;PCR (Erichsen et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0018" ref-type="bibr">2018</xref>). These discrepancies could be due to the different CpGs analyzed and require further validation. Collectively, our findings suggest the potential of ccfnDNA level and integrity as a biomarker of aging.</p><p>Although not protected by a nucleosome structure, we were able to easily detect 100&#x02010;bp and 400&#x02010;bp ccfmtDNA fragments at up to 3.49&#x02009;&#x000d7;&#x02009;10<sup>6</sup> and 1.91&#x02009;&#x000d7;&#x02009;10<sup>6</sup> copies/mL of plasma, respectively (Figure&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2</xref>), as well as very high proportions (up to 100%) and copy numbers (up to 1.2&#x02009;&#x000d7;&#x02009;10<sup>4</sup>) of circular mtDNA in some plasma samples (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S6</xref>). In contrast to ccfnDNA, ccfmtDNA showed no significant age&#x02010;related variations (Figure&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2</xref>), which is consistent with some studies reporting no age&#x02010;related changes in ccfmtDNA levels (Jylhava et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0026" ref-type="bibr">2013</xref>; Meddeb et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0034" ref-type="bibr">2019</xref>). However, other studies described a significant increase in ccfmtDNA levels with age, either among healthy participants aged 20&#x02013;69&#x02009;years (Padilla&#x02010;Sanchez et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0042" ref-type="bibr">2020</xref>) or aged from 1 to 104&#x02009;years with a peak value at 90 (Pinti et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0046" ref-type="bibr">2014</xref>). Interestingly, we also observed a highly variable number of ccfmtDNA copies per genome equivalent among participants (RSD&#x02009;=&#x02009;240.5%), with a clear but non&#x02010;significant decrease with age for both total and circular ccfmtDNA (Figures&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2</xref> and <xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S6</xref>). Such variability has also been reported in another study (Meddeb et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0034" ref-type="bibr">2019</xref>) and might potentially be related to the forms of cell&#x02010;free mtDNA in blood, which could be free (Bisserier et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0012" ref-type="bibr">2021</xref>; Szilagyi et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0053" ref-type="bibr">2020</xref>), in an intact form in circulating mitochondria (Al Amir Dache et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0002" ref-type="bibr">2020</xref>; Szilagyi et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0053" ref-type="bibr">2020</xref>), or encapsulated in circulating vesicles (Al Amir Dache et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0002" ref-type="bibr">2020</xref>; Bisserier et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0012" ref-type="bibr">2021</xref>; Szilagyi et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0053" ref-type="bibr">2020</xref>). It could also be related to the particular status of an individual. For example, the inflammatory status was shown to correlate with ccfmtDNA level (Pinti et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0046" ref-type="bibr">2014</xref>). It could also be related to release, maintenance, and/or degradation mechanisms, which could be distinct from those of ccfnDNA. The detection of large ccfmtDNA fragments (400&#x02009;bp) and of the circular form at very high genome equivalent levels in some individuals, as well as the positive correlation between the proportions of circular ccfmtDNA and total ccfmtDNA levels, support the hypothesis of protective mechanisms (Al Amir Dache et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0002" ref-type="bibr">2020</xref>).</p><p>Little was known about ccfRNA variations in plasma samples of healthy individuals, and here we report for the first time a significant age&#x02010;related increase of both ccfmRNA and ccfrRNA levels (Figure&#x000a0;<xref rid="acel70133-fig-0004" ref-type="fig">4</xref>), similar to ccfnDNA. Quantities measured with <italic toggle="yes">GAPDH</italic> and <italic toggle="yes">18S</italic> qPCR assays showed a positive correlation with age, and higher ccfRNA levels in the oldest participants compared to the youngest. Older women also had higher plasma ccfmRNA levels compared to younger women, as was found with ccfnDNA. Given the global deterioration of transcriptomic activity (Gupta et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0021" ref-type="bibr">2021</xref>; Perez&#x02010;Gomez et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0045" ref-type="bibr">2020</xref>) and decrease in ribosome abundance with aging (Anisimova et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0004" ref-type="bibr">2018</xref>, <xref rid="acel70133-bib-0005" ref-type="bibr">2020</xref>), this increase might be potentially caused by an increase in the release mechanism. Unlike ccfnDNA, we did not observe any age&#x02010;related variation in <italic toggle="yes">18S</italic> rRNA integrity. In addition, we observed a high proportion of the large 270&#x02010;bp rRNA fragment compared to the small 115&#x02010;bp and 59&#x02010;bp fragments, and also a high inter&#x02010;individual variability of <italic toggle="yes">18S</italic> rRNA, <italic toggle="yes">GAPDH</italic>, and <italic toggle="yes">B2M</italic> mRNA copies in plasma (Figure&#x000a0;<xref rid="acel70133-fig-0004" ref-type="fig">4</xref>). We speculate that the maintenance of relatively large ccfrRNA fragments in blood might be due to a protective mechanism or structure. However, we cannot ensure that this integrity also includes ccfmRNAs, although they have been shown to be protected in EVs (Kim et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0027" ref-type="bibr">2023</xref>). Moreover, we could also speculate that the high variability in ccfrRNA and ccfmRNA levels among individuals could be caused by different release, maintenance, and/or clearance mechanisms. Despite the lack of attention given to ccfmRNA and ccfrRNA in ccfNA research, they might display a potential as plasma biomarkers of aging.</p><p>Among the candidate age&#x02010;related miRNAs analyzed by RT&#x02010;qPCR, only <italic toggle="yes">miR&#x02010;483&#x02010;5p</italic> exhibited a positive correlation with age, with significantly higher levels in the two oldest groups and in the oldest men compared to Group 1 and the youngest men, respectively (Figure&#x000a0;<xref rid="acel70133-fig-0005" ref-type="fig">5</xref>). This result was also observed in miRNA&#x02010;sequencing analysis of 24 additional plasma samples (Figure&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S13</xref> and Table&#x000a0;<xref rid="acel70133-supitem-0001" ref-type="supplementary-material">S2</xref>). Our results are consistent with a previous study (Rusanova et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0049" ref-type="bibr">2018</xref>), where higher levels of <italic toggle="yes">miR&#x02010;483</italic> were found in aged individuals (mean age&#x02009;=&#x02009;76.6 y.o) compared to young subjects (mean age&#x02009;=&#x02009;20.5 y.o). <italic toggle="yes">miR&#x02010;483&#x02010;5p</italic> also correlated with the pro&#x02010;inflammatory cytokine IL&#x02010;8 in the same study, while it is also related to the melatonin synthesis pathway (Clokie et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0015" ref-type="bibr">2012</xref>), and could therefore be implicated in the melatonin decay observed in aging (Martin Gimenez et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0031" ref-type="bibr">2022</xref>; Rusanova et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0049" ref-type="bibr">2018</xref>). Therefore, <italic toggle="yes">miR&#x02010;483&#x02010;5p</italic> could both be a potential biomarker of inflammation and of healthy aging, as melatonin was described as a hormone with anti&#x02010;aging properties (Martin Gimenez et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0031" ref-type="bibr">2022</xref>). In contrast to previous studies (Accardi et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0001" ref-type="bibr">2022</xref>; Ameling et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0003" ref-type="bibr">2015</xref>; Olivieri et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0040" ref-type="bibr">2014</xref>, <xref rid="acel70133-bib-0041" ref-type="bibr">2012</xref>), surprisingly, we did not observe significant changes in <italic toggle="yes">miR&#x02010;21&#x02010;5p</italic> and <italic toggle="yes">miR&#x02010;126&#x02010;3p</italic> levels during aging in both RT&#x02010;qPCR and miRNA&#x02010;sequencing experiments. However, the design of these studies included oldest participants, that is, octogenarians and nonagenarians, which could explain these discrepancies. Our miRNA&#x02010;sequencing experiments also identified several miRNAs associated with aging, including <italic toggle="yes">miR&#x02010;23b&#x02010;5p</italic>, <italic toggle="yes">miR&#x02010;30c&#x02010;5p</italic>, and <italic toggle="yes">miR&#x02010;30b&#x02010;5p</italic>, which were previously reported as age&#x02010;associated ccfmiRNAs (Ameling et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0003" ref-type="bibr">2015</xref>). These associations with aging will require further validation as most of them lost significance after the FDR correction.</p><p>While our results provide novel insights into age&#x02010;related changes in both ccfDNA and ccfRNA levels, their high inter&#x02010;individual variability observed in our cohort of healthy individuals&#x02014;also reported for ccfDNA in previous studies (Barbany et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0010" ref-type="bibr">2019</xref>; Meddeb et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0034" ref-type="bibr">2019</xref>)&#x02014;may limit their applicability as biomarkers of aging and/or healthy aging. However, this limitation could be mitigated by different strategies, including the use of (i) optimal (pre&#x02010;)analytical conditions, (ii) combined biomarkers, and (iii) longitudinal samples from the same individuals. Thus, some studies using lower centrifugation speeds for plasma isolation (700&#x02009;g and 1,000&#x02009;g) and quantifying directly total ccfDNA in plasma in some analyses showed lower inter&#x02010;individual variability while maintaining significant age&#x02010;related differences (Jylhava et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0024" ref-type="bibr">2012</xref>, <xref rid="acel70133-bib-0026" ref-type="bibr">2013</xref>). Moreover, a composite biomarker could be developed by combining absolute ccfDNA and ccfRNA concentrations with other parameters showing less inter&#x02010;individual variations but remaining significantly associated with aging, such as ccfDNA integrity indexes (Figure&#x000a0;<xref rid="acel70133-fig-0002" ref-type="fig">2D</xref>). Additionally, absolute ccfDNA and ccfRNA concentrations could be used in longitudinal plasma samples from the same individuals to detect changes over time and aging that could be indicative of health conditions (Tosevska et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0058" ref-type="bibr">2016</xref>). Further studies are needed to evaluate the potential of absolute ccfDNA and ccfRNA concentrations as biomarkers of aging and/or healthy aging.</p><p>Finally, we would like to highlight some limitations of our study. Although larger than most similar studies, the cohort (<italic toggle="yes">n</italic>&#x02009;=&#x02009;139) and group sizes remain limited, especially when considering sex and age together. The absence of individuals over 66&#x02009;years of age may have prevented the identification of age&#x02010;related changes sometimes observed in other studies (Accardi et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0001" ref-type="bibr">2022</xref>; Ameling et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0003" ref-type="bibr">2015</xref>; Olivieri et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0040" ref-type="bibr">2014</xref>, <xref rid="acel70133-bib-0041" ref-type="bibr">2012</xref>). Furthermore, as our study was mainly based on PCR analysis targeting specific sequences, we did not fully exploit the information contained in ccfNAs, such as the nucleosomal footprint present in ccfDNA. A deeper investigation of the genome, epigenome, and transcriptome by sequencing would provide a more comprehensive understanding of ccfNA variations during aging and would also enable multi&#x02010;omic analyses. Another limitation of our study concerns the analysis of ccfNAs without considering their specific origin, particularly those enclosed in actively secreted EVs. The analysis of ccfNAs contained in EVs would have been important, as they play a role in intercellular communication and can carry information about the healthy or pathological state of the donor cells, tissues, and/or organs (De Toro et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0017" ref-type="bibr">2015</xref>; Mathieu et&#x000a0;al.&#x000a0;<xref rid="acel70133-bib-0032" ref-type="bibr">2019</xref>).</p><p>In conclusion, our optimized multiparametric analysis workflow allowed highlighting numerous ccfNA variations occurring during aging and identifying potential biomarkers of aging. It enables a better understanding of ccfNA biology in healthy individuals during aging, which will also improve their use in pathological contexts.</p></sec><sec id="acel70133-sec-0030"><title>Author Contributions</title><p>N.P.T., L.M.H., A.D., C.D., I.H., and C.H. performed the experiments. N.P.T., A.D., M.S., and A.H.&#x02010;K. analyzed the data, made the figures and tables. A.H.&#x02010;K. conceived and supervised the project. N.P.T. and A.H.&#x02010;K. drafted the first version of the manuscript. All authors read, edited, and approved the final version of the submitted manuscript.</p></sec><sec sec-type="COI-statement" id="acel70133-sec-0031"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="acel70133-supitem-0001" position="float" content-type="local-data"><caption><p>
+Data S1.
+</p></caption><media xlink:href="ACEL-24-e70133-s001.pdf"/></supplementary-material></sec></body><back><ack id="acel70133-sec-0029"><title>Acknowledgments</title><p>We acknowledge the financial support from the Agenomics project (Les Mutuelles AXA, programme de m&#x000e9;c&#x000e9;nat sant&#x000e9; 2022&#x02014;Axe grand &#x000e2;ge) and the GENMED Laboratory of Excellence on Medical Genomics [ANR&#x02010;10&#x02010;LABX&#x02010;0013] for the project and/or publication fees. N.P.T. and I.H. are financially supported by the Agenomics project.</p></ack><sec sec-type="data-availability" id="acel70133-sec-0033"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="acel70133-bibl-0001"><title>References</title><ref id="acel70133-bib-0001"><mixed-citation publication-type="journal" id="acel70133-cit-0001">
+<string-name>
+<surname>Accardi</surname>, <given-names>G.</given-names>
+</string-name>, <string-name>
+<given-names>F.</given-names>
+<surname>Bono</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Cammarata</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>miR&#x02010;126&#x02010;3p and miR&#x02010;21&#x02010;5p as Hallmarks of Bio&#x02010;Positive Ageing; Correlation Analysis and Machine Learning Prediction in Young to Ultra&#x02010;Centenarian Sicilian Population</article-title>.&#x0201d; <source>Cells</source>
+<volume>11</volume>, no. <issue>9</issue>: <elocation-id>1505</elocation-id>. <pub-id pub-id-type="doi">10.3390/cells11091505</pub-id>.<pub-id pub-id-type="pmid">35563810</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0002"><mixed-citation publication-type="journal" id="acel70133-cit-0002">
+<string-name>
+<surname>Al Amir Dache</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Otandault</surname>
+</string-name>, <string-name>
+<given-names>R.</given-names>
+<surname>Tanos</surname>
+</string-name>, et&#x000a0;al. <year>2020</year>. &#x0201c;<article-title>Blood Contains Circulating Cell&#x02010;Free Respiratory Competent Mitochondria</article-title>.&#x0201d; <source>FASEB Journal</source>
+<volume>34</volume>, no. <issue>3</issue>: <fpage>3616</fpage>&#x02013;<lpage>3630</lpage>. <pub-id pub-id-type="doi">10.1096/fj.201901917RR</pub-id>.<pub-id pub-id-type="pmid">31957088</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0003"><mixed-citation publication-type="journal" id="acel70133-cit-0003">
+<string-name>
+<surname>Ameling</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Kacprowski</surname>
+</string-name>, <string-name>
+<given-names>R. K.</given-names>
+<surname>Chilukoti</surname>
+</string-name>, et&#x000a0;al. <year>2015</year>. &#x0201c;<article-title>Associations of Circulating Plasma microRNAs With Age, Body Mass Index and Sex in a Population&#x02010;Based Study</article-title>.&#x0201d; <source>BMC Medical Genomics</source>
+<volume>8</volume>: <fpage>61</fpage>. <pub-id pub-id-type="doi">10.1186/s12920-015-0136-7</pub-id>.<pub-id pub-id-type="pmid">26462558</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0004"><mixed-citation publication-type="journal" id="acel70133-cit-0004">
+<string-name>
+<surname>Anisimova</surname>, <given-names>A. S.</given-names>
+</string-name>, <string-name>
+<given-names>A. I.</given-names>
+<surname>Alexandrov</surname>
+</string-name>, <string-name>
+<given-names>N. E.</given-names>
+<surname>Makarova</surname>
+</string-name>, <string-name>
+<given-names>V. N.</given-names>
+<surname>Gladyshev</surname>
+</string-name>, and <string-name>
+<given-names>S. E.</given-names>
+<surname>Dmitriev</surname>
+</string-name>. <year>2018</year>. &#x0201c;<article-title>Protein Synthesis and Quality Control in Aging</article-title>.&#x0201d; <source>Aging (Albany NY)</source>
+<volume>10</volume>, no. <issue>12</issue>: <fpage>4269</fpage>&#x02013;<lpage>4288</lpage>. <pub-id pub-id-type="doi">10.18632/aging.101721</pub-id>.<pub-id pub-id-type="pmid">30562164</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0005"><mixed-citation publication-type="journal" id="acel70133-cit-0005">
+<string-name>
+<surname>Anisimova</surname>, <given-names>A. S.</given-names>
+</string-name>, <string-name>
+<given-names>M. B.</given-names>
+<surname>Meerson</surname>
+</string-name>, <string-name>
+<given-names>M. V.</given-names>
+<surname>Gerashchenko</surname>
+</string-name>, <string-name>
+<given-names>I. V.</given-names>
+<surname>Kulakovskiy</surname>
+</string-name>, <string-name>
+<given-names>S. E.</given-names>
+<surname>Dmitriev</surname>
+</string-name>, and <string-name>
+<given-names>V. N.</given-names>
+<surname>Gladyshev</surname>
+</string-name>. <year>2020</year>. &#x0201c;<article-title>Multifaceted Deregulation of Gene Expression and Protein Synthesis With Age</article-title>.&#x0201d; <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>117</volume>, no. <issue>27</issue>: <fpage>15581</fpage>&#x02013;<lpage>15590</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.2001788117</pub-id>.<pub-id pub-id-type="pmid">32576685</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0006"><mixed-citation publication-type="journal" id="acel70133-cit-0006">
+<string-name>
+<surname>Appierto</surname>, <given-names>V.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Callari</surname>
+</string-name>, <string-name>
+<given-names>E.</given-names>
+<surname>Cavadini</surname>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Morelli</surname>
+</string-name>, <string-name>
+<given-names>M. G.</given-names>
+<surname>Daidone</surname>
+</string-name>, and <string-name>
+<given-names>P.</given-names>
+<surname>Tiberio</surname>
+</string-name>. <year>2014</year>. &#x0201c;<article-title>A Lipemia&#x02010;Independent Nanodrop&#x02010;Based Score to Identify Hemolysis in Plasma and Serum Samples</article-title>.&#x0201d; <source>Bioanalysis</source>
+<volume>6</volume>, no. <issue>9</issue>: <fpage>1215</fpage>&#x02013;<lpage>1226</lpage>. <pub-id pub-id-type="doi">10.4155/bio.13.344</pub-id>.<pub-id pub-id-type="pmid">24946922</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0007"><mixed-citation publication-type="journal" id="acel70133-cit-0007">
+<string-name>
+<surname>Armand&#x02010;Labit</surname>, <given-names>V.</given-names>
+</string-name>, and <string-name>
+<given-names>A.</given-names>
+<surname>Pradines</surname>
+</string-name>. <year>2017</year>. &#x0201c;<article-title>Circulating Cell&#x02010;Free microRNAs as Clinical Cancer Biomarkers</article-title>.&#x0201d; <source>Biomolecular Concepts</source>
+<volume>8</volume>, no. <issue>2</issue>: <fpage>61</fpage>&#x02013;<lpage>81</lpage>. <pub-id pub-id-type="doi">10.1515/bmc-2017-0002</pub-id>.<pub-id pub-id-type="pmid">28448269</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0008"><mixed-citation publication-type="journal" id="acel70133-cit-0008">
+<string-name>
+<surname>Aucamp</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>A. J.</given-names>
+<surname>Bronkhorst</surname>
+</string-name>, <string-name>
+<given-names>C. P. S.</given-names>
+<surname>Badenhorst</surname>
+</string-name>, and <string-name>
+<given-names>P. J.</given-names>
+<surname>Pretorius</surname>
+</string-name>. <year>2018</year>. &#x0201c;<article-title>The Diverse Origins of Circulating Cell&#x02010;Free DNA in the Human Body: A Critical Re&#x02010;Evaluation of the Literature</article-title>.&#x0201d; <source>Biological Reviews of the Cambridge Philosophical Society</source>
+<volume>93</volume>, no. <issue>3</issue>: <fpage>1649</fpage>&#x02013;<lpage>1683</lpage>. <pub-id pub-id-type="doi">10.1111/brv.12413</pub-id>.<pub-id pub-id-type="pmid">29654714</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0009"><mixed-citation publication-type="journal" id="acel70133-cit-0009">
+<string-name>
+<surname>Balzano</surname>, <given-names>F.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Deiana</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Dei Giudici</surname>
+</string-name>, et&#x000a0;al. <year>2017</year>. &#x0201c;<article-title>MicroRNA Expression Analysis of Centenarians and Rheumatoid Arthritis Patients Reveals a Common Expression Pattern</article-title>.&#x0201d; <source>International Journal of Medical Sciences</source>
+<volume>14</volume>, no. <issue>7</issue>: <fpage>622</fpage>&#x02013;<lpage>628</lpage>. <pub-id pub-id-type="doi">10.7150/ijms.18972</pub-id>.<pub-id pub-id-type="pmid">28824293</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0010"><mixed-citation publication-type="journal" id="acel70133-cit-0010">
+<string-name>
+<surname>Barbany</surname>, <given-names>G.</given-names>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Arthur</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Lieden</surname>
+</string-name>, et&#x000a0;al. <year>2019</year>. &#x0201c;<article-title>Cell&#x02010;Free Tumour DNA Testing for Early Detection of Cancer&#x02014;A Potential Future Tool</article-title>.&#x0201d; <source>Journal of Internal Medicine</source>
+<volume>286</volume>, no. <issue>2</issue>: <fpage>118</fpage>&#x02013;<lpage>136</lpage>. <pub-id pub-id-type="doi">10.1111/joim.12897</pub-id>.<pub-id pub-id-type="pmid">30861222</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0011"><mixed-citation publication-type="journal" id="acel70133-cit-0011">
+<string-name>
+<surname>Behrens</surname>, <given-names>M. I.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Silva</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Schmied</surname>
+</string-name>, et&#x000a0;al. <year>2011</year>. &#x0201c;<article-title>Age&#x02010;Dependent Increases in Apoptosis/Necrosis Ratios in Human Lymphocytes Exposed to Oxidative Stress</article-title>.&#x0201d; <source>Journals of Gerontology. Series A, Biological Sciences and Medical Sciences</source>
+<volume>66</volume>, no. <issue>7</issue>: <fpage>732</fpage>&#x02013;<lpage>740</lpage>. <pub-id pub-id-type="doi">10.1093/gerona/glr039</pub-id>.<pub-id pub-id-type="pmid">21498432</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0012"><mixed-citation publication-type="journal" id="acel70133-cit-0012">
+<string-name>
+<surname>Bisserier</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Shanmughapriya</surname>
+</string-name>, <string-name>
+<given-names>A. K.</given-names>
+<surname>Rai</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Cell&#x02010;Free Mitochondrial DNA as a Potential Biomarker for Astronauts' Health</article-title>.&#x0201d; <source>Journal of the American Heart Association</source>
+<volume>10</volume>, no. <issue>21</issue>: <elocation-id>e022055</elocation-id>. <pub-id pub-id-type="doi">10.1161/JAHA.121.022055</pub-id>.<pub-id pub-id-type="pmid">34666498</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0013"><mixed-citation publication-type="journal" id="acel70133-cit-0013">
+<string-name>
+<surname>Bruno</surname>, <given-names>D. C. F.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Donatti</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Martin</surname>
+</string-name>, et&#x000a0;al. <year>2020</year>. &#x0201c;<article-title>Circulating Nucleic Acids in the Plasma and Serum as Potential Biomarkers in Neurological Disorders</article-title>.&#x0201d; <source>Brazilian Journal of Medical and Biological Research</source>
+<volume>53</volume>, no. <issue>10</issue>: <elocation-id>e9881</elocation-id>. <pub-id pub-id-type="doi">10.1590/1414-431x20209881</pub-id>.<pub-id pub-id-type="pmid">32813850</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0014"><mixed-citation publication-type="journal" id="acel70133-cit-0014">
+<string-name>
+<surname>Chen</surname>, <given-names>X.</given-names>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name>
+<given-names>Z.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Kong</surname>
+</string-name>, and <string-name>
+<given-names>X.</given-names>
+<surname>Feng</surname>
+</string-name>. <year>2020</year>. &#x0201c;<article-title>MicroRNA&#x02010;320d Regulates Tumor Growth and Invasion by Promoting FoxM1 and Predicts Poor Outcome in Gastric Cardiac Adenocarcinoma</article-title>.&#x0201d; <source>Cell &#x00026; Bioscience</source>
+<volume>10</volume>: <fpage>80</fpage>. <pub-id pub-id-type="doi">10.1186/s13578-020-00439-7</pub-id>.<pub-id pub-id-type="pmid">32551039</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0015"><mixed-citation publication-type="journal" id="acel70133-cit-0015">
+<string-name>
+<surname>Clokie</surname>, <given-names>S. J.</given-names>
+</string-name>, <string-name>
+<given-names>P.</given-names>
+<surname>Lau</surname>
+</string-name>, <string-name>
+<given-names>H. H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name>
+<given-names>S. L.</given-names>
+<surname>Coon</surname>
+</string-name>, and <string-name>
+<given-names>D. C.</given-names>
+<surname>Klein</surname>
+</string-name>. <year>2012</year>. &#x0201c;<article-title>MicroRNAs in the Pineal Gland: miR&#x02010;483 Regulates Melatonin Synthesis by Targeting Arylalkylamine N&#x02010;Acetyltransferase</article-title>.&#x0201d; <source>Journal of Biological Chemistry</source>
+<volume>287</volume>, no. <issue>30</issue>: <fpage>25312</fpage>&#x02013;<lpage>25324</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M112.356733</pub-id>.<pub-id pub-id-type="pmid">22908386</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0017"><mixed-citation publication-type="journal" id="acel70133-cit-0017">
+<string-name>
+<surname>De Toro</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Herschlik</surname>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Waldner</surname>
+</string-name>, and <string-name>
+<given-names>C.</given-names>
+<surname>Mongini</surname>
+</string-name>. <year>2015</year>. &#x0201c;<article-title>Emerging Roles of Exosomes in Normal and Pathological Conditions: New Insights for Diagnosis and Therapeutic Applications</article-title>.&#x0201d; <source>Frontiers in Immunology</source>
+<volume>6</volume>: <elocation-id>203</elocation-id>. <pub-id pub-id-type="doi">10.3389/fimmu.2015.00203</pub-id>.<pub-id pub-id-type="pmid">25999947</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0018"><mixed-citation publication-type="journal" id="acel70133-cit-0018">
+<string-name>
+<surname>Erichsen</surname>, <given-names>L.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Beermann</surname>
+</string-name>, <string-name>
+<given-names>M. J.</given-names>
+<surname>Arauzo&#x02010;Bravo</surname>
+</string-name>, et&#x000a0;al. <year>2018</year>. &#x0201c;<article-title>Genome&#x02010;Wide Hypomethylation of LINE&#x02010;1 and Alu Retroelements in Cell&#x02010;Free DNA of Blood Is an Epigenetic Biomarker of Human Aging</article-title>.&#x0201d; <source>Saudi Journal of Biological Sciences</source>
+<volume>25</volume>, no. <issue>6</issue>: <fpage>1220</fpage>&#x02013;<lpage>1226</lpage>. <pub-id pub-id-type="doi">10.1016/j.sjbs.2018.02.005</pub-id>.<pub-id pub-id-type="pmid">30174526</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0019"><mixed-citation publication-type="journal" id="acel70133-cit-0019">
+<string-name>
+<surname>Faraldi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Gomarasca</surname>
+</string-name>, <string-name>
+<given-names>V.</given-names>
+<surname>Sansoni</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Perego</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Banfi</surname>
+</string-name>, and <string-name>
+<given-names>G.</given-names>
+<surname>Lombardi</surname>
+</string-name>. <year>2019</year>. &#x0201c;<article-title>Normalization Strategies Differently Affect Circulating miRNA Profile Associated With the Training Status</article-title>.&#x0201d; <source>Scientific Reports</source>
+<volume>9</volume>, no. <issue>1</issue>: <fpage>1584</fpage>. <pub-id pub-id-type="doi">10.1038/s41598-019-38505-x</pub-id>.<pub-id pub-id-type="pmid">30733582</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0020"><mixed-citation publication-type="journal" id="acel70133-cit-0020">
+<string-name>
+<surname>Grabuschnig</surname>, <given-names>S.</given-names>
+</string-name>, <string-name>
+<given-names>A. J.</given-names>
+<surname>Bronkhorst</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Holdenrieder</surname>
+</string-name>, et&#x000a0;al. <year>2020</year>. &#x0201c;<article-title>Putative Origins of Cell&#x02010;Free DNA in Humans: A Review of Active and Passive Nucleic Acid Release Mechanisms</article-title>.&#x0201d; <source>International Journal of Molecular Sciences</source>
+<volume>21</volume>, no. <issue>21</issue>: <elocation-id>8062</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijms21218062</pub-id>.<pub-id pub-id-type="pmid">33137955</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0021"><mixed-citation publication-type="journal" id="acel70133-cit-0021">
+<string-name>
+<surname>Gupta</surname>, <given-names>K.</given-names>
+</string-name>, <string-name>
+<given-names>P.</given-names>
+<surname>Yadav</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Maryam</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Ahuja</surname>
+</string-name>, and <string-name>
+<given-names>D.</given-names>
+<surname>Sengupta</surname>
+</string-name>. <year>2021</year>. &#x0201c;<article-title>Quantification of Age&#x02010;Related Decline in Transcriptional Homeostasis</article-title>.&#x0201d; <source>Journal of Molecular Biology</source>
+<volume>433</volume>, no. <issue>19</issue>: <elocation-id>167179</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jmb.2021.167179</pub-id>.<pub-id pub-id-type="pmid">34339725</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0022"><mixed-citation publication-type="journal" id="acel70133-cit-0022">
+<string-name>
+<surname>How&#x02010;Kit</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Daunay</surname>
+</string-name>, <string-name>
+<given-names>N.</given-names>
+<surname>Mazaleyrat</surname>
+</string-name>, et&#x000a0;al. <year>2015</year>. &#x0201c;<article-title>Accurate CpG and Non&#x02010;CpG Cytosine Methylation Analysis by High&#x02010;Throughput Locus&#x02010;Specific Pyrosequencing in Plants</article-title>.&#x0201d; <source>Plant Molecular Biology</source>
+<volume>88</volume>, no. <issue>4&#x02013;5</issue>: <fpage>471</fpage>&#x02013;<lpage>485</lpage>. <pub-id pub-id-type="doi">10.1007/s11103-015-0336-8</pub-id>.<pub-id pub-id-type="pmid">26072424</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0023"><mixed-citation publication-type="journal" id="acel70133-cit-0023">
+<string-name>
+<surname>Hu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Peng</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Du</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>MicroRNA&#x02010;122&#x02010;5p Inhibition Improves Inflammation and Oxidative Stress Damage in Dietary&#x02010;Induced Non&#x02010;Alcoholic Fatty Liver Disease Through Targeting FOXO3</article-title>.&#x0201d; <source>Frontiers in Physiology</source>
+<volume>13</volume>: <elocation-id>803445</elocation-id>. <pub-id pub-id-type="doi">10.3389/fphys.2022.803445</pub-id>.<pub-id pub-id-type="pmid">35222075</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0024"><mixed-citation publication-type="journal" id="acel70133-cit-0024">
+<string-name>
+<surname>Jylhava</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Jylha</surname>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Lehtimaki</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Hervonen</surname>
+</string-name>, and <string-name>
+<given-names>M.</given-names>
+<surname>Hurme</surname>
+</string-name>. <year>2012</year>. &#x0201c;<article-title>Circulating Cell&#x02010;Free DNA Is Associated With Mortality and Inflammatory Markers in Nonagenarians: The Vitality 90+ Study</article-title>.&#x0201d; <source>Experimental Gerontology</source>
+<volume>47</volume>, no. <issue>5</issue>: <fpage>372</fpage>&#x02013;<lpage>378</lpage>. <pub-id pub-id-type="doi">10.1016/j.exger.2012.02.011</pub-id>.<pub-id pub-id-type="pmid">22406558</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0025"><mixed-citation publication-type="journal" id="acel70133-cit-0025">
+<string-name>
+<surname>Jylhava</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Kotipelto</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Raitala</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Jylha</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Hervonen</surname>
+</string-name>, and <string-name>
+<given-names>M.</given-names>
+<surname>Hurme</surname>
+</string-name>. <year>2011</year>. &#x0201c;<article-title>Aging Is Associated With Quantitative and Qualitative Changes in Circulating Cell&#x02010;Free DNA: The Vitality 90+ Study</article-title>.&#x0201d; <source>Mechanisms of Ageing and Development</source>
+<volume>132</volume>, no. <issue>1&#x02013;2</issue>: <fpage>20</fpage>&#x02013;<lpage>26</lpage>. <pub-id pub-id-type="doi">10.1016/j.mad.2010.11.001</pub-id>.<pub-id pub-id-type="pmid">21078336</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0026"><mixed-citation publication-type="journal" id="acel70133-cit-0026">
+<string-name>
+<surname>Jylhava</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Nevalainen</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Marttila</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Jylha</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Hervonen</surname>
+</string-name>, and <string-name>
+<given-names>M.</given-names>
+<surname>Hurme</surname>
+</string-name>. <year>2013</year>. &#x0201c;<article-title>Characterization of the Role of Distinct Plasma Cell&#x02010;Free DNA Species in Age&#x02010;Associated Inflammation and Frailty</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>12</volume>, no. <issue>3</issue>: <fpage>388</fpage>&#x02013;<lpage>397</lpage>. <pub-id pub-id-type="doi">10.1111/acel.12058</pub-id>.<pub-id pub-id-type="pmid">23438186</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0027"><mixed-citation publication-type="journal" id="acel70133-cit-0027">
+<string-name>
+<surname>Kim</surname>, <given-names>H. J.</given-names>
+</string-name>, <string-name>
+<given-names>M. J.</given-names>
+<surname>Rames</surname>
+</string-name>, <string-name>
+<given-names>F.</given-names>
+<surname>Goncalves</surname>
+</string-name>, et&#x000a0;al. <year>2023</year>. &#x0201c;<article-title>Selective Enrichment of Plasma Cell&#x02010;Free Messenger RNA in Cancer&#x02010;Associated Extracellular Vesicles</article-title>.&#x0201d; <source>Communications Biology</source>
+<volume>6</volume>, no. <issue>1</issue>: <fpage>885</fpage>. <pub-id pub-id-type="doi">10.1038/s42003-023-05232-z</pub-id>.<pub-id pub-id-type="pmid">37644220</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0028"><mixed-citation publication-type="journal" id="acel70133-cit-0028">
+<string-name>
+<surname>Korma</surname>, <given-names>W.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Mihret</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Tarekegn</surname>
+</string-name>, et&#x000a0;al. <year>2020</year>. &#x0201c;<article-title>Identification of Circulating miR&#x02010;22&#x02010;3p and miR&#x02010;93&#x02010;5p as Stable Endogenous Control in Tuberculosis Study</article-title>.&#x0201d; <source>Diagnostics (Basel)</source>
+<volume>10</volume>, no. <issue>11</issue>: <elocation-id>868</elocation-id>. <pub-id pub-id-type="doi">10.3390/diagnostics10110868</pub-id>.<pub-id pub-id-type="pmid">33114169</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0029"><mixed-citation publication-type="journal" id="acel70133-cit-0029">
+<string-name>
+<surname>Li</surname>, <given-names>S. J.</given-names>
+</string-name>, <string-name>
+<given-names>X.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name>
+<given-names>Z. H.</given-names>
+<surname>Wang</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Cell&#x02010;Free DNA Methylation Patterns in Aging and Their Association With Inflamm&#x02010;Aging</article-title>.&#x0201d; <source>Epigenomics</source>
+<volume>16</volume>, no. <issue>10</issue>: <fpage>715</fpage>&#x02013;<lpage>731</lpage>. <pub-id pub-id-type="doi">10.1080/17501911.2024.2340958</pub-id>.<pub-id pub-id-type="pmid">38869474</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0030"><mixed-citation publication-type="journal" id="acel70133-cit-0030">
+<string-name>
+<surname>Mandel</surname>, <given-names>P.</given-names>
+</string-name>, and <string-name>
+<given-names>P.</given-names>
+<surname>Metais</surname>
+</string-name>. <year>1948</year>. &#x0201c;<article-title>Nuclear Acids in Human Blood Plasma</article-title>.&#x0201d; <source>Comptes Rendus Des Seances de la Societe de Biologie et de Ses Filiales</source>
+<volume>142</volume>, no. <issue>3&#x02013;4</issue>: <fpage>241</fpage>&#x02013;<lpage>243</lpage>.<pub-id pub-id-type="pmid">18875018</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0031"><mixed-citation publication-type="journal" id="acel70133-cit-0031">
+<string-name>
+<surname>Martin Gimenez</surname>, <given-names>V. M.</given-names>
+</string-name>, <string-name>
+<given-names>N.</given-names>
+<surname>de Las Heras</surname>
+</string-name>, <string-name>
+<given-names>V.</given-names>
+<surname>Lahera</surname>
+</string-name>, <string-name>
+<given-names>J. A. F.</given-names>
+<surname>Tresguerres</surname>
+</string-name>, <string-name>
+<given-names>R. J.</given-names>
+<surname>Reiter</surname>
+</string-name>, and <string-name>
+<given-names>W.</given-names>
+<surname>Manucha</surname>
+</string-name>. <year>2022</year>. &#x0201c;<article-title>Melatonin as an Anti&#x02010;Aging Therapy for Age&#x02010;Related Cardiovascular and Neurodegenerative Diseases</article-title>.&#x0201d; <source>Frontiers in Aging Neuroscience</source>
+<volume>14</volume>: <elocation-id>888292</elocation-id>. <pub-id pub-id-type="doi">10.3389/fnagi.2022.888292</pub-id>.<pub-id pub-id-type="pmid">35721030</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0032"><mixed-citation publication-type="journal" id="acel70133-cit-0032">
+<string-name>
+<surname>Mathieu</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Martin&#x02010;Jaular</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Lavieu</surname>
+</string-name>, and <string-name>
+<given-names>C.</given-names>
+<surname>Thery</surname>
+</string-name>. <year>2019</year>. &#x0201c;<article-title>Specificities of Secretion and Uptake of Exosomes and Other Extracellular Vesicles for Cell&#x02010;To&#x02010;Cell Communication</article-title>.&#x0201d; <source>Nature Cell Biology</source>
+<volume>21</volume>, no. <issue>1</issue>: <fpage>9</fpage>&#x02013;<lpage>17</lpage>. <pub-id pub-id-type="doi">10.1038/s41556-018-0250-9</pub-id>.<pub-id pub-id-type="pmid">30602770</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0033"><mixed-citation publication-type="journal" id="acel70133-cit-0033">
+<string-name>
+<surname>Mauger</surname>, <given-names>F.</given-names>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Dulary</surname>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Daviaud</surname>
+</string-name>, <string-name>
+<given-names>J. F.</given-names>
+<surname>Deleuze</surname>
+</string-name>, and <string-name>
+<given-names>J.</given-names>
+<surname>Tost</surname>
+</string-name>. <year>2015</year>. &#x0201c;<article-title>Comprehensive Evaluation of Methods to Isolate, Quantify, and Characterize Circulating Cell&#x02010;Free DNA From Small Volumes of Plasma</article-title>.&#x0201d; <source>Analytical and Bioanalytical Chemistry</source>
+<volume>407</volume>, no. <issue>22</issue>: <fpage>6873</fpage>&#x02013;<lpage>6878</lpage>. <pub-id pub-id-type="doi">10.1007/s00216-015-8846-4</pub-id>.<pub-id pub-id-type="pmid">26123439</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0034"><mixed-citation publication-type="journal" id="acel70133-cit-0034">
+<string-name>
+<surname>Meddeb</surname>, <given-names>R.</given-names>
+</string-name>, <string-name>
+<given-names>Z. A. A.</given-names>
+<surname>Dache</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Thezenas</surname>
+</string-name>, et&#x000a0;al. <year>2019</year>. &#x0201c;<article-title>Quantifying Circulating Cell&#x02010;Free DNA in Humans</article-title>.&#x0201d; <source>Scientific Reports</source>
+<volume>9</volume>, no. <issue>1</issue>: <elocation-id>5220</elocation-id>. <pub-id pub-id-type="doi">10.1038/s41598-019-41593-4</pub-id>.<pub-id pub-id-type="pmid">30914716</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0035"><mixed-citation publication-type="journal" id="acel70133-cit-0035">
+<string-name>
+<surname>Mlakar</surname>, <given-names>V.</given-names>
+</string-name>, <string-name>
+<given-names>P. H.</given-names>
+<surname>Curtis</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Armengol</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>The Analysis of GSTA1 Promoter Genetic and Functional Diversity of Human Populations</article-title>.&#x0201d; <source>Scientific Reports</source>
+<volume>11</volume>, no. <issue>1</issue>: <fpage>5038</fpage>. <pub-id pub-id-type="doi">10.1038/s41598-021-83996-2</pub-id>.<pub-id pub-id-type="pmid">33658540</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0036"><mixed-citation publication-type="journal" id="acel70133-cit-0036">
+<string-name>
+<surname>Morsiani</surname>, <given-names>C.</given-names>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Terlecki&#x02010;Zaniewicz</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Skalicky</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Circulating miR&#x02010;19a&#x02010;3p and miR&#x02010;19b&#x02010;3p Characterize the Human Aging Process and Their isomiRs Associate With Healthy Status at Extreme Ages</article-title>.&#x0201d; <source>Aging Cell</source>
+<volume>20</volume>, no. <issue>7</issue>: <elocation-id>e13409</elocation-id>. <pub-id pub-id-type="doi">10.1111/acel.13409</pub-id>.<pub-id pub-id-type="pmid">34160893</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0037"><mixed-citation publication-type="journal" id="acel70133-cit-0037">
+<string-name>
+<surname>Moss</surname>, <given-names>J.</given-names>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Magenheim</surname>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Neiman</surname>
+</string-name>, et&#x000a0;al. <year>2018</year>. &#x0201c;<article-title>Comprehensive Human Cell&#x02010;Type Methylation Atlas Reveals Origins of Circulating Cell&#x02010;Free DNA in Health and Disease</article-title>.&#x0201d; <source>Nature Communications</source>
+<volume>9</volume>, no. <issue>1</issue>: <fpage>5068</fpage>. <pub-id pub-id-type="doi">10.1038/s41467-018-07466-6</pub-id>.</mixed-citation></ref><ref id="acel70133-bib-0038"><mixed-citation publication-type="journal" id="acel70133-cit-0038">
+<string-name>
+<surname>Ng</surname>, <given-names>K. T.</given-names>
+</string-name>, <string-name>
+<given-names>O. W.</given-names>
+<surname>Yeung</surname>
+</string-name>, <string-name>
+<given-names>Y. F.</given-names>
+<surname>Lam</surname>
+</string-name>, et&#x000a0;al. <year>2021</year>. &#x0201c;<article-title>Glutathione S&#x02010;Transferase A2 Promotes Hepatocellular Carcinoma Recurrence After Liver Transplantation Through Modulating Reactive Oxygen Species Metabolism</article-title>.&#x0201d; <source>Cell Death Discovery</source>
+<volume>7</volume>, no. <issue>1</issue>: <elocation-id>188</elocation-id>. <pub-id pub-id-type="doi">10.1038/s41420-021-00569-y</pub-id>.<pub-id pub-id-type="pmid">34290233</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0039"><mixed-citation publication-type="journal" id="acel70133-cit-0039">
+<string-name>
+<surname>Nidadavolu</surname>, <given-names>L. S.</given-names>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Feger</surname>
+</string-name>, <string-name>
+<given-names>Y.</given-names>
+<surname>Wu</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>Circulating Cell&#x02010;Free Genomic DNA Is Associated With an Increased Risk of Dementia and With Change in Cognitive and Physical Function</article-title>.&#x0201d; <source>Journal of Alzheimer's Disease</source>
+<volume>89</volume>, no. <issue>4</issue>: <fpage>1233</fpage>&#x02013;<lpage>1240</lpage>. <pub-id pub-id-type="doi">10.3233/JAD-220301</pub-id>.</mixed-citation></ref><ref id="acel70133-bib-0040"><mixed-citation publication-type="journal" id="acel70133-cit-0040">
+<string-name>
+<surname>Olivieri</surname>, <given-names>F.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Bonafe</surname>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Spazzafumo</surname>
+</string-name>, et&#x000a0;al. <year>2014</year>. &#x0201c;<article-title>Age&#x02010; and Glycemia&#x02010;Related miR&#x02010;126&#x02010;3p Levels in Plasma and Endothelial Cells</article-title>.&#x0201d; <source>Aging (Albany NY)</source>
+<volume>6</volume>, no. <issue>9</issue>: <fpage>771</fpage>&#x02013;<lpage>787</lpage>. <pub-id pub-id-type="doi">10.18632/aging.100693</pub-id>.<pub-id pub-id-type="pmid">25324472</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0041"><mixed-citation publication-type="journal" id="acel70133-cit-0041">
+<string-name>
+<surname>Olivieri</surname>, <given-names>F.</given-names>
+</string-name>, <string-name>
+<given-names>L.</given-names>
+<surname>Spazzafumo</surname>
+</string-name>, <string-name>
+<given-names>G.</given-names>
+<surname>Santini</surname>
+</string-name>, et&#x000a0;al. <year>2012</year>. &#x0201c;<article-title>Age&#x02010;Related Differences in the Expression of Circulating microRNAs: miR&#x02010;21 as a New Circulating Marker of Inflammaging</article-title>.&#x0201d; <source>Mechanisms of Ageing and Development</source>
+<volume>133</volume>, no. <issue>11&#x02013;12</issue>: <fpage>675</fpage>&#x02013;<lpage>685</lpage>. <pub-id pub-id-type="doi">10.1016/j.mad.2012.09.004</pub-id>.<pub-id pub-id-type="pmid">23041385</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0042"><mixed-citation publication-type="journal" id="acel70133-cit-0042">
+<string-name>
+<surname>Padilla&#x02010;Sanchez</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Navarrete</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Caicedo</surname>
+</string-name>, and <string-name>
+<given-names>E.</given-names>
+<surname>Teran</surname>
+</string-name>. <year>2020</year>. &#x0201c;<article-title>Circulating Cell&#x02010;Free Mitochondrial DNA Levels Correlate With Body Mass Index and Age</article-title>.&#x0201d; <source>Biochimica et Biophysica Acta, Molecular Basis of Disease</source>
+<volume>1866</volume>, no. <issue>12</issue>: <elocation-id>165963</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.bbadis.2020.165963</pub-id>.<pub-id pub-id-type="pmid">32919035</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0043"><mixed-citation publication-type="journal" id="acel70133-cit-0043">
+<string-name>
+<surname>Panagopoulou</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Karaglani</surname>
+</string-name>, <string-name>
+<given-names>K.</given-names>
+<surname>Tzitzikou</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>Mitochondrial Fraction of Circulating Cell&#x02010;Free DNA as an Indicator of Human Pathology</article-title>.&#x0201d; <source>International Journal of Molecular Sciences</source>
+<volume>25</volume>, no. <issue>8</issue>: <elocation-id>4199</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijms25084199</pub-id>.<pub-id pub-id-type="pmid">38673785</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0044"><mixed-citation publication-type="journal" id="acel70133-cit-0044">
+<string-name>
+<surname>Peng</surname>, <given-names>H.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name>
+<given-names>Z.</given-names>
+<surname>Zhou</surname>
+</string-name>, et&#x000a0;al. <year>2024</year>. &#x0201c;<article-title>The Impact of Preanalytical Variables on the Analysis of Cell&#x02010;Free DNA From Blood and Urine Samples</article-title>.&#x0201d; <source>Frontiers in Cell and Developmental Biology</source>
+<volume>12</volume>: <elocation-id>1385041</elocation-id>. <pub-id pub-id-type="doi">10.3389/fcell.2024.1385041</pub-id>.<pub-id pub-id-type="pmid">38784382</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0045"><mixed-citation publication-type="journal" id="acel70133-cit-0045">
+<string-name>
+<surname>Perez&#x02010;Gomez</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>J. N.</given-names>
+<surname>Buxbaum</surname>
+</string-name>, and <string-name>
+<given-names>M.</given-names>
+<surname>Petrascheck</surname>
+</string-name>. <year>2020</year>. &#x0201c;<article-title>The Aging Transcriptome: Read Between the Lines</article-title>.&#x0201d; <source>Current Opinion in Neurobiology</source>
+<volume>63</volume>: <fpage>170</fpage>&#x02013;<lpage>175</lpage>. <pub-id pub-id-type="doi">10.1016/j.conb.2020.05.001</pub-id>.<pub-id pub-id-type="pmid">32563038</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0046"><mixed-citation publication-type="journal" id="acel70133-cit-0046">
+<string-name>
+<surname>Pinti</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>E.</given-names>
+<surname>Cevenini</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Nasi</surname>
+</string-name>, et&#x000a0;al. <year>2014</year>. &#x0201c;<article-title>Circulating Mitochondrial DNA Increases With Age and Is a Familiar Trait: Implications for &#x02018;Inflamm&#x02010;Aging&#x02019;</article-title>.&#x0201d; <source>European Journal of Immunology</source>
+<volume>44</volume>, no. <issue>5</issue>: <fpage>1552</fpage>&#x02013;<lpage>1562</lpage>. <pub-id pub-id-type="doi">10.1002/eji.201343921</pub-id>.<pub-id pub-id-type="pmid">24470107</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0047"><mixed-citation publication-type="journal" id="acel70133-cit-0047">
+<string-name>
+<surname>Pozniak</surname>, <given-names>T.</given-names>
+</string-name>, <string-name>
+<given-names>D.</given-names>
+<surname>Shcharbin</surname>
+</string-name>, and <string-name>
+<given-names>M.</given-names>
+<surname>Bryszewska</surname>
+</string-name>. <year>2022</year>. &#x0201c;<article-title>Circulating microRNAs in Medicine</article-title>.&#x0201d; <source>International Journal of Molecular Sciences</source>
+<volume>23</volume>, no. <issue>7</issue>: <elocation-id>3996</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijms23073996</pub-id>.<pub-id pub-id-type="pmid">35409354</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0048"><mixed-citation publication-type="journal" id="acel70133-cit-0048">
+<string-name>
+<surname>Pritchard</surname>, <given-names>C. C.</given-names>
+</string-name>, <string-name>
+<given-names>E.</given-names>
+<surname>Kroh</surname>
+</string-name>, <string-name>
+<given-names>B.</given-names>
+<surname>Wood</surname>
+</string-name>, et&#x000a0;al. <year>2012</year>. &#x0201c;<article-title>Blood Cell Origin of Circulating microRNAs: A Cautionary Note for Cancer Biomarker Studies</article-title>.&#x0201d; <source>Cancer Prevention Research (Philadelphia, Pa.)</source>
+<volume>5</volume>, no. <issue>3</issue>: <fpage>492</fpage>&#x02013;<lpage>497</lpage>. <pub-id pub-id-type="doi">10.1158/1940-6207.CAPR-11-0370</pub-id>.<pub-id pub-id-type="pmid">22158052</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0049"><mixed-citation publication-type="journal" id="acel70133-cit-0049">
+<string-name>
+<surname>Rusanova</surname>, <given-names>I.</given-names>
+</string-name>, <string-name>
+<given-names>M. E.</given-names>
+<surname>Diaz&#x02010;Casado</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Fernandez&#x02010;Ortiz</surname>
+</string-name>, et&#x000a0;al. <year>2018</year>. &#x0201c;<article-title>Analysis of Plasma MicroRNAs as Predictors and Biomarkers of Aging and Frailty in Humans</article-title>.&#x0201d; <source>Oxidative Medicine and Cellular Longevity</source>
+<volume>2018</volume>: <elocation-id>7671850</elocation-id>. <pub-id pub-id-type="doi">10.1155/2018/7671850</pub-id>.<pub-id pub-id-type="pmid">30116492</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0050"><mixed-citation publication-type="journal" id="acel70133-cit-0050">
+<string-name>
+<surname>Smith</surname>, <given-names>M. D.</given-names>
+</string-name>, <string-name>
+<given-names>S. Y.</given-names>
+<surname>Leemaqz</surname>
+</string-name>, <string-name>
+<given-names>T.</given-names>
+<surname>Jankovic&#x02010;Karasoulos</surname>
+</string-name>, et&#x000a0;al. <year>2022</year>. &#x0201c;<article-title>Haemolysis Detection in MicroRNA&#x02010;Seq From Clinical Plasma Samples</article-title>.&#x0201d; <source>Genes</source>
+<volume>13</volume>, no. <issue>7</issue>: <elocation-id>1288</elocation-id>. <pub-id pub-id-type="doi">10.3390/genes13071288</pub-id>.<pub-id pub-id-type="pmid">35886071</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0051"><mixed-citation publication-type="journal" id="acel70133-cit-0051">
+<string-name>
+<surname>Snyder</surname>, <given-names>M. W.</given-names>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Kircher</surname>
+</string-name>, <string-name>
+<given-names>A. J.</given-names>
+<surname>Hill</surname>
+</string-name>, <string-name>
+<given-names>R. M.</given-names>
+<surname>Daza</surname>
+</string-name>, and <string-name>
+<given-names>J.</given-names>
+<surname>Shendure</surname>
+</string-name>. <year>2016</year>. &#x0201c;<article-title>Cell&#x02010;Free DNA Comprises an In&#x000a0;Vivo Nucleosome Footprint That Informs Its Tissues&#x02010;Of&#x02010;Origin</article-title>.&#x0201d; <source>Cell</source>
+<volume>164</volume>, no. <issue>1&#x02013;2</issue>: <fpage>57</fpage>&#x02013;<lpage>68</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2015.11.050</pub-id>.<pub-id pub-id-type="pmid">26771485</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0052"><mixed-citation publication-type="journal" id="acel70133-cit-0052">
+<string-name>
+<surname>Stejskal</surname>, <given-names>P.</given-names>
+</string-name>, <string-name>
+<given-names>H.</given-names>
+<surname>Goodarzi</surname>
+</string-name>, <string-name>
+<given-names>J.</given-names>
+<surname>Srovnal</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Hajduch</surname>
+</string-name>, <string-name>
+<given-names>L. J.</given-names>
+<surname>van't Veer</surname>
+</string-name>, and <string-name>
+<given-names>M. J. M.</given-names>
+<surname>Magbanua</surname>
+</string-name>. <year>2023</year>. &#x0201c;<article-title>Circulating Tumor Nucleic Acids: Biology, Release Mechanisms, and Clinical Relevance</article-title>.&#x0201d; <source>Molecular Cancer</source>
+<volume>22</volume>, no. <issue>1</issue>: <fpage>15</fpage>. <pub-id pub-id-type="doi">10.1186/s12943-022-01710-w</pub-id>.<pub-id pub-id-type="pmid">36681803</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0053"><mixed-citation publication-type="journal" id="acel70133-cit-0053">
+<string-name>
+<surname>Szilagyi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name>
+<given-names>O.</given-names>
+<surname>Pos</surname>
+</string-name>, <string-name>
+<given-names>E.</given-names>
+<surname>Marton</surname>
+</string-name>, et&#x000a0;al. <year>2020</year>. &#x0201c;<article-title>Circulating Cell&#x02010;Free Nucleic Acids: Main Characteristics and Clinical Application</article-title>.&#x0201d; <source>International Journal of Molecular Sciences</source>
+<volume>21</volume>, no. <issue>18</issue>: <elocation-id>6827</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijms21186827</pub-id>.<pub-id pub-id-type="pmid">32957662</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0055"><mixed-citation publication-type="journal" id="acel70133-cit-0055">
+<string-name>
+<surname>Tessier</surname>, <given-names>N. P.</given-names>
+</string-name>, <string-name>
+<given-names>L. M.</given-names>
+<surname>Hardy</surname>
+</string-name>, <string-name>
+<given-names>J. F.</given-names>
+<surname>Deleuze</surname>
+</string-name>, and <string-name>
+<given-names>A.</given-names>
+<surname>How&#x02010;Kit</surname>
+</string-name>. <year>2023</year>. &#x0201c;<article-title>Circulating Cell&#x02010;Free Nucleic Acids of Plasma in Human Aging, Healthy Aging and Longevity: Current State of Knowledge</article-title>.&#x0201d; <source>Frontiers in Genetics</source>
+<volume>14</volume>: <elocation-id>1321280</elocation-id>. <pub-id pub-id-type="doi">10.3389/fgene.2023.1321280</pub-id>.<pub-id pub-id-type="pmid">38090154</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0057"><mixed-citation publication-type="journal" id="acel70133-cit-0057">
+<string-name>
+<surname>Thierry</surname>, <given-names>A. R.</given-names>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>El Messaoudi</surname>
+</string-name>, <string-name>
+<given-names>P. B.</given-names>
+<surname>Gahan</surname>
+</string-name>, <string-name>
+<given-names>P.</given-names>
+<surname>Anker</surname>
+</string-name>, and <string-name>
+<given-names>M.</given-names>
+<surname>Stroun</surname>
+</string-name>. <year>2016</year>. &#x0201c;<article-title>Origins, Structures, and Functions of Circulating DNA in Oncology</article-title>.&#x0201d; <source>Cancer and Metastasis Reviews</source>
+<volume>35</volume>, no. <issue>3</issue>: <fpage>347</fpage>&#x02013;<lpage>376</lpage>. <pub-id pub-id-type="doi">10.1007/s10555-016-9629-x</pub-id>.<pub-id pub-id-type="pmid">27392603</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0058"><mixed-citation publication-type="journal" id="acel70133-cit-0058">
+<string-name>
+<surname>Tosevska</surname>, <given-names>A.</given-names>
+</string-name>, <string-name>
+<given-names>B.</given-names>
+<surname>Franzke</surname>
+</string-name>, <string-name>
+<given-names>M.</given-names>
+<surname>Hofmann</surname>
+</string-name>, et&#x000a0;al. <year>2016</year>. &#x0201c;<article-title>Circulating Cell&#x02010;Free DNA, Telomere Length and Bilirubin in the Vienna Active Ageing Study: Exploratory Analysis of a Randomized, Controlled Trial</article-title>.&#x0201d; <source>Scientific Reports</source>
+<volume>6</volume>: <elocation-id>38084</elocation-id>. <pub-id pub-id-type="doi">10.1038/srep38084</pub-id>.<pub-id pub-id-type="pmid">27905522</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0059"><mixed-citation publication-type="journal" id="acel70133-cit-0059">
+<string-name>
+<surname>Tzimagiorgis</surname>, <given-names>G.</given-names>
+</string-name>, <string-name>
+<given-names>E. Z.</given-names>
+<surname>Michailidou</surname>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Kritis</surname>
+</string-name>, <string-name>
+<given-names>A. K.</given-names>
+<surname>Markopoulos</surname>
+</string-name>, and <string-name>
+<given-names>S.</given-names>
+<surname>Kouidou</surname>
+</string-name>. <year>2011</year>. &#x0201c;<article-title>Recovering Circulating Extracellular or Cell&#x02010;Free RNA From Bodily Fluids</article-title>.&#x0201d; <source>Cancer Epidemiology</source>
+<volume>35</volume>, no. <issue>6</issue>: <fpage>580</fpage>&#x02013;<lpage>589</lpage>. <pub-id pub-id-type="doi">10.1016/j.canep.2011.02.016</pub-id>.<pub-id pub-id-type="pmid">21514265</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0060"><mixed-citation publication-type="journal" id="acel70133-cit-0060">
+<string-name>
+<surname>Ungerer</surname>, <given-names>V.</given-names>
+</string-name>, <string-name>
+<given-names>A. J.</given-names>
+<surname>Bronkhorst</surname>
+</string-name>, and <string-name>
+<given-names>S.</given-names>
+<surname>Holdenrieder</surname>
+</string-name>. <year>2020</year>. &#x0201c;<article-title>Preanalytical Variables That Affect the Outcome of Cell&#x02010;Free DNA Measurements</article-title>.&#x0201d; <source>Critical Reviews in Clinical Laboratory Sciences</source>
+<volume>57</volume>, no. <issue>7</issue>: <fpage>484</fpage>&#x02013;<lpage>507</lpage>. <pub-id pub-id-type="doi">10.1080/10408363.2020.1750558</pub-id>.<pub-id pub-id-type="pmid">32393081</pub-id>
+</mixed-citation></ref><ref id="acel70133-bib-0061"><mixed-citation publication-type="journal" id="acel70133-cit-0061">
+<string-name>
+<surname>Vorperian</surname>, <given-names>S. K.</given-names>
+</string-name>, <string-name>
+<given-names>M. N.</given-names>
+<surname>Moufarrej</surname>
+</string-name>, <string-name>
+<given-names>C.</given-names>
+<surname>Tabula Sapiens</surname>
+</string-name>, and <string-name>
+<given-names>S. R.</given-names>
+<surname>Quake</surname>
+</string-name>. <year>2022</year>. &#x0201c;<article-title>Cell Types of Origin of the Cell&#x02010;Free Transcriptome</article-title>.&#x0201d; <source>Nature Biotechnology</source>
+<volume>40</volume>, no. <issue>6</issue>: <fpage>855</fpage>&#x02013;<lpage>861</lpage>. <pub-id pub-id-type="doi">10.1038/s41587-021-01188-9</pub-id>.</mixed-citation></ref><ref id="acel70133-bib-0062"><mixed-citation publication-type="journal" id="acel70133-cit-0062">
+<string-name>
+<surname>Zhong</surname>, <given-names>X. Y.</given-names>
+</string-name>, <string-name>
+<given-names>A.</given-names>
+<surname>Ladewig</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Schmid</surname>
+</string-name>, <string-name>
+<given-names>E.</given-names>
+<surname>Wight</surname>
+</string-name>, <string-name>
+<given-names>S.</given-names>
+<surname>Hahn</surname>
+</string-name>, and <string-name>
+<given-names>W.</given-names>
+<surname>Holzgreve</surname>
+</string-name>. <year>2007</year>. &#x0201c;<article-title>Elevated Level of Cell&#x02010;Free Plasma DNA Is Associated With Breast Cancer</article-title>.&#x0201d; <source>Archives of Gynecology and Obstetrics</source>
+<volume>276</volume>, no. <issue>4</issue>: <fpage>327</fpage>&#x02013;<lpage>331</lpage>. <pub-id pub-id-type="doi">10.1007/s00404-007-0345-1</pub-id>.<pub-id pub-id-type="pmid">17431649</pub-id>
+</mixed-citation></ref></ref-list></back></article>

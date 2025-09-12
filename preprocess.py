@@ -3,18 +3,17 @@ import re
 import pickle
 import numpy as np
 from sklearn.model_selection import train_test_split
+from config import *
 
-INPUT_DIR = "pmc_clean"       # cleaned body texts
-OUTPUT_DIR = "processed2"      # save tokenized splits
 TOKENIZATION = "word"         # "char" or "word"
 
-os.makedirs(OUTPUT_DIR, exist_ok=True)
+os.makedirs(PROCESSED_DIR, exist_ok=True)
 
 def load_corpus():
     texts = []
-    for fname in os.listdir(INPUT_DIR):
+    for fname in os.listdir(CLEAN_DIR):
         if fname.endswith(".txt"):
-            with open(os.path.join(INPUT_DIR, fname), "r", encoding="utf-8") as f:
+            with open(os.path.join(CLEAN_DIR, fname), "r", encoding="utf-8") as f:
                 raw = f.read()
                 cleaned = clean_text(raw)
                 texts.append(cleaned)
@@ -54,11 +53,11 @@ def numericalize(tokens, stoi):
     return np.array([stoi[tok] for tok in tokens if tok in stoi], dtype=np.int32)
 
 def save_data(train, val, test, stoi, itos, vocab):
-    np.save(os.path.join(OUTPUT_DIR, "train.npy"), train)
-    np.save(os.path.join(OUTPUT_DIR, "val.npy"), val)
-    np.save(os.path.join(OUTPUT_DIR, "test.npy"), test)
+    np.save(os.path.join(PROCESSED_DIR, "train.npy"), train)
+    np.save(os.path.join(PROCESSED_DIR, "val.npy"), val)
+    np.save(os.path.join(PROCESSED_DIR, "test.npy"), test)
 
-    with open(os.path.join(OUTPUT_DIR, "vocab.pkl"), "wb") as f:
+    with open(os.path.join(PROCESSED_DIR, "vocab.pkl"), "wb") as f:
         pickle.dump({"stoi": stoi, "itos": itos, "vocab": vocab}, f)
 
 if __name__ == "__main__":
@@ -84,4 +83,4 @@ if __name__ == "__main__":
 
     print("Saving...")
     save_data(train_tokens, val_tokens, test_tokens, stoi, itos, vocab)
-    print("✅ Preprocessing complete! Files saved in", OUTPUT_DIR)
+    print("✅ Preprocessing complete! Files saved in", PROCESSED_DIR)

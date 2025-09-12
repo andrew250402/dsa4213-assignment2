@@ -2,14 +2,10 @@ import os
 import requests
 import xml.etree.ElementTree as ET
 import tarfile
+from config import *
 
-# === CONFIGURATION ===
-SEARCH_TERM = "cancer"       # 🔑 change topic here
-MAX_RESULTS = 25              # how many articles to fetch
-OUTPUT_DIR = "pmc_txt2"       # folder to save raw .txt
-FORMAT = "tgz"               # can be "tgz" or "pdf"
 
-os.makedirs(OUTPUT_DIR, exist_ok=True)
+os.makedirs(TEXT_DIR, exist_ok=True)
 
 # === STEP 1: Search PMC by keyword ===
 def search_pmc(term, retmax=10):
@@ -42,7 +38,7 @@ def get_oa_links(pmcid):
 # === STEP 3: Download and extract ===
 def download_and_extract(pmcid, fmt, url):
     if fmt == "tgz":
-        tgz_path = os.path.join(OUTPUT_DIR, f"{pmcid}.tar.gz")
+        tgz_path = os.path.join(TEXT_DIR, f"{pmcid}.tar.gz")
         print(f"Downloading {pmcid} from {url} ...")
         r = requests.get(url, stream=True)
         r.raise_for_status()
@@ -57,14 +53,14 @@ def download_and_extract(pmcid, fmt, url):
                     file = tar.extractfile(member)
                     if file:
                         txt = file.read().decode("utf-8", errors="ignore")
-                        txt_path = os.path.join(OUTPUT_DIR, f"{pmcid}.txt")
+                        txt_path = os.path.join(TEXT_DIR, f"{pmcid}.txt")
                         with open(txt_path, "w", encoding="utf-8") as out:
                             out.write(txt)
                         print(f"Extracted {pmcid}.txt")
         os.remove(tgz_path)
 
     elif fmt == "pdf":
-        pdf_path = os.path.join(OUTPUT_DIR, f"{pmcid}.pdf")
+        pdf_path = os.path.join(TEXT_DIR, f"{pmcid}.pdf")
         print(f"Downloading PDF {pmcid} from {url} ...")
         r = requests.get(url, stream=True)
         r.raise_for_status()
